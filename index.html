@@ -81,7 +81,7 @@ async function launch(name, btn){
     const j = await r.json();
     if(j.ok && j.url){
       st.textContent = "已启动 " + name + "：" + j.url;
-      window.open(j.url, "_blank");
+      location.href = j.url;
     }else{
       st.textContent = "通过控制器启动失败：" + (j.error || "unknown") + "，尝试直接打开。";
       openDirect(name);
@@ -96,7 +96,7 @@ async function launch(name, btn){
 
 function openDirect(name){
   const s = BUILTIN.find(x => x.name === name);
-  window.open((s ? s.path : name) + "/index.html", "_blank");
+  location.href = (s ? s.path : name) + "/index.html";
 }
 
 if(ONLINE){
