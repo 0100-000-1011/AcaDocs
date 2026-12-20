@@ -21,8 +21,20 @@
       return (r.u.origin === 'null' ? 'file://' : r.u.origin) + out + location.search + location.hash;
     } catch (e) { return null; }
   }
+  // Course sites deployed under a sub-path (e.g. /AcaDocs/Calculus/) point the
+  // header logo (graduation cap) one level up to the Website index page.
+  function fixLogo() {
+    try {
+      var r = rootCN(), segs = r.root.split('/').filter(function (x) { return x.length; });
+      if (segs.length < 2) return; // served from the web root (local 8735): keep site home
+      var href = '/' + segs.slice(0, -1).join('/') + '/index.html';
+      var logos = document.querySelectorAll('.md-logo');
+      for (var i = 0; i < logos.length; i++) logos[i].setAttribute('href', href);
+    } catch (e) {}
+  }
   function attach() {
     if (!document.body) return;
+    fixLogo();
     var href = target();
     if (!href) return;
     var r = rootCN();

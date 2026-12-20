@@ -43,7 +43,7 @@
 <body>
 <div class="wrap">
   <h1>课程网站索引</h1>
-  <p class="sub">本页为本地静态索引，双击即可打开。点「启动」会自动运行该站部署脚本并打开网站。</p>
+  <p class="sub" id="sub">本页为本地静态索引，双击即可打开。点「启动」会自动运行该站部署脚本并打开网站。</p>
   <div class="hint" id="hint">
     各站按钮需要通过本地控制器执行部署脚本。若尚未启动控制器，请先双击 <code>启动索引.command</code>（macOS）或 <code>启动索引.bat</code>（Windows）；未启动时按钮将退化为直接用 <code>file://</code> 打开页面。
   </div>
@@ -52,6 +52,7 @@
 </div>
 <script>
 const API = "http://127.0.0.1:8734";
+const ONLINE = /^https?:$/.test(location.protocol) && !/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
 const BUILTIN = [{name:"Calculus", title:"Calculus Wiki", path:"Calculus"}];
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -65,12 +66,13 @@ function render(sites){
         <h2>${esc(s.title)}</h2>
         <div class="path">${esc(s.path)}</div>
       </div>
-      <button data-name="${esc(s.name)}">启动并打开</button>
+      <button data-name="${esc(s.name)}">${ONLINE ? "进入" : "启动并打开"}</button>
     </div>`).join("");
   list.querySelectorAll("button").forEach(b => b.addEventListener("click", () => launch(b.dataset.name, b)));
 }
 
 async function launch(name, btn){
+  if(ONLINE){ openDirect(name); return; }
   const st = $("#status");
   st.textContent = "正在启动 " + name + " …";
   btn && (btn.disabled = true);
@@ -97,10 +99,16 @@ function openDirect(name){
   window.open((s ? s.path : name) + "/index.html", "_blank");
 }
 
-fetch(API + "/api/sites", {cache:"no-store"})
-  .then(r => r.json())
-  .then(j => { $("#hint").style.display = "none"; render(j.sites); })
-  .catch(() => render(BUILTIN));
+if(ONLINE){
+  $("#sub").textContent = "各课程网站的总览页，点击「进入」即可打开对应网站。";
+  $("#hint").style.display = "none";
+  render(BUILTIN);
+}else{
+  fetch(API + "/api/sites", {cache:"no-store"})
+    .then(r => r.json())
+    .then(j => { $("#hint").style.display = "none"; render(j.sites); })
+    .catch(() => render(BUILTIN));
+}
 </script>
 </body>
 </html>
