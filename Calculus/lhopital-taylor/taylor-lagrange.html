@@ -1,0 +1,6758 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="MAT1011 Honors Calculus I 知识库（OI-wiki 主题式编排）">
+      
+      
+        <meta name="author" content="MAT1011">
+      
+      
+        <link rel="canonical" href="https://0100-000-1011.github.io/AcaDocs/Calculus/lhopital-taylor/taylor-lagrange.html">
+      
+      
+        <link rel="prev" href="taylor-peano.html">
+      
+      
+        <link rel="next" href="taylor-applications.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>泰勒公式与 Lagrange 余项 - MAT1011 Wiki</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Fira+Sans:300,300i,400,400i,700,700i%7CFira+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Fira Sans";--md-code-font:"Fira Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/oi-theme.css">
+    
+      <link rel="stylesheet" href="../assets/lang-switch.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="white" data-md-color-accent="red">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#lagrange" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href=".." title="MAT1011 Wiki" class="md-header__button md-logo" aria-label="MAT1011 Wiki" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.91V17h2V9M5 13.18v4L12 21l7-3.82v-4L12 17z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            MAT1011 Wiki
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              泰勒公式与 Lagrange 余项
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="white" data-md-color-accent="red"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="blue"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../index.html" class="md-tabs__link">
+          
+  
+  
+  首页
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../limits/index.html" class="md-tabs__link">
+          
+  
+  
+  极限与连续
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../derivative/index.html" class="md-tabs__link">
+          
+  
+  
+  导数与微分
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../integration/index.html" class="md-tabs__link">
+          
+  
+  
+  积分学基础
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../transcendental/index.html" class="md-tabs__link">
+          
+  
+  
+  超越函数
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="index.html" class="md-tabs__link">
+          
+  
+  
+  洛必达、无穷小与泰勒
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../integral-tech/index.html" class="md-tabs__link">
+          
+  
+  
+  积分技术
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../improper/index.html" class="md-tabs__link">
+          
+  
+  
+  反常积分
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../ode/index.html" class="md-tabs__link">
+          
+  
+  
+  常微分方程
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="MAT1011 Wiki" class="md-nav__button md-logo" aria-label="MAT1011 Wiki" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.91V17h2V9M5 13.18v4L12 21l7-3.82v-4L12 17z"/></svg>
+
+    </a>
+    MAT1011 Wiki
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    首页
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    简介
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../map.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    知识地图
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../symbols.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数学符号表
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_1_4" id="__nav_1_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    附录
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_1_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    附录
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    附录总览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_4_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_1_4_2" id="__nav_1_4_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    索引与速查
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_1_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    索引与速查
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/qa-index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    答疑实录总索引
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/qa-language.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    术语与表达
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/lecture-toc.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    讲义目录
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/theorem-index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    定理索引
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/example-index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    例题与习题补编
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/concept-qa.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    概念问答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/practice.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    练习与估计
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_4_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_1_4_3" id="__nav_1_4_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    作业解答存档
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_1_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_4_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    作业解答存档
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_4_3_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_1_4_3_1" id="__nav_1_4_3_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW4
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_1_4_3_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_4_3_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    HW4
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/hw4-q2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Q2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/hw4-q7.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Q7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/hw4-q8.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Q8
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/hw4-q11.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Q11
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/hw4-thomas.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Thomas 原题答案
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_4_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_1_4_3_2" id="__nav_1_4_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW5
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_1_4_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_4_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    HW5
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/hw5.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    全解
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/hw5-q2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Q2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/hw6.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/hw7.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/hw8.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW8
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/hw9.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW9
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/hw10.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW10
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/hw11.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW11
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/hw12.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW12
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_4_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_1_4_4" id="__nav_1_4_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    讲义对照
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_1_4_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_4_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    讲义对照
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/map-hw4.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW4 讲义对照
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/map-hw5.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW5 讲义对照
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/map-hw7.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW7 讲义对照
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/map-hw8.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW8 讲义对照
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/map-hw9.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW9 讲义对照
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/map-hw11.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW11 讲义对照
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_4_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_1_4_5" id="__nav_1_4_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    原始 PDF 与课程资料
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_1_4_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_4_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    原始 PDF 与课程资料
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/course-info.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    课程信息与原始 PDF
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/homework-pdfs.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    作业原题 PDF
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix/tutorials.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    习题课资料
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    极限与连续
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    极限与连续
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limits/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    主题概览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    极限的直观与定义
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    极限的直观与定义
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limits/three-failures.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    极限的直观与三类不存在
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limits/epsilon-delta.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    极限的 ε–δ 定义
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    极限的运算与存在性
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    极限的运算与存在性
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limits/limit-laws.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    极限运算法则与夹逼定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limits/one-sided.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    单侧极限
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limits/important-limit.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    重要极限 sinθ/θ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4" id="__nav_2_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    连续性
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    连续性
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limits/continuity-def.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    连续的定义与间断点
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limits/continuity-props.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    连续函数的运算与复合
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limits/ivt.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    介值定理 IVT
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limits/infinity-asymptote.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    无穷极限与渐近线
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limits/sequence-limit.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数列极限与确界定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limits/qa-limits.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    本主题答疑精选
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    导数与微分
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    导数与微分
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    主题概览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    导数与求导法则
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    导数与求导法则
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/derivative-def.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    导数的定义
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/derivative-rules.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    求导法则
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/derivative-mvt-ex.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    导数极限与中值定理证明题
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    微分、线性近似与无穷小
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    微分、线性近似与无穷小
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/linearization.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    线性化与微分
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/bigO-littleo.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    大 O 与小 o
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    中值定理
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    中值定理
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/extremum-fermat.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    极值与 Fermat 定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/mvt.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rolle、Lagrange 与 Cauchy 中值定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    导数的应用
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    导数的应用
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/monotonicity.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    单调性与一阶/二阶判别
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/convexity.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    凸性、凹凸与拐点
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/curve-sketching.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    函数作图
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/newton.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Newton 法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/antiderivative.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    原函数与不定积分
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/qa-derivative.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    本主题答疑精选
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    积分学基础
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    积分学基础
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    主题概览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    定积分的定义与可积性
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    定积分的定义与可积性
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/riemann-sum.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    面积、分割与 Riemann 和
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/integrability.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    可积与不可积、Darboux 和
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/uniform-continuity.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    一致连续与 Heine–Cantor 定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    定积分的性质与微积分基本定理
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    定积分的性质与微积分基本定理
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/integral-props.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    定积分的性质与不等式
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/ftc.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    微积分基本定理 FTC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_4" id="__nav_4_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    积分方法
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    积分方法
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/substitution.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    换元积分法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/by-parts.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    分部积分法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_5" id="__nav_4_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    定积分的应用
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    定积分的应用
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/area-volume.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    面积与体积
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/arc-surface-physics.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    弧长、旋转面与物理应用
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/qa-integration.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    本主题答疑精选
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    超越函数
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    超越函数
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transcendental/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    主题概览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    反函数与对数指数
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    反函数与对数指数
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transcendental/inverse-function.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    反函数及其导数
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transcendental/logarithm.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    对数函数 ln
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transcendental/exponential.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    指数函数与一般幂
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    反三角与双曲
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    反三角与双曲
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transcendental/inverse-trig.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    反三角函数
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transcendental/hyperbolic.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    双曲函数
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    洛必达、无穷小与泰勒
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    洛必达、无穷小与泰勒
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    主题概览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="lhopital.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    洛必达法则与不定式
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="orders.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    无穷小与阶（大 O / 小 o）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_6_4" id="__nav_6_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    泰勒公式
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    泰勒公式
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="taylor-peano.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    泰勒公式与 Peano 余项
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    泰勒公式与 Lagrange 余项
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="taylor-lagrange.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    泰勒公式与 Lagrange 余项
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#lagrange_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        带 Lagrange 余项的泰勒公式
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cauchy-mvt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        证明思路：反复用 Cauchy MVT
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lagrange_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        常用 Lagrange 展开
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        余项形式的比较
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例题与习题
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="例题与习题">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#hw8q8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HW8:Q8
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="HW8:Q8">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#question-8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Question 8
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hw9q1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HW9:Q1
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="HW9:Q1">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q1maclaurin-lagrange" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q1：Maclaurin 公式（Lagrange 余项，θ 显式）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Q1：Maclaurin 公式（Lagrange 余项，θ 显式）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-excos-x5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (a) \(e^x\cos x\)，5 阶
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-ln12x4-x-frac12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (b) \(\ln(1+2x)\)，4 阶（\(x &gt; -\frac12\)）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1-x-124-x1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        &copy; \((1-x)^{-1/2}\)，4 阶（\(x&lt;1\)）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-arctan-x4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (d) \(\arctan x\)，4 阶
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hw9q2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HW9:Q2
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="HW9:Q2">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q2taylor-peano" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q2：Taylor 多项式（Peano 余项）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Q2：Taylor 多项式（Peano 余项）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-esin-x5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (a) \(e^{\sin x}\)，5 阶
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-cosex4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (b) \(\cos(e^x)\)，4 阶
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#arcsin-x26" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        &copy; \((\arcsin x)^2\)，6 阶
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-xxx0-x1-4-taylor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (d) \(x^x\)（\(x&gt;0\)）在 \(x=1\) 的 4 阶 Taylor
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hw9q7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HW9:Q7
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="HW9:Q7">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q7-h" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q7：余项中 θ(h) 的唯一性与极限
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Q7：余项中 θ(h) 的唯一性与极限">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (a) 存在性与唯一性
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-lim_hto0thetah-frac1n2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (b) \(\lim_{h\to0}\theta(h) = \frac{1}{n+2}\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hw9q8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HW9:Q8
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="HW9:Q8">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q8-e-1x2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q8：平坦函数 \(e^{-1/x^2}\)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Q8：平坦函数 \(e^{-1/x^2}\)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-fin-cinfty-p_n-equiv-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (a) \(f\in C^\infty\) 且所有 \(P_n \equiv 0\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-f-p_n-oxn-taylor-f" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (b) \(f = P_n + o(x^n)\) 成立，但 Taylor 级数不收敛到 \(f\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hw9q9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HW9:Q9
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="HW9:Q9">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q9extra-peano-f0-2a" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q9（Extra）：二阶 Peano 展开是否强制 \(f''(0) = 2a\)？
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="taylor-applications.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    泰勒的应用：极限与近似
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="qa-lhopital-taylor.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    本主题答疑精选
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    积分技术
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    积分技术
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integral-tech/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    主题概览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_2" id="__nav_7_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    基础与三角代换
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    基础与三角代换
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integral-tech/basic-formulas.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    基本积分公式表与 Wallis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integral-tech/trig-sub.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    三角代换
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_3" id="__nav_7_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    有理函数与部分分式
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    有理函数与部分分式
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integral-tech/partial-fractions.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    有理函数与部分分式
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integral-tech/partial-fractions-proof.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    部分分式定理的证明
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_4" id="__nav_7_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    其他技巧
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    其他技巧
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integral-tech/trig-rational.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    三角函数有理化
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integral-tech/second-mvt.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第二中值公式与无理函数
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integral-tech/qa-integral-tech.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    本主题答疑精选
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    反常积分
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    反常积分
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../improper/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    主题概览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_8_2" id="__nav_8_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    定义与准则
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    定义与准则
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../improper/improper-def.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    反常积分的定义与 Cauchy 准则
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../improper/unbounded-integrand.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    无界被积函数：瑕积分
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../improper/improper-props.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    反常积分的性质
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../improper/comparison-tests.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    比较判别与 p 积分
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../improper/mct.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    单调收敛定理与应用
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../improper/dirichlet-abel.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dirichlet 与 Abel 判别法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_8_6" id="__nav_8_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    无穷级数
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    无穷级数
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../improper/series-basics.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    级数的定义与正项级数判别
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../improper/series-tests.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    级数判别法：Leibniz、重排、Dirichlet/Abel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_8_7" id="__nav_8_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fourier 变换与 δ 分布
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Fourier 变换与 δ 分布
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../improper/fourier-transform.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fourier 变换与形式反演
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../improper/delta-distribution.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dirac δ 分布与筛选性质
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../improper/qa-improper.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    本主题答疑精选
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    常微分方程
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    常微分方程
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ode/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    主题概览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ode/ode-basics.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    基本概念、方向场与 Euler 法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ode/ode-linear-separable.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    一阶线性方程与可分离方程
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ode/ode-applications.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    人口、衰变、冷却与正交轨线
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_9_5" id="__nav_9_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    理论与相图
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_9_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    理论与相图
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ode/ode-theory.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    存在唯一性、反例与最速降线
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ode/ode-phase-plane.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    自治方程、稳定性与相平面
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ode/qa-ode.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    本主题答疑精选
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#lagrange_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        带 Lagrange 余项的泰勒公式
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cauchy-mvt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        证明思路：反复用 Cauchy MVT
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lagrange_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        常用 Lagrange 展开
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        余项形式的比较
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例题与习题
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="例题与习题">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#hw8q8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HW8:Q8
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="HW8:Q8">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#question-8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Question 8
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hw9q1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HW9:Q1
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="HW9:Q1">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q1maclaurin-lagrange" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q1：Maclaurin 公式（Lagrange 余项，θ 显式）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Q1：Maclaurin 公式（Lagrange 余项，θ 显式）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-excos-x5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (a) \(e^x\cos x\)，5 阶
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-ln12x4-x-frac12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (b) \(\ln(1+2x)\)，4 阶（\(x &gt; -\frac12\)）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1-x-124-x1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        &copy; \((1-x)^{-1/2}\)，4 阶（\(x&lt;1\)）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-arctan-x4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (d) \(\arctan x\)，4 阶
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hw9q2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HW9:Q2
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="HW9:Q2">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q2taylor-peano" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q2：Taylor 多项式（Peano 余项）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Q2：Taylor 多项式（Peano 余项）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-esin-x5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (a) \(e^{\sin x}\)，5 阶
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-cosex4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (b) \(\cos(e^x)\)，4 阶
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#arcsin-x26" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        &copy; \((\arcsin x)^2\)，6 阶
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-xxx0-x1-4-taylor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (d) \(x^x\)（\(x&gt;0\)）在 \(x=1\) 的 4 阶 Taylor
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hw9q7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HW9:Q7
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="HW9:Q7">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q7-h" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q7：余项中 θ(h) 的唯一性与极限
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Q7：余项中 θ(h) 的唯一性与极限">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (a) 存在性与唯一性
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-lim_hto0thetah-frac1n2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (b) \(\lim_{h\to0}\theta(h) = \frac{1}{n+2}\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hw9q8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HW9:Q8
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="HW9:Q8">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q8-e-1x2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q8：平坦函数 \(e^{-1/x^2}\)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Q8：平坦函数 \(e^{-1/x^2}\)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-fin-cinfty-p_n-equiv-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (a) \(f\in C^\infty\) 且所有 \(P_n \equiv 0\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-f-p_n-oxn-taylor-f" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (b) \(f = P_n + o(x^n)\) 成立，但 Taylor 级数不收敛到 \(f\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hw9q9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HW9:Q9
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="HW9:Q9">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q9extra-peano-f0-2a" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q9（Extra）：二阶 Peano 展开是否强制 \(f''(0) = 2a\)？
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="lagrange">泰勒公式与 Lagrange 余项<a class="headerlink" href="#lagrange" title="Permanent link"></a></h1>
+<blockquote>
+<p>主题：洛必达、无穷小与泰勒 · 泰勒公式</p>
+</blockquote>
+<h2 id="lagrange_1">带 Lagrange 余项的泰勒公式<a class="headerlink" href="#lagrange_1" title="Permanent link"></a></h2>
+<p>Peano 余项 <span class="arithmatex">\(o(x^n)\)</span> 只告诉我们"余项比 <span class="arithmatex">\(x^n\)</span> 小"，但<strong>不给具体大小</strong>。做误差估计、数值近似时需要可计算的余项。</p>
+<p><strong>定理（Thm 2.4.6，Taylor–Lagrange）</strong> 若 <span class="arithmatex">\(f\)</span> 在含 <span class="arithmatex">\(a,x\)</span> 的区间上 <span class="arithmatex">\(n+1\)</span> 次可导，则</p>
+<div class="arithmatex">\[f(x)=\sum_{k=0}^n\frac{f^{(k)}(a)}{k!}(x-a)^k+\frac{f^{(n+1)}(\xi)}{(n+1)!}(x-a)^{n+1},\]</div>
+<p>其中 <span class="arithmatex">\(\xi\)</span> 介于 <span class="arithmatex">\(a\)</span> 与 <span class="arithmatex">\(x\)</span> 之间，可写成 <span class="arithmatex">\(\xi=a+\theta(x-a)\)</span>（<span class="arithmatex">\(0&lt;\theta&lt;1\)</span>）。</p>
+<p>最后一项称 <strong>Lagrange 余项</strong>。它把余项表示为"某点的 <span class="arithmatex">\(n+1\)</span> 阶导数 <span class="arithmatex">\(\times\)</span> 幂"，只要能界定 <span class="arithmatex">\(f^{(n+1)}\)</span>，就能界定误差。</p>
+<h2 id="cauchy-mvt">证明思路：反复用 Cauchy MVT<a class="headerlink" href="#cauchy-mvt" title="Permanent link"></a></h2>
+<p>讲义 p44–47 的证明用归纳 + Cauchy 中值定理：对 <span class="arithmatex">\(R_n(x)=f(x)-\sum_{k=0}^n\frac{f^{(k)}(a)}{k!}(x-a)^k\)</span> 和 <span class="arithmatex">\(g(x)=(x-a)^{n+1}\)</span>，在 <span class="arithmatex">\([a,x]\)</span> 上用 Cauchy MVT（注意 <span class="arithmatex">\(R_n^{(k)}(a)=0\)</span>、<span class="arithmatex">\(g^{(k)}(a)=0\)</span> 对 <span class="arithmatex">\(k\le n\)</span> 成立），逐次降阶，最终得到 <span class="arithmatex">\(R_n(x)/g(x)=\frac{f^{(n+1)}(\xi)}{(n+1)!}\)</span>。这条证明链把 <a href="../derivative/mvt.html">Cauchy MVT</a> 的作用推到极致。</p>
+<h2 id="lagrange_2">常用 Lagrange 展开<a class="headerlink" href="#lagrange_2" title="Permanent link"></a></h2>
+<p>与 Peano 展开一一对应，但余项具体：</p>
+<div class="arithmatex">\[e^x=1+x+\frac{x^2}{2}+\cdots+\frac{x^n}{n!}+\frac{e^\xi}{(n+1)!}x^{n+1},\]</div>
+<div class="arithmatex">\[\sin x=x-\frac{x^3}{3!}+\cdots+\frac{(-1)^k\xi\text{ 相关}}{(2k+1)!}x^{2k+1}\ (\text{余项类似}).\]</div>
+<p>由于 <span class="arithmatex">\(e^\xi\)</span>、<span class="arithmatex">\(\sin\xi\)</span>、<span class="arithmatex">\(\cos\xi\)</span> 都有界（在给定区间上），这些余项可直接估计。</p>
+<h2 id="_1">余项形式的比较<a class="headerlink" href="#_1" title="Permanent link"></a></h2>
+<ul>
+<li><strong>Peano 余项</strong> <span class="arithmatex">\(o((x-a)^n)\)</span>：适合求极限（只需知道余项是高阶无穷小），条件弱（只需 <span class="arithmatex">\(n\)</span> 阶可导）；</li>
+<li><strong>Lagrange 余项</strong> <span class="arithmatex">\(\frac{f^{(n+1)}(\xi)}{(n+1)!}(x-a)^{n+1}\)</span>：适合误差估计与不等式（给出具体界），条件强（需 <span class="arithmatex">\(n+1\)</span> 阶可导）。</li>
+</ul>
+<p>讲义还强调：Lagrange 余项里的 <span class="arithmatex">\(\xi\)</span> 依赖 <span class="arithmatex">\(x\)</span>，是"存在某点"，具体位置未知——这足够用来界定误差，但不能等式两边求导来"证明"公式（那是循环论证）。</p>
+<div class="admonition note">
+<p class="admonition-title">讲义对应</p>
+<p>L30 §4.3：Thm 2.4.6（p42，Cauchy MVT 证明 p44–47）、Lagrange 展开（p48–50）。作业见下方 HW8:Q8、HW9:Q1/Q2/Q7/Q8/Q9。</p>
+</div>
+<h2 id="_2">例题与习题<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
+<h3 id="hw8q8">HW8:Q8<a class="headerlink" href="#hw8q8" title="Permanent link"></a></h3>
+<h4 id="question-8">Question 8<a class="headerlink" href="#question-8" title="Permanent link"></a></h4>
+<p>设 <span class="arithmatex">\(f\)</span> 在包含 <span class="arithmatex">\([0,1]\)</span> 的开区间上二次可导，<span class="arithmatex">\(\vert f''\vert \le M\)</span>。记 <span class="arithmatex">\(I_k = \big[\frac{k-1}{n}, \frac kn\big]\)</span>，中点 <span class="arithmatex">\(m_k = \frac{2k-1}{2n}\)</span>。</p>
+<p><strong>对每个 <span class="arithmatex">\(x \in I_k\)</span> 用 Taylor（Lagrange 余项，Thm 2.4.6，L30 p42–47）在中点展开</strong>：</p>
+<div class="arithmatex">\[f(x) = f(m_k) + f'(m_k)(x - m_k) + \frac{f''(\xi_x)}{2}(x - m_k)^2,\qquad \xi_x \text{ 介于 } x \text{ 与 } m_k\]</div>
+<p><strong>在 <span class="arithmatex">\(I_k\)</span> 上积分</strong>。线性项因对称性消失：<span class="arithmatex">\(\int_{I_k}(x - m_k)dx = 0\)</span>。于是</p>
+<div class="arithmatex">\[\int_{I_k} f(x)\,dx - \frac1n f(m_k) = \int_{I_k}\frac{f''(\xi_x)}{2}(x-m_k)^2 dx\]</div>
+<p>（<span class="arithmatex">\(\xi_x\)</span> 依赖于 <span class="arithmatex">\(x\)</span> 没关系——它始终落在 <span class="arithmatex">\([0,1]\)</span> 内，处处有 <span class="arithmatex">\(\vert f''(\xi_x)\vert \le M\)</span>。）用 <span class="arithmatex">\(\vert\int\vert \le \int\vert\cdot\vert\)</span>（L17 p8）：</p>
+<div class="arithmatex">\[\Big\vert\int_{I_k} f\,dx - \frac{f(m_k)}{n}\Big\vert \le \frac{M}{2}\int_{(k-1)/n}^{k/n}(x - m_k)^2dx = \frac{M}{2}\cdot\frac{1}{12n^3} = \frac{M}{24n^3}\]</div>
+<p>（<span class="arithmatex">\(\int_{-h/2}^{h/2} t^2 dt = h^3/12\)</span>，<span class="arithmatex">\(h = 1/n\)</span>。）</p>
+<p><strong>求和</strong>：<span class="arithmatex">\(\displaystyle\int_0^1 f\,dx - \frac1n\sum_{k=1}^n f(m_k) = \sum_{k=1}^n\Big[\int_{I_k}f\,dx - \frac{f(m_k)}{n}\Big]\)</span>，故</p>
+<div class="arithmatex">\[\Big\vert\int_0^1 f\,dx - \frac1n\sum_{k=1}^n f\Big(\frac{2k-1}{2n}\Big)\Big\vert \le \sum_{k=1}^n \frac{M}{24n^3} = \frac{M}{24n^2} \qquad\blacksquare\]</div>
+<p><strong>备注</strong>：证明骨架与 L31 p42–45 的 Ex.1（<span class="arithmatex">\(\int f(\lambda u)\)</span> 的 Taylor 展开）完全同款——逐点展开 + 余项用 <span class="arithmatex">\(\vert f''\vert \le M\)</span> 一致放界 + 积分。误差常数 <span class="arithmatex">\(1/24\)</span> 来自 <span class="arithmatex">\(\int(x-m)^2 = h^3/12\)</span> 与系数 <span class="arithmatex">\(1/2\)</span> 的乘积。</p>
+<hr />
+<h3 id="hw9q1">HW9:Q1<a class="headerlink" href="#hw9q1" title="Permanent link"></a></h3>
+<h5 id="q1maclaurin-lagrange">Q1：Maclaurin 公式（Lagrange 余项，θ 显式）<a class="headerlink" href="#q1maclaurin-lagrange" title="Permanent link"></a></h5>
+<h6 id="a-excos-x5">(a) <span class="arithmatex">\(e^x\cos x\)</span>，5 阶<a class="headerlink" href="#a-excos-x5" title="Permanent link"></a></h6>
+<p>高阶导数逐次求（乘积法则，两项错位相消是节奏）：</p>
+<div class="arithmatex">\[f' = e^x(\cos x - \sin x),\quad f'' = -2e^x\sin x,\quad f''' = -2e^x(\sin x + \cos x)\]</div>
+<div class="arithmatex">\[f^{(4)} = -4e^x\cos x,\quad f^{(5)} = -4e^x(\cos x - \sin x),\quad f^{(6)} = 8e^x\sin x\]</div>
+<p>在 <span class="arithmatex">\(0\)</span> 处取值：<span class="arithmatex">\(1,\ 1,\ 0,\ -2,\ -4,\ -4\)</span>。故</p>
+<div class="arithmatex">\[P_5(x) = 1 + x - \frac{2x^3}{3!} - \frac{4x^4}{4!} - \frac{4x^5}{5!} = 1 + x - \frac{x^3}{3} - \frac{x^4}{6} - \frac{x^5}{30}\]</div>
+<div class="arithmatex">\[R_5 = \frac{f^{(6)}(\theta x)}{6!}x^6 = \frac{8e^{\theta x}\sin(\theta x)}{720}x^6 = \boxed{\frac{e^{\theta x}\sin(\theta x)}{90}\,x^6}\]</div>
+<p>（可写成 <span class="arithmatex">\(R_5 = \frac{2^{3}e^{\theta x}\sin(\theta x)}{6!}x^6\)</span>；数值验证：<span class="arithmatex">\(x=0.3\)</span> 时残差 <span class="arithmatex">\(/x^6 \approx 5.1\times10^{-4}\)</span>，落在 <span class="arithmatex">\((0,\ e^{0.3}\sin(0.3)/90 \approx 4.4\times10^{-3}]\)</span> 内 ✓）</p>
+<h6 id="b-ln12x4-x-frac12">(b) <span class="arithmatex">\(\ln(1+2x)\)</span>，4 阶（<span class="arithmatex">\(x &gt; -\frac12\)</span>）<a class="headerlink" href="#b-ln12x4-x-frac12" title="Permanent link"></a></h6>
+<div class="arithmatex">\[f' = \frac{2}{1+2x},\quad f'' = \frac{-4}{(1+2x)^2},\quad f''' = \frac{16}{(1+2x)^3},\quad f^{(4)} = \frac{-96}{(1+2x)^4},\quad f^{(5)} = \frac{960}{(1+2x)^5}\]</div>
+<div class="arithmatex">\[P_4(x) = 2x - \frac{4}{2}x^2 + \frac{16}{6}x^3 - \frac{96}{24}x^4 = \boxed{2x - 2x^2 + \frac{8}{3}x^3 - 4x^4}\]</div>
+<div class="arithmatex">\[R_4 = \frac{f^{(5)}(\theta x)}{5!}x^5 = \boxed{\frac{8x^5}{(1+2\theta x)^5}}\]</div>
+<h6 id="1-x-124-x1">&copy; <span class="arithmatex">\((1-x)^{-1/2}\)</span>，4 阶（<span class="arithmatex">\(x&lt;1\)</span>）<a class="headerlink" href="#1-x-124-x1" title="Permanent link"></a></h6>
+<p><span class="arithmatex">\(f^{(n)}(x) = \dfrac{(2n-1)!!}{2^n}(1-x)^{-\frac{2n+1}{2}}\)</span>（归纳可证：每求导一次，指数 <span class="arithmatex">\(-\frac12\to-\frac32\)</span> 且系数乘 <span class="arithmatex">\(\frac12\cdot(2n-1)\)</span>）。取值 <span class="arithmatex">\(f^{(n)}(0) = \frac{(2n-1)!!}{2^n}\)</span>：</p>
+<div class="arithmatex">\[P_4(x) = 1 + \frac x2 + \frac{3}{8}x^2 + \frac{5}{16}x^3 + \frac{35}{128}x^4\]</div>
+<p>（验证：<span class="arithmatex">\(\frac{3!!}{2^2\cdot 2!}\)</span> 型组合即 <span class="arithmatex">\(\frac{1\cdot3}{8},\ \frac{1\cdot3\cdot5}{16\cdot 6}\cdot\frac{1}{1}\)</span>……直接按 <span class="arithmatex">\(\frac{(2n-1)!!}{2^n n!}\)</span> 系数核对：<span class="arithmatex">\(\frac{3}{8},\ \frac{15}{48},\ \frac{105}{384}\)</span> ✓）</p>
+<div class="arithmatex">\[R_4 = \frac{f^{(5)}(\theta x)}{5!}x^5 = \frac{1}{120}\cdot\frac{945}{32}(1-\theta x)^{-11/2}x^5 = \boxed{\frac{63}{256}\cdot\frac{x^5}{(1-\theta x)^{11/2}}}\]</div>
+<h6 id="d-arctan-x4">(d) <span class="arithmatex">\(\arctan x\)</span>，4 阶<a class="headerlink" href="#d-arctan-x4" title="Permanent link"></a></h6>
+<p><span class="arithmatex">\(\arctan x\)</span> 的偶数阶导数在 0 全为 0（奇函数），逐阶求导到 5 阶：</p>
+<div class="arithmatex">\[f''' = \frac{6x^2-2}{(1+x^2)^3},\qquad f^{(4)} = \frac{24x(1-x^2)}{(1+x^2)^4},\qquad f^{(5)} = \frac{24(1-10x^2+5x^4)}{(1+x^2)^5}\]</div>
+<p><span class="arithmatex">\(f(0)=f''(0)=f^{(4)}(0)=0\)</span>，<span class="arithmatex">\(f'(0)=1\)</span>，<span class="arithmatex">\(f'''(0)=-2\)</span>：</p>
+<div class="arithmatex">\[P_4(x) = \boxed{x - \frac{x^3}{3}},\qquad R_4 = \frac{f^{(5)}(\theta x)}{5!}x^5 = \boxed{\frac{x^5\big(1-10\theta^2x^2+5\theta^4x^4\big)}{5(1+\theta^2x^2)^5}}\]</div>
+<p><strong>另解（更省力，不用算 <span class="arithmatex">\(f^{(5)}\)</span>）</strong>：<span class="arithmatex">\(f\)</span> 是奇函数 ⟹ <span class="arithmatex">\(f^{(4)}(0)=0\)</span> ⟹ <span class="arithmatex">\(P_4 = P_3\)</span>，于是 <span class="arithmatex">\(R_4 = R_3\)</span>，可用 <strong>3 阶 Lagrange 形式</strong>（只需 <span class="arithmatex">\(f^{(4)}\)</span>）：</p>
+<div class="arithmatex">\[R_4(x) = R_3(x) = \frac{f^{(4)}(\theta x)}{4!}x^4 = \frac{\theta\,x^5\,(1-\theta^2x^2)}{(1+\theta^2x^2)^4}\]</div>
+<p>这是精确恒等式（两个 θ 可以不同），且误差界更好算：只需 max <span class="arithmatex">\(\vert f^{(4)}\vert\)</span>。一般规律：<strong>中间系数为零时降一阶用余项</strong>——sin/cos 的标准表（L30 p48–50）就是按这个原理写的。若作业严格要求 4 阶形式的 <span class="arithmatex">\(f^{(5)}(\theta x)\)</span>，再回到上面的主解。</p>
+<hr />
+<h3 id="hw9q2">HW9:Q2<a class="headerlink" href="#hw9q2" title="Permanent link"></a></h3>
+<h5 id="q2taylor-peano">Q2：Taylor 多项式（Peano 余项）<a class="headerlink" href="#q2taylor-peano" title="Permanent link"></a></h5>
+<h6 id="a-esin-x5">(a) <span class="arithmatex">\(e^{\sin x}\)</span>，5 阶<a class="headerlink" href="#a-esin-x5" title="Permanent link"></a></h6>
+<p>嵌套展开：<span class="arithmatex">\(u = \sin x = x - \frac{x^3}{6} + \frac{x^5}{120} + o(x^5)\)</span>，代入 <span class="arithmatex">\(e^u = 1 + u + \frac{u^2}{2} + \frac{u^3}{6} + \frac{u^4}{24} + \frac{u^5}{120} + o(x^5)\)</span>（<span class="arithmatex">\(u = O(x)\)</span> 保证外层余项被压进 <span class="arithmatex">\(o(x^5)\)</span>）：</p>
+<div class="arithmatex">\[u^2 = x^2 - \frac{x^4}{3} + o(x^5),\qquad u^3 = x^3 - \frac{x^5}{2} + o(x^5),\qquad u^4 = x^4 + o(x^5),\qquad u^5 = x^5 + o(x^5)\]</div>
+<p>逐项合并：<span class="arithmatex">\(x^3\)</span>：<span class="arithmatex">\(-\frac16 + \frac16 = 0\)</span>；<span class="arithmatex">\(x^4\)</span>：<span class="arithmatex">\(-\frac16 + \frac{1}{24} = -\frac18\)</span>；<span class="arithmatex">\(x^5\)</span>：<span class="arithmatex">\(\frac{1}{120} - \frac{1}{12} + \frac{1}{120} = -\frac{1}{15}\)</span>。</p>
+<div class="arithmatex">\[\boxed{e^{\sin x} = 1 + x + \frac{x^2}{2} - \frac{x^4}{8} - \frac{x^5}{15} + o(x^5)}\]</div>
+<h6 id="b-cosex4">(b) <span class="arithmatex">\(\cos(e^x)\)</span>，4 阶<a class="headerlink" href="#b-cosex4" title="Permanent link"></a></h6>
+<p><strong>关键坑</strong>：<span class="arithmatex">\(e^x \to 1 \ne 0\)</span>，不能把 <span class="arithmatex">\(\cos\)</span> 在 0 处展开套 <span class="arithmatex">\(u = e^x\)</span>——必须按 <span class="arithmatex">\(\cos(1 + w)\)</span> 展开基点为 1，<span class="arithmatex">\(w = e^x - 1\)</span>：</p>
+<div class="arithmatex">\[\cos(e^x) = \cos 1\cos w - \sin 1\sin w = \cos 1 - \sin 1\cdot w - \frac{\cos 1}{2}w^2 + \frac{\sin 1}{6}w^3 + \frac{\cos 1}{24}w^4 + o(x^4)\]</div>
+<p>其中 <span class="arithmatex">\(w = x + \frac{x^2}{2} + \frac{x^3}{6} + \frac{x^4}{24} + o(x^4)\)</span>，<span class="arithmatex">\(w^2 = x^2 + x^3 + \frac{7}{12}x^4 + o(x^4)\)</span>，<span class="arithmatex">\(w^3 = x^3 + \frac32 x^4 + o(x^4)\)</span>，<span class="arithmatex">\(w^4 = x^4 + o(x^4)\)</span>。</p>
+<p>合并（<span class="arithmatex">\(x^3\)</span> 的 <span class="arithmatex">\(\sin 1\)</span> 项 <span class="arithmatex">\(\mp\frac16\mp\frac16\)</span> 恰好相消）：</p>
+<div class="arithmatex">\[\boxed{\cos(e^x) = \cos 1 - \sin 1\cdot x - \frac{\sin 1 + \cos 1}{2}x^2 - \frac{\cos 1}{2}x^3 + \frac{5\sin 1 - 6\cos 1}{24}x^4 + o(x^4)}\]</div>
+<p>数值验证：<span class="arithmatex">\(x = 0.2\)</span> 时残差 <span class="arithmatex">\(\approx 5.2\times 10^{-5}\)</span>，与 <span class="arithmatex">\(x^5\)</span> 同阶 ✓。（<span class="arithmatex">\(\sin 1,\ \cos 1\)</span> 保留原值即可，不必代数值。）</p>
+<h6 id="arcsin-x26">&copy; <span class="arithmatex">\((\arcsin x)^2\)</span>，6 阶<a class="headerlink" href="#arcsin-x26" title="Permanent link"></a></h6>
+<p><span class="arithmatex">\(\arcsin x = x + \frac{x^3}{6} + \frac{3x^5}{40} + o(x^5)\)</span>（L26 的标准展开，或由 <span class="arithmatex">\((\arcsin x)' = (1-x^2)^{-1/2}\)</span> 用 Q1&copy; 逐项积分得到）。平方：</p>
+<div class="arithmatex">\[(\arcsin x)^2 = x^2 + 2\cdot x\cdot\frac{x^3}{6} + \frac{x^6}{36} + 2\cdot x\cdot\frac{3x^5}{40} + o(x^6) = x^2 + \frac{x^4}{3} + x^6\Big(\frac{1}{36} + \frac{3}{20}\Big) + o(x^6)\]</div>
+<div class="arithmatex">\[\boxed{(\arcsin x)^2 = x^2 + \frac{x^4}{3} + \frac{8x^6}{45} + o(x^6)}\]</div>
+<h6 id="d-xxx0-x1-4-taylor">(d) <span class="arithmatex">\(x^x\)</span>（<span class="arithmatex">\(x&gt;0\)</span>）在 <span class="arithmatex">\(x=1\)</span> 的 4 阶 Taylor<a class="headerlink" href="#d-xxx0-x1-4-taylor" title="Permanent link"></a></h6>
+<p>写 <span class="arithmatex">\(x^x = e^{x\ln x}\)</span>，令 <span class="arithmatex">\(t = x - 1\)</span>：<span class="arithmatex">\(x\ln x = (1+t)\ln(1+t) = (1+t)\big(t - \frac{t^2}{2} + \frac{t^3}{3} - \frac{t^4}{4}\big) + o(t^4) = t + \frac{t^2}{2} - \frac{t^3}{6} + \frac{t^4}{12} + o(t^4)\)</span>。</p>
+<p>代入 <span class="arithmatex">\(e^u = 1 + u + \frac{u^2}{2} + \frac{u^3}{6} + \frac{u^4}{24} + o(t^4)\)</span>，其中 <span class="arithmatex">\(u^2 = t^2 + t^3 - \frac{t^4}{12} + o(t^4)\)</span>，<span class="arithmatex">\(u^3 = t^3 + \frac32 t^4 + o(t^4)\)</span>，<span class="arithmatex">\(u^4 = t^4 + o(t^4)\)</span>：</p>
+<div class="arithmatex">\[x^x = 1 + t + t^2 + t^3\Big(-\frac16 + \frac12 + \frac16\Big) + t^4\Big(\frac{1}{12} - \frac{1}{24} + \frac14 + \frac{1}{24}\Big) + o(t^4)\]</div>
+<div class="arithmatex">\[\boxed{x^x = 1 + (x-1) + (x-1)^2 + \frac{(x-1)^3}{2} + \frac{(x-1)^4}{3} + o\big((x-1)^4\big)}\]</div>
+<hr />
+<h3 id="hw9q7">HW9:Q7<a class="headerlink" href="#hw9q7" title="Permanent link"></a></h3>
+<h5 id="q7-h">Q7：余项中 θ(h) 的唯一性与极限<a class="headerlink" href="#q7-h" title="Permanent link"></a></h5>
+<p>设 <span class="arithmatex">\(f\in C^{n+2}(I)\)</span>，<span class="arithmatex">\(f^{(n+2)} &gt; 0\)</span>，<span class="arithmatex">\(x_0\in I\)</span>。</p>
+<h6 id="a">(a) 存在性与唯一性<a class="headerlink" href="#a" title="Permanent link"></a></h6>
+<p><strong>存在性</strong>：这就是 <span class="arithmatex">\(n\)</span> 阶 Taylor–Lagrange 定理的直接结论（<span class="arithmatex">\(f\)</span> 有直到 <span class="arithmatex">\(n+1\)</span> 阶导数、<span class="arithmatex">\(f^{(n+1)}\)</span> 连续，L31 Thm 2.4.6）：对每个 <span class="arithmatex">\(h \ne 0\)</span>，存在 <span class="arithmatex">\(\theta\in(0,1)\)</span> 使</p>
+<div class="arithmatex">\[f(x_0+h) - \sum_{k=0}^n\frac{f^{(k)}(x_0)}{k!}h^k = \frac{f^{(n+1)}(x_0+\theta h)}{(n+1)!}h^{n+1}\]</div>
+<p><strong>唯一性</strong>：记 <span class="arithmatex">\(V(h) = \dfrac{(n+1)!}{h^{n+1}}\Big(f(x_0+h) - \sum_{k=0}^n\frac{f^{(k)}(x_0)}{k!}h^k\Big)\)</span>（<span class="arithmatex">\(h\)</span> 固定时是常数）。若 <span class="arithmatex">\(\theta_1\ne\theta_2\)</span> 都满足要求，则 <span class="arithmatex">\(f^{(n+1)}(x_0+\theta_1h) = f^{(n+1)}(x_0+\theta_2h) = V\)</span>。</p>
+<p>由 <span class="arithmatex">\(f^{(n+2)} &gt; 0\)</span> 与 MVT（L14/Prop 1.2.x：导数恒正 ⟹ 严格增），<span class="arithmatex">\(f^{(n+1)}\)</span> 在 <span class="arithmatex">\(I\)</span> 上<strong>严格递增</strong>，故单射：<span class="arithmatex">\(f^{(n+1)}(x_0+\theta_1h) = f^{(n+1)}(x_0+\theta_2h) \Rightarrow x_0+\theta_1h = x_0+\theta_2h \Rightarrow \theta_1 = \theta_2\)</span>（注意 <span class="arithmatex">\(h&lt;0\)</span> 时 <span class="arithmatex">\(x_0+\theta h\)</span> 随 <span class="arithmatex">\(\theta\)</span> 递减，但仍是单射）。<span class="arithmatex">\(\blacksquare\)</span></p>
+<h6 id="b-lim_hto0thetah-frac1n2">(b) <span class="arithmatex">\(\lim_{h\to0}\theta(h) = \frac{1}{n+2}\)</span><a class="headerlink" href="#b-lim_hto0thetah-frac1n2" title="Permanent link"></a></h6>
+<p>两端同时 Taylor 到 <span class="arithmatex">\(n+2\)</span> 阶（<span class="arithmatex">\(f\in C^{n+2}\)</span> 保证 Peano 余项）：</p>
+<p><strong>左</strong>（用余项的定义式，再展开 <span class="arithmatex">\(f^{(n+1)}\)</span>；<span class="arithmatex">\(f^{(n+1)}\in C^1\)</span> 故 <span class="arithmatex">\(f^{(n+1)}(x_0+s) = f^{(n+1)}(x_0) + f^{(n+2)}(x_0)s + o(s)\)</span>，<span class="arithmatex">\(s = \theta h\to0\)</span> 关于 <span class="arithmatex">\(\theta\in(0,1)\)</span> 一致）：</p>
+<div class="arithmatex">\[f^{(n+1)}(x_0+\theta h)\frac{h^{n+1}}{(n+1)!} = \frac{f^{(n+1)}(x_0)}{(n+1)!}h^{n+1} + \frac{f^{(n+2)}(x_0)}{(n+1)!}\,\theta(h)\,h^{n+2} + o(h^{n+2})\]</div>
+<p><strong>右</strong>（直接对 <span class="arithmatex">\(f\)</span> 用 <span class="arithmatex">\(n+2\)</span> 阶 Peano）：</p>
+<div class="arithmatex">\[f(x_0+h) - \sum_{k=0}^n\frac{f^{(k)}(x_0)}{k!}h^k = \frac{f^{(n+1)}(x_0)}{(n+1)!}h^{n+1} + \frac{f^{(n+2)}(x_0)}{(n+2)!}h^{n+2} + o(h^{n+2})\]</div>
+<p>两式相等，消去首项，除以 <span class="arithmatex">\(h^{n+2}\)</span>：</p>
+<div class="arithmatex">\[\frac{f^{(n+2)}(x_0)}{(n+1)!}\,\theta(h) = \frac{f^{(n+2)}(x_0)}{(n+2)!} + o(1)\]</div>
+<p><span class="arithmatex">\(f^{(n+2)}(x_0) &gt; 0\)</span> 可除：</p>
+<div class="arithmatex">\[\boxed{\lim_{h\to0}\theta(h) = \frac{(n+1)!}{(n+2)!} = \frac{1}{n+2}}\]</div>
+<p>（几何直觉：<span class="arithmatex">\(f^{(n+2)} &gt; 0\)</span> 使 <span class="arithmatex">\(f^{(n+1)}\)</span> 增，余项积分 <span class="arithmatex">\(\int_0^1 f^{(n+1)}(x_0+th)h^{n+1}\frac{(1-t)^{?}}{?}\)</span>——θ 落在使"加权平均"成立的位置，靠近 <span class="arithmatex">\(\frac{1}{n+2}\)</span> 而非 <span class="arithmatex">\(\frac12\)</span>。<span class="arithmatex">\(n=0\)</span> 时退化为熟悉的事实：<span class="arithmatex">\(f(x_0+h) = f(x_0) + f'(x_0+\theta h)h\)</span> 的 <span class="arithmatex">\(\theta\to\frac12\)</span>。）</p>
+<hr />
+<h3 id="hw9q8">HW9:Q8<a class="headerlink" href="#hw9q8" title="Permanent link"></a></h3>
+<h5 id="q8-e-1x2">Q8：平坦函数 <span class="arithmatex">\(e^{-1/x^2}\)</span><a class="headerlink" href="#q8-e-1x2" title="Permanent link"></a></h5>
+<h6 id="a-fin-cinfty-p_n-equiv-0">(a) <span class="arithmatex">\(f\in C^\infty\)</span> 且所有 <span class="arithmatex">\(P_n \equiv 0\)</span><a class="headerlink" href="#a-fin-cinfty-p_n-equiv-0" title="Permanent link"></a></h6>
+<p><strong>第一步（<span class="arithmatex">\(x\ne0\)</span> 处的结构）</strong>：归纳证明</p>
+<div class="arithmatex">\[f^{(k)}(x) = R_k\Big(\frac1x\Big)e^{-1/x^2}\qquad(x\ne0)\]</div>
+<p>其中 <span class="arithmatex">\(R_k\)</span> 是多项式。基础：<span class="arithmatex">\(f'(x) = \frac{2}{x^3}e^{-1/x^2}\)</span>，<span class="arithmatex">\(R_1(u) = 2u^3\)</span>。归纳：<span class="arithmatex">\(\frac{d}{dx}\big[R_k(\frac1x)e^{-1/x^2}\big] = \Big[-\frac{1}{x^2}R_k'(\frac1x) + \frac{2}{x^3}R_k(\frac1x)\Big]e^{-1/x^2} = R_{k+1}(\frac1x)e^{-1/x^2}\)</span> ✓。</p>
+<p><strong>第二步（关键极限）</strong>：对任意 <span class="arithmatex">\(m\)</span>，<span class="arithmatex">\(\lim_{u\to\pm\infty}u^m e^{-u^2} = 0\)</span>。证明：由 <span class="arithmatex">\(e^{v} = \sum\frac{v^k}{k!} \ge \frac{v^{m+1}}{(m+1)!}\)</span>（<span class="arithmatex">\(v = u^2 &gt; 0\)</span>）得 <span class="arithmatex">\(u^{2m}e^{-u^2} \le \frac{(m+1)!}{u^2}\to 0\)</span>；奇数次幂取绝对值同理。（多项式 × 高斯衰减 ⟹ 0。）</p>
+<p><strong>第三步（<span class="arithmatex">\(f^{(k)}(0) = 0\)</span> 的归纳）</strong>：<span class="arithmatex">\(f(0) = 0\)</span>。设 <span class="arithmatex">\(f^{(k-1)}(0) = 0\)</span>，则</p>
+<div class="arithmatex">\[f^{(k)}(0) = \lim_{x\to0}\frac{f^{(k-1)}(x) - f^{(k-1)}(0)}{x} = \lim_{x\to0}\frac{1}{x}R_{k-1}\Big(\frac1x\Big)e^{-1/x^2} = \lim_{u\to\pm\infty}u\,R_{k-1}(u)\,e^{-u^2} = 0\]</div>
+<p>（第二步，<span class="arithmatex">\(uR_{k-1}(u)\)</span> 仍是多项式。）同时 <span class="arithmatex">\(\lim_{x\to0}f^{(k)}(x) = \lim u\text{-型} = 0 = f^{(k)}(0)\)</span>，故每个 <span class="arithmatex">\(f^{(k)}\)</span> 在 0 连续。归纳完成：<span class="arithmatex">\(f\in C^\infty(\mathbb{R})\)</span>。</p>
+<p><strong>Taylor 多项式</strong>：所有系数 <span class="arithmatex">\(f^{(k)}(0) = 0\)</span>，故</p>
+<div class="arithmatex">\[\boxed{P_n(x) \equiv 0\qquad\text{对一切 } n \ge 0}\]</div>
+<h6 id="b-f-p_n-oxn-taylor-f">(b) <span class="arithmatex">\(f = P_n + o(x^n)\)</span> 成立，但 Taylor 级数不收敛到 <span class="arithmatex">\(f\)</span><a class="headerlink" href="#b-f-p_n-oxn-taylor-f" title="Permanent link"></a></h6>
+<p>对每个固定 <span class="arithmatex">\(n\)</span>：<span class="arithmatex">\(f(x) - P_n(x) = e^{-1/x^2}\)</span>，且</p>
+<div class="arithmatex">\[\frac{e^{-1/x^2}}{x^n} = u^n e^{-u^2}\Big(u = \tfrac1x\Big)\to 0 \quad(u\to\pm\infty)\]</div>
+<p>（第二步）。故 <span class="arithmatex">\(f(x) = P_n(x) + o(x^n)\)</span> 对一切 <span class="arithmatex">\(n\)</span> 成立 ✓。</p>
+<p><strong>但不存在这样的 <span class="arithmatex">\(\delta\)</span></strong>：<span class="arithmatex">\(P_n \equiv 0\)</span>，所以 <span class="arithmatex">\(\lim_{n\to\infty}P_n(x) = 0\)</span> 对每个 <span class="arithmatex">\(x\)</span> 成立。而对任何 <span class="arithmatex">\(\delta &gt; 0\)</span>，取 <span class="arithmatex">\(x_0\in(0,\delta)\)</span>：<span class="arithmatex">\(f(x_0) = e^{-1/x_0^2} &gt; 0 \ne 0\)</span>。故</p>
+<div class="arithmatex">\[\boxed{\text{不存在 } \delta &gt; 0 \text{ 使 } f = \lim_n P_n \text{ 在 } (-\delta, \delta)\setminus\{0\} \text{ 上成立}}\]</div>
+<p><strong>概念点</strong>：这是"光滑 ≠ 解析"的标准反例。Peano 余项 <span class="arithmatex">\(o(x^n)\)</span> 只对<strong>每个固定的 <span class="arithmatex">\(n\)</span></strong> 成立，对 <span class="arithmatex">\(n\)</span> 没有任何一致控制；Taylor 级数在这里每项都收（全为 0），但不收敛到函数本身。对比：HW8 Q1&copy; 展示了"展开存在但 <span class="arithmatex">\(f''(0)\)</span> 不存在"；本题展示"任意阶展开存在但级数失效"——两个方向的"展开 ≠ 唯一确定性"。</p>
+<hr />
+<h3 id="hw9q9">HW9:Q9<a class="headerlink" href="#hw9q9" title="Permanent link"></a></h3>
+<h5 id="q9extra-peano-f0-2a">Q9（Extra）：二阶 Peano 展开是否强制 <span class="arithmatex">\(f''(0) = 2a\)</span>？<a class="headerlink" href="#q9extra-peano-f0-2a" title="Permanent link"></a></h5>
+<p><strong>否</strong>。反例：</p>
+<div class="arithmatex">\[f(x) = ax^2 + x^3\sin\frac1x\ (x\ne0),\qquad f(0) = 0\]</div>
+<p><strong>验证 <span class="arithmatex">\(f\in C^1(-1,1)\)</span></strong>：<span class="arithmatex">\(f'(x) = 2ax + 3x^2\sin\frac1x - x\cos\frac1x\ (x\ne0)\)</span>；<span class="arithmatex">\(f'(0) = \lim_{x\to0}\frac{f(x)}{x} = \lim\big(ax + x^2\sin\frac1x\big) = 0\)</span>。且 <span class="arithmatex">\(\vert f'(x)\vert \le 2a\vert x\vert + 3x^2 + \vert x\vert \to 0 = f'(0)\)</span>，<span class="arithmatex">\(f'\)</span> 在 0 连续 ✓。</p>
+<p><strong>验证展开</strong>：<span class="arithmatex">\(f(x) = 0 + 0\cdot x + ax^2 + x^3\sin\frac1x\)</span>，而 <span class="arithmatex">\(\vert x^3\sin\frac1x\vert \le \vert x\vert^3 = o(x^2)\)</span> ✓。所以 <span class="arithmatex">\(f(x) = f(0) + f'(0)x + ax^2 + o(x^2)\)</span> 成立，<span class="arithmatex">\(a\)</span> 就是那个系数。</p>
+<p><strong>但 <span class="arithmatex">\(f''(0)\)</span> 不存在</strong>：</p>
+<div class="arithmatex">\[\frac{f'(x) - f'(0)}{x} = 2a + 3x\sin\frac1x - \cos\frac1x\]</div>
+<p>沿 <span class="arithmatex">\(x_k = \frac{1}{2k\pi}\)</span>：<span class="arithmatex">\(\cos\frac1{x_k} = 1\)</span>，极限 <span class="arithmatex">\(2a - 1\)</span>；沿 <span class="arithmatex">\(x_k' = \frac{1}{(2k+1)\pi}\)</span>：<span class="arithmatex">\(\cos = -1\)</span>，极限 <span class="arithmatex">\(2a + 1\)</span>。二阶差商极限不存在。<span class="arithmatex">\(\blacksquare\)</span></p>
+<p><strong>评注</strong>：(1) 这正是 HW8 Q1&copy; 的现象——<strong>二阶 Peano 导数</strong>（展开系数）不必是经典二阶导数；展开的定义不要求可导性。(2) 反过来若<strong>额外假设</strong> <span class="arithmatex">\(f''(0)\)</span> 存在，则它必等于 <span class="arithmatex">\(2a\)</span>：对 <span class="arithmatex">\(f'\)</span> 在 0 用一阶 Taylor（或对 <span class="arithmatex">\(\frac{f(x)-f(0)-f'(0)x}{x^2}\to a\)</span> 用 L'Hôpital 一次），得 <span class="arithmatex">\(f''(0)/2 = a\)</span>。缺的永远只是存在性，不是值。</p>
+<hr />
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      MAT1011 · 2026 Fall
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.instant", "navigation.top", "content.code.copy", "search.highlight"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../assets/vendor/mathjax-config.js"></script>
+      
+        <script src="../assets/vendor/mathjax/tex-mml-chtml.js"></script>
+      
+        <script src="../assets/lang-switch.js"></script>
+      
+    
+  </body>
+</html>

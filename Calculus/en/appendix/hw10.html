@@ -1,0 +1,7057 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="MAT1011 Honors Calculus I — bilingual knowledge base (English edition)">
+      
+      
+        <meta name="author" content="MAT1011">
+      
+      
+        <link rel="canonical" href="https://0100-000-1011.github.io/AcaDocs/Calculus/appendix/hw10.html">
+      
+      
+        <link rel="prev" href="hw9.html">
+      
+      
+        <link rel="next" href="hw11.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>HW10 - MAT1011 Wiki (EN)</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Fira+Sans:300,300i,400,400i,700,700i%7CFira+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Fira Sans";--md-code-font:"Fira Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/oi-theme.css">
+    
+      <link rel="stylesheet" href="../assets/lang-switch.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="white" data-md-color-accent="red">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#mat1011-hw10-2026-fall-11-26-1800" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="MAT1011 Wiki (EN)" class="md-header__button md-logo" aria-label="MAT1011 Wiki (EN)" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.91V17h2V9M5 13.18v4L12 21l7-3.82v-4L12 17z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            MAT1011 Wiki (EN)
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              HW10
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="white" data-md-color-accent="red"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="blue"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../index.html" class="md-tabs__link">
+          
+  
+  
+  Home
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../limits/index.html" class="md-tabs__link">
+          
+  
+  
+  Limits and Continuity
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../derivative/index.html" class="md-tabs__link">
+          
+  
+  
+  Derivatives and Differentials
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../integration/index.html" class="md-tabs__link">
+          
+  
+  
+  Integration
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../transcendental/index.html" class="md-tabs__link">
+          
+  
+  
+  Transcendental Functions
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../lhopital-taylor/index.html" class="md-tabs__link">
+          
+  
+  
+  L'Hôpital, Infinitesimals and Taylor
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../integral-tech/index.html" class="md-tabs__link">
+          
+  
+  
+  Integration Techniques
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../improper/index.html" class="md-tabs__link">
+          
+  
+  
+  Improper Integrals
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../ode/index.html" class="md-tabs__link">
+          
+  
+  
+  Ordinary Differential Equations
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="MAT1011 Wiki (EN)" class="md-nav__button md-logo" aria-label="MAT1011 Wiki (EN)" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.91V17h2V9M5 13.18v4L12 21l7-3.82v-4L12 17z"/></svg>
+
+    </a>
+    MAT1011 Wiki (EN)
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Home
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introduction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../map.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Knowledge map
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../symbols.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Symbol table
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_1_4" id="__nav_1_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_1_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_1_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Appendix
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_4_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_1_4_2" id="__nav_1_4_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Index and quick reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_1_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Index and quick reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="qa-index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Q&A master index
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="qa-language.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Terminology & phrasing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="lecture-toc.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture table of contents
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="theorem-index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Theorem index
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="example-index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Example compendium
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="concept-qa.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Concept Q&A
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="practice.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practice integrals
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_4_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_1_4_3" id="__nav_1_4_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Homework solutions archive
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_1_4_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_1_4_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Homework solutions archive
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_4_3_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_1_4_3_1" id="__nav_1_4_3_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW4
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_1_4_3_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_4_3_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    HW4
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="hw4-q2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Q2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="hw4-q7.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Q7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="hw4-q8.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Q8
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="hw4-q11.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Q11
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="hw4-thomas.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Thomas answers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_4_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_1_4_3_2" id="__nav_1_4_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW5
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_1_4_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_4_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    HW5
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="hw5.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Full solutions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="hw5-q2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Q2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="hw6.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="hw7.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="hw8.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW8
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="hw9.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW9
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW10
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="hw10.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW10
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        速查表
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q1
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Q1">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-displaystyleint_23-xsqrt4x-x2dx" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (a) \(\displaystyle\int_2^3 x\sqrt{4x-x^2}\,dx\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-displaystyleint_0sqrt3-1fracdxx1sqrtx22x2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (b) \(\displaystyle\int_0^{\sqrt3-1}\frac{dx}{(x+1)\sqrt{x^2+2x+2}}\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#displaystyleint_23fracsqrtx2-2xx-1dx" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        &copy; \(\displaystyle\int_2^3\frac{\sqrt{x^2-2x}}{x-1}\,dx\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-displaystyleintsqrtx2a2dxquada0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (d) \(\displaystyle\int\sqrt{x^2+a^2}\,dx\quad(a&gt;0)\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e-displaystyleintfracdxsqrtx2-a2quada0-vert-xverta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (e) \(\displaystyle\int\frac{dx}{\sqrt{x^2-a^2}}\quad(a&gt;0,\ \vert x\vert&gt;a)\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q2
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Q2">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-displaystyleint_01fracdxx12x2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (a) \(\displaystyle\int_0^1\frac{dx}{(x+1)^2(x+2)}\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-displaystyleint_01frac3x2x1x21x22x2dx" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (b) \(\displaystyle\int_0^1\frac{3x^2+x+1}{(x^2+1)(x^2+2x+2)}\,dx\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#displaystyleint_01fracx32x31dx" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        &copy; \(\displaystyle\int_0^1\frac{x^3+2}{x^3+1}\,dx\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-displaystyleint_-10fracdxx22x22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (d) \(\displaystyle\int_{-1}^0\frac{dx}{(x^2+2x+2)^2}\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q3
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Q3">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (a) 收敛性
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (b) 对称截断极限
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q4
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Q4">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (a)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (b)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q5
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Q5">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#s_n" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        \((s_n)\) 收敛
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#t_n" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        \((t_n)\) 发散
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q6
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q7
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q8
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q9
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Q9">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-fge0int_1infty-f-iff-a_n-cauchy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (a) \(f\ge0\)：\(\int_1^\infty f\) 收敛 \(\iff (a_n)\) Cauchy
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (b) 构造
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q10
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#thomas-textbook-exercises" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Thomas Textbook Exercises
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Thomas Textbook Exercises">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#84-14-displaystyleintfrac2dxx3sqrtx2-1-x1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.4 #14 \(\displaystyle\int\frac{2\,dx}{x^3\sqrt{x^2-1}}\ (x&gt;1)\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#84-30-displaystyleintfrac6dt9t212" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.4 #30 \(\displaystyle\int\frac{6\,dt}{(9t^2+1)^2}\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#84-36-displaystyleint_ln34ln43fracetdt1e2t32" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.4 #36 \(\displaystyle\int_{\ln(3/4)}^{\ln(4/3)}\frac{e^t\,dt}{(1+e^{2t})^{3/2}}\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#85-20-displaystyleintfracx2dxx-1x22x1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.5 #20 \(\displaystyle\int\frac{x^2\,dx}{(x-1)(x^2+2x+1)}\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#85-32-displaystyleintfractheta4-4theta32theta2-3theta1theta213dtheta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.5 #32 \(\displaystyle\int\frac{\theta^4-4\theta^3+2\theta^2-3\theta+1}{(\theta^2+1)^3}\,d\theta\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#88-16-displaystyleint_02fracs1sqrt4-s2ds" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.8 #16 \(\displaystyle\int_0^2\frac{s+1}{\sqrt{4-s^2}}\,ds\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#88-18-displaystyleint_1inftyfracdxxsqrtx2-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.8 #18 \(\displaystyle\int_1^\infty\frac{dx}{x\sqrt{x^2-1}}\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        写题提醒
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="hw11.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW11
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="hw12.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW12
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_4_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_1_4_4" id="__nav_1_4_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture maps
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_1_4_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_4_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Lecture maps
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="map-hw4.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW4 lecture map
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="map-hw5.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW5 lecture map
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="map-hw7.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW7 lecture map
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="map-hw8.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW8 lecture map
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="map-hw9.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW9 lecture map
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="map-hw11.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW11 lecture map
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_4_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_1_4_5" id="__nav_1_4_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Original PDFs and course documents
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_1_4_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_4_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Original PDFs and course documents
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="course-info.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Course information and original PDFs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="homework-pdfs.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Homework assignment PDFs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="tutorials.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tutorial materials
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Limits and Continuity
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Limits and Continuity
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limits/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Theme overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Limits: intuition and definition
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Limits: intuition and definition
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limits/three-failures.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Intuition, and three ways a limit fails
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limits/epsilon-delta.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The ε–δ definition of a limit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Limit laws and existence
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Limit laws and existence
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limits/limit-laws.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Limit laws and the squeeze theorem
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limits/one-sided.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    One-sided limits
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limits/important-limit.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The important limit sinθ/θ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4" id="__nav_2_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Continuity
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Continuity
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limits/continuity-def.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Definition of continuity and discontinuity points
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limits/continuity-props.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Operations and composition of continuous functions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limits/ivt.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Intermediate Value Theorem (IVT)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limits/infinity-asymptote.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Infinite limits and asymptotes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limits/sequence-limit.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sequence limits and supremum theorems
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limits/qa-limits.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Selected Q&A for this theme
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Derivatives and Differentials
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Derivatives and Differentials
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Theme overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Derivatives and rules
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Derivatives and rules
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/derivative-def.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Definition of the derivative
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/derivative-rules.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Differentiation rules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/derivative-mvt-ex.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Derivative limits and MVT proof problems
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Differentials, linearization and infinitesimals
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Differentials, linearization and infinitesimals
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/linearization.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Linearization and differentials
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/bigO-littleo.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Big O and little o
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mean value theorems
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Mean value theorems
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/extremum-fermat.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extrema and Fermat's theorem
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/mvt.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rolle, Lagrange and Cauchy mean value theorems
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Applications of derivatives
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Applications of derivatives
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/monotonicity.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Monotonicity: first and second derivative tests
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/convexity.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Convexity, concavity and inflection points
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/curve-sketching.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Curve sketching
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/newton.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Newton's method
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/antiderivative.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Antiderivatives and the indefinite integral
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../derivative/qa-derivative.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Selected Q&A for this theme
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Integration
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Integration
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Theme overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Definition of the definite integral and integrability
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Definition of the definite integral and integrability
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/riemann-sum.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Area, partitions and Riemann sums
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/integrability.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Integrable and non-integrable functions, Darboux sums
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/uniform-continuity.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Uniform continuity and the Heine–Cantor theorem
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Properties of the definite integral and the Fundamental Theorem
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Properties of the definite integral and the Fundamental Theorem
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/integral-props.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Properties and inequalities of definite integrals
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/ftc.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Fundamental Theorem of Calculus (FTC)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_4" id="__nav_4_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Techniques of integration
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Techniques of integration
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/substitution.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Integration by substitution
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/by-parts.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Integration by parts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_5" id="__nav_4_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Applications of the definite integral
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Applications of the definite integral
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/area-volume.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Area and volume
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/arc-surface-physics.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Arc length, surfaces of revolution and physical applications
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/qa-integration.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Selected Q&A for this theme
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Transcendental Functions
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Transcendental Functions
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transcendental/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Theme overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inverse functions, logarithms and exponentials
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Inverse functions, logarithms and exponentials
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transcendental/inverse-function.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inverse functions and their derivatives
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transcendental/logarithm.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The logarithmic function ln
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transcendental/exponential.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Exponential functions and general powers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inverse trigonometric and hyperbolic functions
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Inverse trigonometric and hyperbolic functions
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transcendental/inverse-trig.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inverse trigonometric functions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transcendental/hyperbolic.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hyperbolic functions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    L'Hôpital, Infinitesimals and Taylor
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    L'Hôpital, Infinitesimals and Taylor
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lhopital-taylor/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Theme overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lhopital-taylor/lhopital.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    L'Hôpital's rule and indeterminate forms
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lhopital-taylor/orders.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Infinitesimals and orders (big O / little o)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_4" id="__nav_6_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Taylor's formula
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Taylor's formula
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lhopital-taylor/taylor-peano.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Taylor's formula with Peano remainder
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lhopital-taylor/taylor-lagrange.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Taylor's formula with Lagrange remainder
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lhopital-taylor/taylor-applications.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Applications of Taylor: limits and approximation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lhopital-taylor/qa-lhopital-taylor.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Selected Q&A for this theme
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Integration Techniques
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Integration Techniques
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integral-tech/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Theme overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_2" id="__nav_7_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Basics and trigonometric substitution
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Basics and trigonometric substitution
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integral-tech/basic-formulas.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Basic integral formulas and Wallis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integral-tech/trig-sub.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Trigonometric substitution
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_3" id="__nav_7_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rational functions and partial fractions
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Rational functions and partial fractions
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integral-tech/partial-fractions.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rational functions and partial fractions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integral-tech/partial-fractions-proof.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proof of the partial fraction theorem
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_4" id="__nav_7_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Other techniques
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Other techniques
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integral-tech/trig-rational.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rationalizing trigonometric integrands
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integral-tech/second-mvt.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The second mean value formula and irrational integrands
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integral-tech/qa-integral-tech.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Selected Q&A for this theme
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Improper Integrals
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Improper Integrals
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../improper/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Theme overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_8_2" id="__nav_8_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Definitions and criteria
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Definitions and criteria
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../improper/improper-def.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Improper integrals: definition and Cauchy criterion
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../improper/unbounded-integrand.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unbounded integrands: integrals with a singularity
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../improper/improper-props.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Properties of improper integrals
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../improper/comparison-tests.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comparison tests and p-integrals
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../improper/mct.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The monotone convergence theorem and applications
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../improper/dirichlet-abel.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dirichlet's and Abel's tests
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_8_6" id="__nav_8_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Infinite series
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Infinite series
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../improper/series-basics.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Series: definitions and tests for positive-term series
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../improper/series-tests.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Series tests: Leibniz, rearrangement, Dirichlet/Abel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_8_7" id="__nav_8_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fourier transform and the δ distribution
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Fourier transform and the δ distribution
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../improper/fourier-transform.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Fourier transform and formal inversion
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../improper/delta-distribution.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Dirac δ distribution and the sifting property
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../improper/qa-improper.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Selected Q&A for this theme
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ordinary Differential Equations
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Ordinary Differential Equations
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ode/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Theme overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ode/ode-basics.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Basic concepts, direction fields and Euler's method
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ode/ode-linear-separable.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    First-order linear equations and separable equations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ode/ode-applications.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Population, decay, cooling and orthogonal trajectories
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_9_5" id="__nav_9_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Theory and phase portraits
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_9_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Theory and phase portraits
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ode/ode-theory.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Existence and uniqueness, counterexamples and the brachistochrone
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ode/ode-phase-plane.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Autonomous equations, stability and the phase plane
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ode/qa-ode.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Selected Q&A for this theme
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        速查表
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q1
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Q1">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-displaystyleint_23-xsqrt4x-x2dx" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (a) \(\displaystyle\int_2^3 x\sqrt{4x-x^2}\,dx\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-displaystyleint_0sqrt3-1fracdxx1sqrtx22x2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (b) \(\displaystyle\int_0^{\sqrt3-1}\frac{dx}{(x+1)\sqrt{x^2+2x+2}}\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#displaystyleint_23fracsqrtx2-2xx-1dx" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        &copy; \(\displaystyle\int_2^3\frac{\sqrt{x^2-2x}}{x-1}\,dx\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-displaystyleintsqrtx2a2dxquada0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (d) \(\displaystyle\int\sqrt{x^2+a^2}\,dx\quad(a&gt;0)\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e-displaystyleintfracdxsqrtx2-a2quada0-vert-xverta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (e) \(\displaystyle\int\frac{dx}{\sqrt{x^2-a^2}}\quad(a&gt;0,\ \vert x\vert&gt;a)\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q2
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Q2">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-displaystyleint_01fracdxx12x2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (a) \(\displaystyle\int_0^1\frac{dx}{(x+1)^2(x+2)}\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-displaystyleint_01frac3x2x1x21x22x2dx" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (b) \(\displaystyle\int_0^1\frac{3x^2+x+1}{(x^2+1)(x^2+2x+2)}\,dx\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#displaystyleint_01fracx32x31dx" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        &copy; \(\displaystyle\int_0^1\frac{x^3+2}{x^3+1}\,dx\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-displaystyleint_-10fracdxx22x22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (d) \(\displaystyle\int_{-1}^0\frac{dx}{(x^2+2x+2)^2}\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q3
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Q3">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (a) 收敛性
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (b) 对称截断极限
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q4
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Q4">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (a)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (b)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q5
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Q5">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#s_n" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        \((s_n)\) 收敛
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#t_n" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        \((t_n)\) 发散
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q6
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q7
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q8
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q9
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Q9">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-fge0int_1infty-f-iff-a_n-cauchy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (a) \(f\ge0\)：\(\int_1^\infty f\) 收敛 \(\iff (a_n)\) Cauchy
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        (b) 构造
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q10
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#thomas-textbook-exercises" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Thomas Textbook Exercises
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Thomas Textbook Exercises">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#84-14-displaystyleintfrac2dxx3sqrtx2-1-x1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.4 #14 \(\displaystyle\int\frac{2\,dx}{x^3\sqrt{x^2-1}}\ (x&gt;1)\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#84-30-displaystyleintfrac6dt9t212" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.4 #30 \(\displaystyle\int\frac{6\,dt}{(9t^2+1)^2}\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#84-36-displaystyleint_ln34ln43fracetdt1e2t32" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.4 #36 \(\displaystyle\int_{\ln(3/4)}^{\ln(4/3)}\frac{e^t\,dt}{(1+e^{2t})^{3/2}}\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#85-20-displaystyleintfracx2dxx-1x22x1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.5 #20 \(\displaystyle\int\frac{x^2\,dx}{(x-1)(x^2+2x+1)}\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#85-32-displaystyleintfractheta4-4theta32theta2-3theta1theta213dtheta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.5 #32 \(\displaystyle\int\frac{\theta^4-4\theta^3+2\theta^2-3\theta+1}{(\theta^2+1)^3}\,d\theta\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#88-16-displaystyleint_02fracs1sqrt4-s2ds" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.8 #16 \(\displaystyle\int_0^2\frac{s+1}{\sqrt{4-s^2}}\,ds\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#88-18-displaystyleint_1inftyfracdxxsqrtx2-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.8 #18 \(\displaystyle\int_1^\infty\frac{dx}{x\sqrt{x^2-1}}\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        写题提醒
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="mat1011-hw10-2026-fall-11-26-1800">MAT1011 HW10 全解答（2026 Fall，截止 11-26 18:00）<a class="headerlink" href="#mat1011-hw10-2026-fall-11-26-1800" title="Permanent link"></a></h1>
+<div class="archive-note">Original course archive — kept verbatim in Chinese. 原始资料存档，保留中文原文。</div>
+
+<p>主题：三角代换（L33）、部分分式（L34–35）、反常积分（L38–40）。全部计算答案经数值验证。</p>
+<h2 id="_1">速查表<a class="headerlink" href="#_1" title="Permanent link"></a></h2>
+<table>
+<thead>
+<tr>
+<th>题</th>
+<th>答案</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Q1(a)</td>
+<td><span class="arithmatex">\(\dfrac{8+2\pi}{3}\)</span></td>
+</tr>
+<tr>
+<td>Q1(b)</td>
+<td><span class="arithmatex">\(\ln(1+\sqrt2) - \dfrac{\ln 3}{2} = \ln\dfrac{1+\sqrt2}{\sqrt3}\)</span></td>
+</tr>
+<tr>
+<td>Q1&copy;</td>
+<td><span class="arithmatex">\(\sqrt3 - \dfrac{\pi}{3}\)</span></td>
+</tr>
+<tr>
+<td>Q1(d)</td>
+<td><span class="arithmatex">\(\dfrac{x}{2}\sqrt{x^2+a^2} + \dfrac{a^2}{2}\ln\big(x+\sqrt{x^2+a^2}\big) + C\)</span></td>
+</tr>
+<tr>
+<td>Q1(e)</td>
+<td><span class="arithmatex">\(\ln\big\vert x+\sqrt{x^2-a^2}\big\vert + C\)</span></td>
+</tr>
+<tr>
+<td>Q2(a)</td>
+<td><span class="arithmatex">\(\dfrac12 - \ln\dfrac43\)</span></td>
+</tr>
+<tr>
+<td>Q2(b)</td>
+<td><span class="arithmatex">\(\ln 2 - \dfrac{\ln 5}{2} + 2\arctan 2 - \dfrac{\pi}{2}\)</span></td>
+</tr>
+<tr>
+<td>Q2&copy;</td>
+<td><span class="arithmatex">\(1 + \dfrac{\ln 2}{3} + \dfrac{\pi}{3\sqrt3}\)</span></td>
+</tr>
+<tr>
+<td>Q2(d)</td>
+<td><span class="arithmatex">\(\dfrac14 + \dfrac{\pi}{8}\)</span></td>
+</tr>
+<tr>
+<td>Q3(a)</td>
+<td>仅 <span class="arithmatex">\(a=0\)</span> 收敛，值为 <span class="arithmatex">\(\dfrac{\pi}{2}\)</span></td>
+</tr>
+<tr>
+<td>Q3(b)</td>
+<td><span class="arithmatex">\(\dfrac{\pi(1-a)}{2}\)</span>（对每个 <span class="arithmatex">\(a\)</span> 都存在，但 <span class="arithmatex">\(a\neq0\)</span> 时不是收敛的反常积分值）</td>
+</tr>
+<tr>
+<td>Q4</td>
+<td>(a) 见证明；(b) <span class="arithmatex">\(f=\operatorname{sgn} x\)</span>（左右两段常数）</td>
+</tr>
+<tr>
+<td>Q5</td>
+<td><span class="arithmatex">\((s_n)\)</span> 用 Cauchy 准则 + 望远镜；<span class="arithmatex">\((t_n)\)</span> 用 <span class="arithmatex">\(t_n \ge \frac12\sum\frac1k\)</span></td>
+</tr>
+<tr>
+<td>Q6</td>
+<td>代换 <span class="arithmatex">\(x = \frac{a+b}{2}+\frac{b-a}{2}\sin t\)</span>，答案 <span class="arithmatex">\(\frac{\pi}{16}(a+b)(b-a)^2\)</span></td>
+</tr>
+<tr>
+<td>Q7</td>
+<td><span class="arithmatex">\(\int_0^R = \int_0^h g - \int_R^{R+h} g\)</span>，尾部 <span class="arithmatex">\(\to hL\)</span></td>
+</tr>
+<tr>
+<td>Q8</td>
+<td>反证 + MVT 造正测度下界 + Cauchy 准则</td>
+</tr>
+<tr>
+<td>Q9(a)</td>
+<td>单调有界 ⟺ 收敛 ⟺ Cauchy，三层等价</td>
+</tr>
+<tr>
+<td>Q9(b)</td>
+<td><span class="arithmatex">\(f(x) = \frac{\sin(2\pi\log_2 x)}{x}\)</span></td>
+</tr>
+<tr>
+<td>Q10</td>
+<td><span class="arithmatex">\(2I = \int_{-\infty}^{\infty}\frac{dt}{t^2+2(a+1)}\)</span>（<span class="arithmatex">\(t = x-\frac1x\)</span>），答案 <span class="arithmatex">\(\frac{\pi}{2\sqrt{2(a+1)}}\)</span></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="q1">Q1<a class="headerlink" href="#q1" title="Permanent link"></a></h2>
+<h3 id="a-displaystyleint_23-xsqrt4x-x2dx">(a) <span class="arithmatex">\(\displaystyle\int_2^3 x\sqrt{4x-x^2}\,dx\)</span><a class="headerlink" href="#a-displaystyleint_23-xsqrt4x-x2dx" title="Permanent link"></a></h3>
+<p>配方 <span class="arithmatex">\(4x-x^2 = 4-(x-2)^2\)</span>，令 <span class="arithmatex">\(u = x-2\)</span>（<span class="arithmatex">\(u: 0\to1\)</span>）：</p>
+<div class="arithmatex">\[\int_0^1 (u+2)\sqrt{4-u^2}\,du = \underbrace{\int_0^1 u\sqrt{4-u^2}\,du}_{\text{凑微分}} + \underbrace{2\int_0^1\sqrt{4-u^2}\,du}_{\text{面积/公式 18 系}}\]</div>
+<ul>
+<li>第一块：<span class="arithmatex">\(\int u\sqrt{4-u^2}\,du\)</span>，令 <span class="arithmatex">\(v = 4-u^2\)</span>：<span class="arithmatex">\(= \Big[-\frac{(4-u^2)^{3/2}}{3}\Big]_0^1 = \frac{8-3\sqrt3}{3}\)</span></li>
+<li>第二块（<span class="arithmatex">\(\int\sqrt{a^2-u^2}du = \frac{u}{2}\sqrt{a^2-u^2}+\frac{a^2}{2}\arcsin\frac ua\)</span>）：<span class="arithmatex">\(2\Big[\frac{u\sqrt{4-u^2}}{2}+2\arcsin\frac u2\Big]_0^1 = \sqrt3+\frac{2\pi}{3}\)</span></li>
+</ul>
+<p>合并：<span class="arithmatex">\(\frac{8-3\sqrt3}{3}+\sqrt3+\frac{2\pi}{3}\)</span>，<span class="arithmatex">\(\sqrt3\)</span> 项恰好消掉：</p>
+<div class="arithmatex">\[\boxed{\frac{8+2\pi}{3}}\]</div>
+<h3 id="b-displaystyleint_0sqrt3-1fracdxx1sqrtx22x2">(b) <span class="arithmatex">\(\displaystyle\int_0^{\sqrt3-1}\frac{dx}{(x+1)\sqrt{x^2+2x+2}}\)</span><a class="headerlink" href="#b-displaystyleint_0sqrt3-1fracdxx1sqrtx22x2" title="Permanent link"></a></h3>
+<p>令 <span class="arithmatex">\(u = x+1\)</span>（<span class="arithmatex">\(u: 1\to\sqrt3\)</span>）：<span class="arithmatex">\(\int_1^{\sqrt3}\frac{du}{u\sqrt{u^2+1}}\)</span>。</p>
+<p>令 <span class="arithmatex">\(u = \tan t\)</span>（L33 p5 第 3 类）：<span class="arithmatex">\(\sqrt{u^2+1} = \sec t\)</span>，<span class="arithmatex">\(du = \sec^2t\,dt\)</span>，被积函数 <span class="arithmatex">\(= \frac{\sec^2t}{\tan t\sec t} = \frac{\sec t}{\tan t} = \csc t\)</span>。</p>
+<div class="arithmatex">\[\int\csc t\,dt = -\ln\vert\csc t+\cot t\vert + C \quad\text{（L32 p6 公式 15）}\]</div>
+<p>回到 <span class="arithmatex">\(u\)</span>：<span class="arithmatex">\(\csc t = \frac{\sqrt{u^2+1}}{u}\)</span>，<span class="arithmatex">\(\cot t = \frac1u\)</span>，故原函数 <span class="arithmatex">\(= -\ln\frac{\sqrt{u^2+1}+1}{u} = \ln u - \ln(1+\sqrt{u^2+1})\)</span>。</p>
+<div class="arithmatex">\[\Big[\ln u - \ln(1+\sqrt{u^2+1})\Big]_1^{\sqrt3} = \Big(\tfrac12\ln 3 - \ln 3\Big) - \big(0 - \ln(1+\sqrt2)\big) = \boxed{\ln(1+\sqrt2) - \frac{\ln 3}{2}}\]</div>
+<h3 id="displaystyleint_23fracsqrtx2-2xx-1dx">&copy; <span class="arithmatex">\(\displaystyle\int_2^3\frac{\sqrt{x^2-2x}}{x-1}\,dx\)</span><a class="headerlink" href="#displaystyleint_23fracsqrtx2-2xx-1dx" title="Permanent link"></a></h3>
+<p>令 <span class="arithmatex">\(u = x-1\)</span>（<span class="arithmatex">\(u: 1\to 2\)</span>）：<span class="arithmatex">\(\int_1^2\frac{\sqrt{u^2-1}}{u}\,du\)</span>。</p>
+<p><span class="arithmatex">\(x^2-1\)</span> 型 → sec 代换（L33 p4 第 2 类）：<span class="arithmatex">\(u = \sec t\)</span>，<span class="arithmatex">\(t: 0\to\frac\pi3\)</span>（<span class="arithmatex">\(\sec\frac\pi3 = 2\)</span>）。<span class="arithmatex">\(\sqrt{u^2-1} = \tan t\)</span>，<span class="arithmatex">\(du = \sec t\tan t\,dt\)</span>：</p>
+<div class="arithmatex">\[\int_0^{\pi/3}\frac{\tan t\cdot\sec t\tan t}{\sec t}\,dt = \int_0^{\pi/3}\tan^2t\,dt = \int_0^{\pi/3}(\sec^2t-1)\,dt = \Big[\tan t - t\Big]_0^{\pi/3}\]</div>
+<div class="arithmatex">\[= \boxed{\sqrt3 - \frac{\pi}{3}}\]</div>
+<h3 id="d-displaystyleintsqrtx2a2dxquada0">(d) <span class="arithmatex">\(\displaystyle\int\sqrt{x^2+a^2}\,dx\quad(a&gt;0)\)</span><a class="headerlink" href="#d-displaystyleintsqrtx2a2dxquada0" title="Permanent link"></a></h3>
+<p>双曲代换（L33 p6）：<span class="arithmatex">\(x = a\sinh t\)</span>，<span class="arithmatex">\(dx = a\cosh t\,dt\)</span>，<span class="arithmatex">\(\sqrt{x^2+a^2} = a\cosh t\)</span>：</p>
+<div class="arithmatex">\[a^2\int\cosh^2t\,dt = \frac{a^2}{2}\int(1+\cosh 2t)\,dt = \frac{a^2t}{2}+\frac{a^2\sinh 2t}{4}\]</div>
+<p><span class="arithmatex">\(\sinh 2t = 2\sinh t\cosh t\)</span>（Thomas 7.7 #11 的双角公式），<span class="arithmatex">\(\sinh t = \frac xa\)</span>，<span class="arithmatex">\(\cosh t = \frac{\sqrt{x^2+a^2}}{a}\)</span>，<span class="arithmatex">\(t = \operatorname{sh}^{-1}\frac xa = \ln(x+\sqrt{x^2+a^2}) - \ln a\)</span>：</p>
+<div class="arithmatex">\[\boxed{\frac{x}{2}\sqrt{x^2+a^2} + \frac{a^2}{2}\ln\big(x+\sqrt{x^2+a^2}\big) + C}\]</div>
+<p>（备选：分部 <span class="arithmatex">\(u = \sqrt{x^2+a^2}, dv = dx\)</span>，移项解出同样结果。）</p>
+<h3 id="e-displaystyleintfracdxsqrtx2-a2quada0-vert-xverta">(e) <span class="arithmatex">\(\displaystyle\int\frac{dx}{\sqrt{x^2-a^2}}\quad(a&gt;0,\ \vert x\vert&gt;a)\)</span><a class="headerlink" href="#e-displaystyleintfracdxsqrtx2-a2quada0-vert-xverta" title="Permanent link"></a></h3>
+<p><span class="arithmatex">\(x&gt;a\)</span>：<span class="arithmatex">\(x = a\cosh t\)</span> → <span class="arithmatex">\(\int dt = \ln(x+\sqrt{x^2-a^2})+C\)</span>（L32 p7 公式 22）。</p>
+<p><span class="arithmatex">\(x&lt;−a\)</span>：<span class="arithmatex">\(x = −a\cosh t\)</span> 同理，或注意 <span class="arithmatex">\(\frac{d}{dx}\ln\vert x+\sqrt{x^2-a^2}\vert\)</span> 在两个分支上都等于 <span class="arithmatex">\(\frac{1}{\sqrt{x^2-a^2}}\)</span>（<span class="arithmatex">\(\vert x+\sqrt{x^2-a^2}\vert\)</span> 处理负号）。</p>
+<div class="arithmatex">\[\boxed{\ln\big\vert x+\sqrt{x^2-a^2}\big\vert + C}\]</div>
+<p><strong>两种写法都合法</strong>：公式 22 的 <span class="arithmatex">\(\operatorname{ch}^{-1}\frac xa\)</span> 只对 <span class="arithmatex">\(x&gt;a\)</span> 有定义，加绝对值才覆盖 <span class="arithmatex">\(\vert x\vert&gt;a\)</span> 全域——题目给的就是 <span class="arithmatex">\(\vert x\vert&gt;a\)</span>。</p>
+<hr />
+<h2 id="q2">Q2<a class="headerlink" href="#q2" title="Permanent link"></a></h2>
+<h3 id="a-displaystyleint_01fracdxx12x2">(a) <span class="arithmatex">\(\displaystyle\int_0^1\frac{dx}{(x+1)^2(x+2)}\)</span><a class="headerlink" href="#a-displaystyleint_01fracdxx12x2" title="Permanent link"></a></h3>
+<div class="arithmatex">\[\frac{1}{(x+1)^2(x+2)} = \frac{A}{x+1}+\frac{B}{(x+1)^2}+\frac{C}{x+2}\]</div>
+<p>Clearing fractions：<span class="arithmatex">\(1 = A(x+1)(x+2)+B(x+2)+C(x+1)^2\)</span>。</p>
+<ul>
+<li><span class="arithmatex">\(x=-1\)</span>：<span class="arithmatex">\(B = 1\)</span>；<span class="arithmatex">\(x=-2\)</span>：<span class="arithmatex">\(C = 1\)</span>；比较 <span class="arithmatex">\(x^2\)</span> 系数：<span class="arithmatex">\(A+C = 0 \Rightarrow A = -1\)</span>。（验证常数项：<span class="arithmatex">\(2A+2B+C = -2+2+1 = 1\)</span> ✓）</li>
+</ul>
+<div class="arithmatex">\[\int_0^1\Big(\frac{-1}{x+1}+\frac{1}{(x+1)^2}+\frac{1}{x+2}\Big)dx = \Big[\ln\frac{x+2}{x+1} - \frac{1}{x+1}\Big]_0^1 = \ln\frac32-\frac12-\ln2+1\]</div>
+<div class="arithmatex">\[= \boxed{\frac12 - \ln\frac43}\]</div>
+<h3 id="b-displaystyleint_01frac3x2x1x21x22x2dx">(b) <span class="arithmatex">\(\displaystyle\int_0^1\frac{3x^2+x+1}{(x^2+1)(x^2+2x+2)}\,dx\)</span><a class="headerlink" href="#b-displaystyleint_01frac3x2x1x21x22x2dx" title="Permanent link"></a></h3>
+<p>两个互约二次因子（L34/L35）：</p>
+<div class="arithmatex">\[\frac{3x^2+x+1}{(x^2+1)(x^2+2x+2)} = \frac{Ax+B}{x^2+1}+\frac{Cx+D}{x^2+2x+2}\]</div>
+<p>展开比较系数：<span class="arithmatex">\(x^3{:}\ A+C=0\)</span>；<span class="arithmatex">\(x^2{:}\ 2A+B+D=3\)</span>；<span class="arithmatex">\(x{:}\ 2A+2B+C=1\)</span>；<span class="arithmatex">\(x^0{:}\ 2B+D=1\)</span>。解得 <span class="arithmatex">\(A=1,\ B=0,\ C=-1,\ D=1\)</span>：</p>
+<div class="arithmatex">\[\frac{x}{x^2+1} + \frac{1-x}{x^2+2x+2}\]</div>
+<ul>
+<li>第一块：<span class="arithmatex">\(\frac12\ln(x^2+1)\Big\vert_0^1 = \frac{\ln2}{2}\)</span></li>
+<li>第二块：把分子写成 <span class="arithmatex">\(-\frac12(2x+2)+2\)</span>：
+  $<span class="arithmatex">\(\int_0^1\frac{1-x}{x^2+2x+2}dx = -\frac12\ln(x^2+2x+2)\Big\vert_0^1 + 2\int_0^1\frac{dx}{(x+1)^2+1} = -\frac{\ln5}{2}+\frac{\ln2}{2}+2\Big[\arctan(x+1)\Big]_0^1\)</span>$</li>
+</ul>
+<p>合计：</p>
+<div class="arithmatex">\[\boxed{\ln 2 - \frac{\ln 5}{2} + 2\arctan 2 - \frac{\pi}{2}}\]</div>
+<h3 id="displaystyleint_01fracx32x31dx">&copy; <span class="arithmatex">\(\displaystyle\int_0^1\frac{x^3+2}{x^3+1}\,dx\)</span><a class="headerlink" href="#displaystyleint_01fracx32x31dx" title="Permanent link"></a></h3>
+<p>先做多项式除法（L34 p11–14）：<span class="arithmatex">\(\dfrac{x^3+2}{x^3+1} = 1 + \dfrac{1}{x^3+1}\)</span>。</p>
+<div class="arithmatex">\[\frac{1}{x^3+1} = \frac{1}{(x+1)(x^2-x+1)} = \frac{A}{x+1}+\frac{Bx+C}{x^2-x+1}\]</div>
+<p><span class="arithmatex">\(1 = A(x^2-x+1)+(Bx+C)(x+1)\)</span>：<span class="arithmatex">\(x=-1 \Rightarrow A=\frac13\)</span>；<span class="arithmatex">\(x^2{:}\ A+B=0 \Rightarrow B=-\frac13\)</span>；常数：<span class="arithmatex">\(A+C=1 \Rightarrow C=\frac23\)</span>。</p>
+<div class="arithmatex">\[\int_0^1\frac{dx}{x^3+1} = \frac{\ln2}{3}+\int_0^1\frac{-\frac x3+\frac23}{x^2-x+1}dx\]</div>
+<p>分子凑导数：<span class="arithmatex">\(-\frac x3+\frac23 = -\frac16(2x-1)+\frac12\)</span>：</p>
+<div class="arithmatex">\[-\frac16\ln(x^2-x+1)\Big\vert_0^1 + \frac12\int_0^1\frac{dx}{(x-\frac12)^2+\frac34} = \frac{1}{\sqrt3}\arctan\frac{2x-1}{\sqrt3}\Big\vert_0^1 = \frac{1}{\sqrt3}\cdot\frac{\pi}{3}\]</div>
+<p>（<span class="arithmatex">\(x^2-x+1\)</span> 在 <span class="arithmatex">\([0,1]\)</span> 端点值相同，<span class="arithmatex">\(\ln\)</span> 项消掉。）</p>
+<div class="arithmatex">\[\boxed{1 + \frac{\ln 2}{3} + \frac{\pi}{3\sqrt3}}\]</div>
+<h3 id="d-displaystyleint_-10fracdxx22x22">(d) <span class="arithmatex">\(\displaystyle\int_{-1}^0\frac{dx}{(x^2+2x+2)^2}\)</span><a class="headerlink" href="#d-displaystyleint_-10fracdxx22x22" title="Permanent link"></a></h3>
+<p><span class="arithmatex">\(u = x+1\ (u: 0\to1)\)</span>：<span class="arithmatex">\(\int_0^1\frac{du}{(u^2+1)^2}\)</span>。</p>
+<p>降次公式（<span class="arithmatex">\(u=\tan t\)</span> 导出）：<span class="arithmatex">\(\displaystyle\int\frac{du}{(u^2+1)^2} = \frac{u}{2(u^2+1)}+\frac{1}{2}\arctan u + C\)</span>。</p>
+<div class="arithmatex">\[\Big[\frac{u}{2(u^2+1)}+\frac12\arctan u\Big]_0^1 = \frac14+\frac{\pi}{8} = \boxed{\frac14+\frac{\pi}{8}}\]</div>
+<hr />
+<h2 id="q3">Q3<a class="headerlink" href="#q3" title="Permanent link"></a></h2>
+<p><span class="arithmatex">\(f_a(x) = \dfrac{ax+1}{x^2+2x+5} = \dfrac{ax+1}{(x+1)^2+4}\)</span>。</p>
+<h3 id="a">(a) 收敛性<a class="headerlink" href="#a" title="Permanent link"></a></h3>
+<p>拆分子：<span class="arithmatex">\(ax+1 = \frac a2(2x+2) + (1-a)\)</span>，</p>
+<div class="arithmatex">\[f_a(x) = \frac{a}{2}\cdot\frac{2x+2}{x^2+2x+5} + (1-a)\cdot\frac{1}{(x+1)^2+4}\]</div>
+<ul>
+<li>第二项在 <span class="arithmatex">\(\mathbb R\)</span> 上可积（arctan 型，L38）。</li>
+<li>第一项的原函数是 <span class="arithmatex">\(\frac a2\ln(x^2+2x+5)\)</span>，<span class="arithmatex">\(\pm\infty\)</span> 处发散如 <span class="arithmatex">\(\pm\infty\)</span>——当 <span class="arithmatex">\(a\neq0\)</span> 时两个单侧反常积分分别发散到 <span class="arithmatex">\(\pm\infty\)</span>（<span class="arithmatex">\(a&gt;0\)</span>）或 <span class="arithmatex">\(\mp\infty\)</span>（<span class="arithmatex">\(a&lt;0\)</span>），<strong>不收敛</strong>。</li>
+<li><span class="arithmatex">\(a = 0\)</span>：<span class="arithmatex">\(\int_{-\infty}^{\infty}\frac{dx}{(x+1)^2+4} = \Big[\frac12\arctan\frac{x+1}{2}\Big]_{-\infty}^{\infty} = \frac12\Big(\frac\pi2-(-\frac\pi2)\Big) = \dfrac{\pi}{2}\)</span>。</li>
+</ul>
+<div class="arithmatex">\[\boxed{\text{收敛} \iff a=0,\qquad \int_{-\infty}^{\infty} f_0 = \frac{\pi}{2}}\]</div>
+<h3 id="b">(b) 对称截断极限<a class="headerlink" href="#b" title="Permanent link"></a></h3>
+<p>原函数 <span class="arithmatex">\(F(x) = \frac a2\ln(x^2+2x+5) + \frac{1-a}{2}\arctan\frac{x+1}{2}\)</span>。</p>
+<div class="arithmatex">\[\int_{-R}^{R} f_a = \frac a2\ln\frac{R^2+2R+5}{R^2-2R+5} + \frac{1-a}{2}\Big(\arctan\frac{R+1}{2}-\arctan\frac{1-R}{2}\Big)\]</div>
+<ul>
+<li><span class="arithmatex">\(\ln\)</span> 项：比值 <span class="arithmatex">\(\to 1\)</span>，<span class="arithmatex">\(\to 0\)</span>（对每个 <span class="arithmatex">\(a\)</span>，包括 <span class="arithmatex">\(a\neq0\)</span>——这就是 <span class="arithmatex">\(\ln\)</span> 发散被对称截断抵消的地方）。</li>
+<li><span class="arithmatex">\(\arctan\)</span> 项：<span class="arithmatex">\(\to \frac{1-a}{2}\cdot\pi\)</span>。</li>
+</ul>
+<div class="arithmatex">\[\boxed{\lim_{R\to\infty}\int_{-R}^{R} f_a = \frac{\pi(1-a)}{2}}\]</div>
+<p><strong>概念点</strong>：<span class="arithmatex">\(a\neq0\)</span> 时这个极限存在但<strong>不是</strong>反常积分的值（(a) 已证发散）——对称截断是主值意义下的量，与收敛性定义（两个单侧独立取极限）不同。这正是 Thomas 8.8 #66 的现象。</p>
+<hr />
+<h2 id="q4">Q4<a class="headerlink" href="#q4" title="Permanent link"></a></h2>
+<p><span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\((-1,0)\cup(0,1)\)</span> 可导，<span class="arithmatex">\(\vert f'\vert\le2\)</span>。</p>
+<h3 id="a_1">(a)<a class="headerlink" href="#a_1" title="Permanent link"></a></h3>
+<p><strong>右极限存在</strong>：对 <span class="arithmatex">\(0&lt;x&lt;y&lt;1\)</span>，<span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\([x,y]\)</span> 上连续、<span class="arithmatex">\((x,y)\)</span> 内可导（<span class="arithmatex">\([x,y]\subset(0,1)\)</span>），MVT 给</p>
+<div class="arithmatex">\[\vert f(x)-f(y)\vert \le 2\vert x-y\vert\]</div>
+<p>对任意 <span class="arithmatex">\(\varepsilon&gt;0\)</span> 取 <span class="arithmatex">\(\delta = \varepsilon/2\)</span>：<span class="arithmatex">\(0&lt;x&lt;y&lt;\delta\)</span> 时 <span class="arithmatex">\(\vert f(x)-f(y)\vert\le 2(y-x) &lt; \varepsilon\)</span>。<span class="arithmatex">\((f(x))_{x\to0^+}\)</span> 满足 Cauchy 准则 ⟹ <span class="arithmatex">\(\lim_{x\to0^+}f(x) = L^+\)</span> 存在。同理 <span class="arithmatex">\(\lim_{x\to0^-}f(x) = L^-\)</span> 存在。</p>
+<p><strong>两个极限相等</strong>：令 <span class="arithmatex">\(x\to0^+\)</span>，条件 <span class="arithmatex">\(\vert f(x)-f(-x)\vert\le x\to0\)</span> 给 <span class="arithmatex">\(L^+ = L^-\)</span>。</p>
+<p>由单侧极限存在且相等，<span class="arithmatex">\(\lim_{x\to0}f(x)\)</span> 存在。<span class="arithmatex">\(\blacksquare\)</span></p>
+<p><strong>实质</strong>：<span class="arithmatex">\(\vert f'\vert\le2\)</span> 单独就保证了两个单侧极限都存在（Lipschitz ⟹ Cauchy）；条件 <span class="arithmatex">\(\vert f(x)-f(-x)\vert\le x\)</span> 只负责把两侧"焊"到一起。</p>
+<h3 id="b_1">(b)<a class="headerlink" href="#b_1" title="Permanent link"></a></h3>
+<div class="arithmatex">\[f(x) = \begin{cases} 1, &amp; x\in(0,1)\\ -1, &amp; x\in(-1,0)\end{cases}\]</div>
+<p><span class="arithmatex">\(f' \equiv 0\)</span>，满足 <span class="arithmatex">\(\vert f'\vert\le2\)</span>；但 <span class="arithmatex">\(f(x)\to1\)</span>、<span class="arithmatex">\(f(x)\to-1\)</span>，极限不存在。（它违反的恰是 (a) 的条件：<span class="arithmatex">\(\vert f(x)-f(-x)\vert = 2 &gt; x\)</span> 当 <span class="arithmatex">\(x&lt;2\)</span>。）</p>
+<hr />
+<h2 id="q5">Q5<a class="headerlink" href="#q5" title="Permanent link"></a></h2>
+<h3 id="s_n"><span class="arithmatex">\((s_n)\)</span> 收敛<a class="headerlink" href="#s_n" title="Permanent link"></a></h3>
+<p>telescope：<span class="arithmatex">\(\displaystyle\sum_{k=1}^m\frac{1}{k(k+1)} = \sum\Big(\frac1k-\frac{1}{k+1}\Big) = 1-\frac{1}{m+1} \to 1\)</span>。</p>
+<p>对 <span class="arithmatex">\(m&gt;n\)</span>：</p>
+<div class="arithmatex">\[\vert s_m - s_n\vert \le \sum_{k=n+1}^{m}\frac{\vert b_k\vert}{k(k+1)} \le \sum_{k=n+1}^{m}\frac{1}{k(k+1)} = \frac{1}{n+1}-\frac{1}{m+1} &lt; \frac{1}{n+1}\]</div>
+<p>给 <span class="arithmatex">\(\varepsilon&gt;0\)</span> 取 <span class="arithmatex">\(N = \lceil 1/\varepsilon\rceil\)</span>：<span class="arithmatex">\(n&gt;N\)</span> 时 <span class="arithmatex">\(\vert s_m-s_n\vert&lt;\varepsilon\)</span>。<span class="arithmatex">\((s_n)\)</span> 是 Cauchy 序列，由实数完备性收敛。<span class="arithmatex">\(\blacksquare\)</span></p>
+<p>（注意不能证"单调"——<span class="arithmatex">\(b_k\)</span> 可正可负；必须走 Cauchy。这与 Q9(a) 是同一个模式。）</p>
+<h3 id="t_n"><span class="arithmatex">\((t_n)\)</span> 发散<a class="headerlink" href="#t_n" title="Permanent link"></a></h3>
+<p><span class="arithmatex">\(k\ge1\)</span> 时 <span class="arithmatex">\(k+\sqrt k\le 2k\)</span>，故</p>
+<div class="arithmatex">\[\frac{1}{k+\sqrt k} \ge \frac{1}{2k} \implies t_n \ge \frac12\sum_{k=1}^n\frac1k\]</div>
+<p>调和级数发散（L40 的 <span class="arithmatex">\(p\)</span>-判据 <span class="arithmatex">\(p=1\)</span>，或老式的 <span class="arithmatex">\(\sum\frac1k &gt; \int\)</span> 论证），故 <span class="arithmatex">\(t_n\to+\infty\)</span>。<span class="arithmatex">\(\blacksquare\)</span></p>
+<hr />
+<h2 id="q6">Q6<a class="headerlink" href="#q6" title="Permanent link"></a></h2>
+<p><strong>证</strong>：<span class="arithmatex">\(x = \dfrac{a+b}{2}+\dfrac{b-a}{2}\sin t\)</span>，<span class="arithmatex">\(t: -\frac\pi2\to\frac\pi2\)</span>。则</p>
+<ul>
+<li><span class="arithmatex">\((x-a)(b-x) = \big(\frac{b-a}{2}(1+\sin t)\big)\big(\frac{b-a}{2}(1-\sin t)\big) = \frac{(b-a)^2}{4}\cos^2t\)</span>，开方 <span class="arithmatex">\(= \frac{b-a}{2}\cos t\)</span>（<span class="arithmatex">\(t\in[-\frac\pi2,\frac\pi2]\)</span> 上 <span class="arithmatex">\(\cos t\ge0\)</span>）</li>
+<li><span class="arithmatex">\(dx = \frac{b-a}{2}\cos t\,dt\)</span></li>
+<li><span class="arithmatex">\(x = \frac{a+b}{2}+\frac{b-a}{2}\sin t\)</span></li>
+</ul>
+<div class="arithmatex">\[\int_a^b x\sqrt{(x-a)(b-x)}\,dx = \int_{-\pi/2}^{\pi/2}\Big(\frac{a+b}{2}+\frac{b-a}{2}\sin t\Big)\frac{(b-a)^2}{4}\cos^2t\,dt\]</div>
+<p>奇函数项 <span class="arithmatex">\(\sin t\cos^2t\)</span> 在对称区间上积分为 0，剩</p>
+<div class="arithmatex">\[= \frac{(a+b)(b-a)^2}{8}\int_{-\pi/2}^{\pi/2}\cos^2t\,dt = \frac{(a+b)(b-a)^2}{8}\cdot\frac{\pi}{2} = \boxed{\frac{\pi}{16}(a+b)(b-a)^2}\qquad\blacksquare\]</div>
+<p>（<span class="arithmatex">\(\int_{-\pi/2}^{\pi/2}\cos^2t\,dt = \frac\pi2\)</span>：Wallis 或 <span class="arithmatex">\(\cos^2\)</span> 的对称性。）</p>
+<hr />
+<h2 id="q7">Q7<a class="headerlink" href="#q7" title="Permanent link"></a></h2>
+<p><span class="arithmatex">\(g\)</span> 连续于 <span class="arithmatex">\([0,\infty)\)</span>，<span class="arithmatex">\(g(x)\to L\)</span>。对 <span class="arithmatex">\(R&gt;0\)</span>：</p>
+<div class="arithmatex">\[\int_0^R\big(g(x)-g(x+h)\big)dx = \int_0^R g - \int_h^{R+h} g = \int_0^h g\; -\; \underbrace{\int_R^{R+h} g}_{\text{尾部}}\]</div>
+<p><strong>尾部趋于 <span class="arithmatex">\(hL\)</span></strong>：给 <span class="arithmatex">\(\varepsilon&gt;0\)</span>，取 <span class="arithmatex">\(R_0\)</span> 使 <span class="arithmatex">\(x\ge R_0\)</span> 时 <span class="arithmatex">\(\vert g(x)-L\vert&lt;\varepsilon\)</span>。<span class="arithmatex">\(R\ge R_0\)</span> 时</p>
+<div class="arithmatex">\[\Big\vert\int_R^{R+h} g\,dx - hL\Big\vert \le \int_R^{R+h}\vert g(x)-L\vert\,dx \le h\varepsilon\]</div>
+<p>所以 <span class="arithmatex">\(\int_R^{R+h}g \to hL\)</span>，从而</p>
+<div class="arithmatex">\[\int_0^\infty\big(g(x)-g(x+h)\big)dx = \lim_{R\to\infty}\Big(\int_0^h g - \int_R^{R+h}g\Big) = \int_0^h g\,dx - hL\qquad\blacksquare\]</div>
+<p><strong>收敛性自动成立</strong>：部分积分收敛到上式，无需额外论证——这正是这道题漂亮的地方：被积函数虽然不绝对可积（<span class="arithmatex">\(g\)</span> 不趋于 0），差分却把尾部抵消了。</p>
+<hr />
+<h2 id="q8">Q8<a class="headerlink" href="#q8" title="Permanent link"></a></h2>
+<p><span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\((0,\infty)\)</span> 可导，<span class="arithmatex">\(\vert f'\vert\le1\ (x\ge1)\)</span>，<span class="arithmatex">\(\int_1^\infty f\)</span> 收敛。<strong>证</strong> <span class="arithmatex">\(f\to0\)</span>。</p>
+<p><strong>Cauchy 准则</strong>（L39）：<span class="arithmatex">\(\int_1^\infty f\)</span> 收敛 ⟹ <span class="arithmatex">\(\forall\varepsilon&gt;0\ \exists R_0\)</span>，<span class="arithmatex">\(R_2&gt;R_1&gt;R_0\)</span> 时 <span class="arithmatex">\(\big\vert\int_{R_1}^{R_2}f\big\vert&lt;\varepsilon\)</span>。</p>
+<p>反证：设 <span class="arithmatex">\(f\not\to0\)</span>，则 <span class="arithmatex">\(\exists\varepsilon_0&gt;0\)</span> 与 <span class="arithmatex">\(x_n\to\infty\)</span> 使 <span class="arithmatex">\(\vert f(x_n)\vert\ge\varepsilon_0\)</span>。取子列使 <span class="arithmatex">\(x_{n+1}&gt;x_n+2\)</span>，且不妨设 <span class="arithmatex">\(f(x_n)\ge\varepsilon_0\)</span>（否则对 <span class="arithmatex">\(-f\)</span> 论证，或按符号拆子列）。</p>
+<p><strong>MVT 造下界</strong>：<span class="arithmatex">\(x\in[x_n, x_n+\frac{\varepsilon_0}{2}]\)</span> 时</p>
+<div class="arithmatex">\[f(x) \ge f(x_n) - \vert f(x)-f(x_n)\vert \ge \varepsilon_0 - \vert x - x_n\vert \ge \frac{\varepsilon_0}{2}\]</div>
+<p>（用了 <span class="arithmatex">\(\vert f(x)-f(x_n)\vert\le\vert f'(\xi)\vert\le\vert x-x_n\vert\)</span>。）区间长度 <span class="arithmatex">\(\frac{\varepsilon_0}{2}\)</span>，互不相交，故</p>
+<div class="arithmatex">\[\int_{x_n}^{x_n+\varepsilon_0/2} f \ge \frac{\varepsilon_0^2}{4}\]</div>
+<p>但 Cauchy 准则取 <span class="arithmatex">\(\varepsilon = \frac{\varepsilon_0^2}{8}\)</span>、<span class="arithmatex">\(R_0\)</span> 相应：<span class="arithmatex">\(n\)</span> 大时 <span class="arithmatex">\(x_n&gt;R_0\)</span>，得 <span class="arithmatex">\(\int_{x_n}^{x_n+\varepsilon_0/2}f &lt; \frac{\varepsilon_0^2}{8}\)</span>——矛盾。<span class="arithmatex">\(\blacksquare\)</span></p>
+<p><strong>注意</strong>：没有 <span class="arithmatex">\(\vert f'\vert\)</span> 的控制这题是假的（<span class="arithmatex">\(f\)</span> 可以在尖峰上瘦到积分小但峰值不减）——导数界把尖峰的<strong>宽度</strong>锁死了，峰值 <span class="arithmatex">\(\varepsilon_0\)</span> 强制宽度 <span class="arithmatex">\(\ge\varepsilon_0/2\)</span> 的"肥尾巴"，与积分收敛矛盾。</p>
+<hr />
+<h2 id="q9">Q9<a class="headerlink" href="#q9" title="Permanent link"></a></h2>
+<p><span class="arithmatex">\(f\)</span> 连续于 <span class="arithmatex">\([1,\infty)\)</span>，<span class="arithmatex">\(a_n = \int_1^{2^n}f\,dx\)</span>，<span class="arithmatex">\(n = 0,1,2,\dots\)</span></p>
+<h3 id="a-fge0int_1infty-f-iff-a_n-cauchy">(a) <span class="arithmatex">\(f\ge0\)</span>：<span class="arithmatex">\(\int_1^\infty f\)</span> 收敛 <span class="arithmatex">\(\iff (a_n)\)</span> Cauchy<a class="headerlink" href="#a-fge0int_1infty-f-iff-a_n-cauchy" title="Permanent link"></a></h3>
+<p>关键：<span class="arithmatex">\(f\ge0\)</span> 使部分积分<strong>单调递增</strong>。对 <span class="arithmatex">\(m&gt;n\)</span>：</p>
+<div class="arithmatex">\[\vert a_m - a_n\vert = a_m - a_n = \int_{2^n}^{2^m} f\]</div>
+<p>(<span class="arithmatex">\(\Rightarrow\)</span>) 收敛 ⟹ Cauchy：<span class="arithmatex">\(\int_1^\infty f\)</span> 收敛时由 Cauchy 准则，<span class="arithmatex">\(\vert\int_{2^n}^{2^m}f\vert&lt;\varepsilon\)</span> 只要 <span class="arithmatex">\(2^n\)</span> 足够大，即 <span class="arithmatex">\((a_n)\)</span> Cauchy。</p>
+<p>(<span class="arithmatex">\(\Leftarrow\)</span>) Cauchy ⟹ 收敛：<span class="arithmatex">\((a_n)\)</span> Cauchy ⟹ 有界（Cauchy 序列必有界）；部分积分 <span class="arithmatex">\(I(R) = \int_1^R f\)</span> 关于 <span class="arithmatex">\(R\)</span> 单调递增（<span class="arithmatex">\(f\ge0\)</span>），而 <span class="arithmatex">\(a_n = I(2^n)\)</span> 有界 + 单调 ⟹ 对<strong>所有</strong> <span class="arithmatex">\(R\)</span>：取 <span class="arithmatex">\(n\)</span> 使 <span class="arithmatex">\(2^n\le R&lt;2^{n+1}\)</span>，<span class="arithmatex">\(I(R)\le I(2^{n+1}) = a_{n+1}\le M\)</span>。单调有界的 <span class="arithmatex">\(I(R)\)</span> 当 <span class="arithmatex">\(R\to\infty\)</span> 有极限，即积分收敛。<span class="arithmatex">\(\blacksquare\)</span></p>
+<p><strong>结构</strong>：单调性是桥——"Cauchy = 收敛"对序列免费（完备性），对反常积分要先经单调把离散的 <span class="arithmatex">\(a_n\)</span> 控制延伸到连续的 <span class="arithmatex">\(I(R)\)</span>。</p>
+<h3 id="b_2">(b) 构造<a class="headerlink" href="#b_2" title="Permanent link"></a></h3>
+<div class="arithmatex">\[f(x) = \frac{\sin(2\pi\log_2 x)}{x}\]</div>
+<ul>
+<li><strong>连续</strong>于 <span class="arithmatex">\([1,\infty)\)</span>（<span class="arithmatex">\(x\ge1\)</span> 无奇点），<span class="arithmatex">\(\vert f(x)\vert\le\frac1x\)</span> ✓</li>
+<li><strong><span class="arithmatex">\(a_n = 0\)</span></strong>：令 <span class="arithmatex">\(u = \log_2 x\)</span>，<span class="arithmatex">\(du = \frac{dx}{x\ln 2}\)</span>：</li>
+</ul>
+<p>$<span class="arithmatex">\(a_n = \int_1^{2^n}\frac{\sin(2\pi\log_2x)}{x}dx = \ln2\int_0^n\sin(2\pi u)\,du = \ln2\Big[-\frac{\cos 2\pi u}{2\pi}\Big]_0^n = 0\quad\forall n\)</span>$</p>
+<ul>
+<li><strong>积分发散</strong>：部分积分 <span class="arithmatex">\(I(R) = \ln2\cdot\frac{1-\cos(2\pi\log_2R)}{2\pi}\)</span> 随 <span class="arithmatex">\(R\)</span> 在 <span class="arithmatex">\([0, \frac{\ln2}{\pi}]\)</span> 之间永久振荡，极限不存在。<span class="arithmatex">\(\blacksquare\)</span></li>
+</ul>
+<p><strong>概念点</strong>：<span class="arithmatex">\(\vert f\vert\le\frac1x\)</span> 说明"被 <span class="arithmatex">\(\frac1x\)</span> 控制且 <span class="arithmatex">\(\frac1x\)</span> 发散"时什么都不保证——<span class="arithmatex">\(\int f\)</span> 条件收敛/发散都有可能。这与 Q5 互为镜像：Q5 里 <span class="arithmatex">\(\frac{1}{k(k+1)}\)</span> 这个<strong>可和</strong>的控制序列救了 <span class="arithmatex">\((s_n)\)</span>，这里 <span class="arithmatex">\(\frac1x\)</span> 这个<strong>不可和</strong>的控制序列救不了 <span class="arithmatex">\(f\)</span>。</p>
+<hr />
+<h2 id="q10">Q10<a class="headerlink" href="#q10" title="Permanent link"></a></h2>
+<p><span class="arithmatex">\(a&gt;-1\)</span>。<strong>证</strong> <span class="arithmatex">\(\displaystyle\int_0^\infty\frac{dx}{x^4+2ax^2+1} = \frac{\pi}{2\sqrt{2(a+1)}}\)</span>。</p>
+<p><strong>收敛性</strong>：分母 <span class="arithmatex">\(\ge x^4 - 2\vert a\vert x^2 + 1 \sim x^4\)</span>（<span class="arithmatex">\(x\to\infty\)</span>），被 <span class="arithmatex">\(\frac{2}{x^4}\)</span> 控制（<span class="arithmatex">\(x\)</span> 大时）；<span class="arithmatex">\(x\to0^+\)</span> 分母 <span class="arithmatex">\(\to1\)</span> 无奇点。收敛（<span class="arithmatex">\(p\)</span>-判据）。</p>
+<p><strong>倒数代换</strong>：<span class="arithmatex">\(x = \frac1u\)</span>，</p>
+<div class="arithmatex">\[I = \int_0^\infty\frac{u^2}{u^4+2au^2+1}\,du\]</div>
+<p>相加：</p>
+<div class="arithmatex">\[2I = \int_0^\infty\frac{1+x^2}{x^4+2ax^2+1}\,dx\]</div>
+<p><strong>关键化简</strong>：分子分母同除 <span class="arithmatex">\(x^2\)</span>，令 <span class="arithmatex">\(t = x-\frac1x\)</span>（<span class="arithmatex">\(dt = (1+\frac{1}{x^2})dx\)</span>，即 <span class="arithmatex">\(\frac{1+x^2}{x^2}dx = dt\)</span>）：</p>
+<div class="arithmatex">\[\frac{(1+x^2)/x^2}{(x^4+2ax^2+1)/x^2}\,dx = \frac{dt}{(x-\frac1x)^2+2a+2} = \frac{dt}{t^2+2(a+1)}\]</div>
+<p><span class="arithmatex">\(x: 0\to\infty\)</span> 时 <span class="arithmatex">\(t: -\infty\to\infty\)</span>（单调递增，值域全 <span class="arithmatex">\(\mathbb R\)</span>）。<strong>要求 <span class="arithmatex">\(a+1&gt;0\)</span></strong>（即 <span class="arithmatex">\(a&gt;-1\)</span>，正是题目条件——保证分母 <span class="arithmatex">\(t^2+2(a+1)\)</span> 无实零点）：</p>
+<div class="arithmatex">\[2I = \int_{-\infty}^{\infty}\frac{dt}{t^2+2(a+1)} = \frac{1}{\sqrt{2(a+1)}}\Big[\arctan\frac{t}{\sqrt{2(a+1)}}\Big]_{-\infty}^{\infty} = \frac{\pi}{\sqrt{2(a+1)}}\]</div>
+<div class="arithmatex">\[\boxed{I = \frac{\pi}{2\sqrt{2(a+1)}}}\]</div>
+<p><strong>验证锚点</strong>：<span class="arithmatex">\(a=0\)</span> 给 <span class="arithmatex">\(\int_0^\infty\frac{dx}{x^4+1} = \frac{\pi}{2\sqrt2}\)</span>（经典值）；<span class="arithmatex">\(a=1\)</span> 给 <span class="arithmatex">\(\int_0^\infty\frac{dx}{(x^2+1)^2} = \frac\pi4\)</span> ✓。</p>
+<hr />
+<h2 id="thomas-textbook-exercises">Thomas Textbook Exercises<a class="headerlink" href="#thomas-textbook-exercises" title="Permanent link"></a></h2>
+<blockquote>
+<p>原题均按本地 SI 版提取件（Ch.8）核对，图片渲染确认。</p>
+</blockquote>
+<h3 id="84-14-displaystyleintfrac2dxx3sqrtx2-1-x1">8.4 #14　<span class="arithmatex">\(\displaystyle\int\frac{2\,dx}{x^3\sqrt{x^2-1}}\ (x&gt;1)\)</span><a class="headerlink" href="#84-14-displaystyleintfrac2dxx3sqrtx2-1-x1" title="Permanent link"></a></h3>
+<p><span class="arithmatex">\(x = \sec t\)</span>：<span class="arithmatex">\(\sqrt{x^2-1} = \tan t\)</span>，<span class="arithmatex">\(dx = \sec t\tan t\,dt\)</span>：</p>
+<div class="arithmatex">\[\int\frac{2\sec t\tan t}{\sec^3t\cdot\tan t}\,dt = \int 2\cos^2t\,dt = t+\sin t\cos t + C\]</div>
+<p>回代（<span class="arithmatex">\(\sin t = \frac{\sqrt{x^2-1}}{x}\)</span>，<span class="arithmatex">\(\cos t = \frac1x\)</span>）：</p>
+<div class="arithmatex">\[\boxed{\sec^{-1}x + \frac{\sqrt{x^2-1}}{x^2} + C}\]</div>
+<h3 id="84-30-displaystyleintfrac6dt9t212">8.4 #30　<span class="arithmatex">\(\displaystyle\int\frac{6\,dt}{(9t^2+1)^2}\)</span><a class="headerlink" href="#84-30-displaystyleintfrac6dt9t212" title="Permanent link"></a></h3>
+<p><span class="arithmatex">\(t = \frac13\tan\theta\)</span>：<span class="arithmatex">\((9t^2+1)^2 = \sec^4\theta\)</span>，<span class="arithmatex">\(dt = \frac13\sec^2\theta\,d\theta\)</span>：</p>
+<div class="arithmatex">\[\int 2\cos^2\theta\,d\theta = \theta+\sin\theta\cos\theta + C = \boxed{\arctan(3t) + \frac{3t}{9t^2+1} + C}\]</div>
+<h3 id="84-36-displaystyleint_ln34ln43fracetdt1e2t32">8.4 #36　<span class="arithmatex">\(\displaystyle\int_{\ln(3/4)}^{\ln(4/3)}\frac{e^t\,dt}{(1+e^{2t})^{3/2}}\)</span><a class="headerlink" href="#84-36-displaystyleint_ln34ln43fracetdt1e2t32" title="Permanent link"></a></h3>
+<p><span class="arithmatex">\(u = e^t\)</span>（<span class="arithmatex">\(u: \frac34\to\frac43\)</span>）：<span class="arithmatex">\(\int_{3/4}^{4/3}\frac{du}{(1+u^2)^{3/2}}\)</span>。</p>
+<p><span class="arithmatex">\(u = \tan\theta\)</span>：<span class="arithmatex">\(\int\cos\theta\,d\theta = \sin\theta = \frac{u}{\sqrt{1+u^2}}\)</span>：</p>
+<div class="arithmatex">\[\Big[\frac{u}{\sqrt{1+u^2}}\Big]_{3/4}^{4/3} = \frac{4/3}{5/3} - \frac{3/4}{5/4} = \frac45-\frac35 = \boxed{\frac15}\]</div>
+<h3 id="85-20-displaystyleintfracx2dxx-1x22x1">8.5 #20　<span class="arithmatex">\(\displaystyle\int\frac{x^2\,dx}{(x-1)(x^2+2x+1)}\)</span><a class="headerlink" href="#85-20-displaystyleintfracx2dxx-1x22x1" title="Permanent link"></a></h3>
+<p>分母 <span class="arithmatex">\(= (x-1)(x+1)^2\)</span>。<span class="arithmatex">\(\dfrac{x^2}{(x-1)(x+1)^2} = \dfrac{A}{x-1}+\dfrac{B}{x+1}+\dfrac{C}{(x+1)^2}\)</span>：</p>
+<p><span class="arithmatex">\(x=1\)</span>: <span class="arithmatex">\(A = \frac14\)</span>；<span class="arithmatex">\(x=-1\)</span>: <span class="arithmatex">\(C = -\frac12\)</span>；<span class="arithmatex">\(x=0\)</span>: <span class="arithmatex">\(0 = A - B - C \Rightarrow B = \frac34\)</span>。</p>
+<div class="arithmatex">\[\int\Big(\frac{1/4}{x-1}+\frac{3/4}{x+1}-\frac{1/2}{(x+1)^2}\Big)dx = \boxed{\frac14\ln\vert x-1\vert + \frac34\ln\vert x+1\vert + \frac{1}{2(x+1)} + C}\]</div>
+<h3 id="85-32-displaystyleintfractheta4-4theta32theta2-3theta1theta213dtheta">8.5 #32　<span class="arithmatex">\(\displaystyle\int\frac{\theta^4-4\theta^3+2\theta^2-3\theta+1}{(\theta^2+1)^3}\,d\theta\)</span><a class="headerlink" href="#85-32-displaystyleintfractheta4-4theta32theta2-3theta1theta213dtheta" title="Permanent link"></a></h3>
+<p>拆成 <span class="arithmatex">\((\theta^2+1)\)</span> 的三个幂次：<span class="arithmatex">\(\frac{A\theta+B}{\theta^2+1}+\frac{C\theta+D}{(\theta^2+1)^2}+\frac{E\theta+F}{(\theta^2+1)^3}\)</span>。乘开比较系数：</p>
+<p><span class="arithmatex">\(\theta^5\)</span>: <span class="arithmatex">\(A=0\)</span>；<span class="arithmatex">\(\theta^4\)</span>: <span class="arithmatex">\(B=1\)</span>；<span class="arithmatex">\(\theta^3\)</span>: <span class="arithmatex">\(C=-4\)</span>；<span class="arithmatex">\(\theta^2\)</span>: <span class="arithmatex">\(D=0\)</span>；<span class="arithmatex">\(\theta\)</span>: <span class="arithmatex">\(E=1\)</span>；常数：<span class="arithmatex">\(F=0\)</span>。</p>
+<div class="arithmatex">\[\int\frac{d\theta}{\theta^2+1} - 4\int\frac{\theta\,d\theta}{(\theta^2+1)^2} + \int\frac{\theta\,d\theta}{(\theta^2+1)^3} = \arctan\theta + \frac{2}{\theta^2+1} - \frac{1}{4(\theta^2+1)^2} + C\]</div>
+<div class="arithmatex">\[\boxed{\arctan\theta + \dfrac{2}{\theta^2+1} - \dfrac{1}{4(\theta^2+1)^2} + C}\]</div>
+<h3 id="88-16-displaystyleint_02fracs1sqrt4-s2ds">8.8 #16　<span class="arithmatex">\(\displaystyle\int_0^2\frac{s+1}{\sqrt{4-s^2}}\,ds\)</span><a class="headerlink" href="#88-16-displaystyleint_02fracs1sqrt4-s2ds" title="Permanent link"></a></h3>
+<p>拆开：<span class="arithmatex">\(\int_0^2\frac{s\,ds}{\sqrt{4-s^2}} = \big[-\sqrt{4-s^2}\big]_0^2 = 2\)</span>（收敛：可去奇点，<span class="arithmatex">\(\frac1{\sqrt{2-s}}\)</span> 型可积）；<span class="arithmatex">\(\int_0^2\frac{ds}{\sqrt{4-s^2}} = \big[\arcsin\frac s2\big]_0^2 = \frac\pi2\)</span>。</p>
+<div class="arithmatex">\[\boxed{2+\frac{\pi}{2}}\]</div>
+<h3 id="88-18-displaystyleint_1inftyfracdxxsqrtx2-1">8.8 #18　<span class="arithmatex">\(\displaystyle\int_1^\infty\frac{dx}{x\sqrt{x^2-1}}\)</span><a class="headerlink" href="#88-18-displaystyleint_1inftyfracdxxsqrtx2-1" title="Permanent link"></a></h3>
+<p>奇点在 <span class="arithmatex">\(x=1^+\)</span>。原函数即公式 20：<span class="arithmatex">\(\sec^{-1}x\)</span>（<span class="arithmatex">\(x&gt;1\)</span>）：</p>
+<div class="arithmatex">\[\Big[\sec^{-1}x\Big]_1^\infty = \frac\pi2 - 0 = \boxed{\frac{\pi}{2}}\]</div>
+<p>（收敛性：<span class="arithmatex">\(\frac{1}{x\sqrt{x^2-1}}\sim\frac1x\)</span> 在 <span class="arithmatex">\(1^+\)</span> 可积、<span class="arithmatex">\(\sim\frac{1}{x^2}\)</span> 在 <span class="arithmatex">\(\infty\)</span> 收敛。）</p>
+<hr />
+<h2 id="_2">写题提醒<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
+<ol>
+<li><strong>Q1(a) 别除以根号</strong>：题目是 <span class="arithmatex">\(x\sqrt{4x-x^2}\)</span>（乘法），配方可消 <span class="arithmatex">\(\sqrt3\)</span>，答案很干净 <span class="arithmatex">\((8+2\pi)/3\)</span>——如果你算出带 <span class="arithmatex">\(\sqrt3\)</span> 的结果多半是看错题。</li>
+<li><strong>Q2&copy; 必须先做多项式除法</strong>，忘加那个 "1" 会差一截（<span class="arithmatex">\(\approx0.836\)</span> vs 正确 <span class="arithmatex">\(\approx1.836\)</span>）。</li>
+<li><strong>Q3(b) 与 (a) 的逻辑关系要写清</strong>：<span class="arithmatex">\(a\neq0\)</span> 时对称极限存在但积分发散，两者不矛盾——收敛定义要求两个单侧独立存在。</li>
+<li><strong>Q8 的 MVT 下界</strong>是全卷最技术的一步：<span class="arithmatex">\(\vert f'\vert\le1\)</span> 把峰值宽度锁成 <span class="arithmatex">\(\ge\varepsilon_0/2\)</span>，务必把"区间互不相交"写明。</li>
+<li><strong>Q9(b) 的代换 <span class="arithmatex">\(u=\log_2x\)</span></strong> 把 <span class="arithmatex">\([1,2^n]\)</span> 变成 <span class="arithmatex">\([0,n]\)</span>，<span class="arithmatex">\(\int_0^n\sin(2\pi u)du = 0\)</span> 对一切整数 <span class="arithmatex">\(n\)</span>——这就是选 <span class="arithmatex">\(\log_2\)</span>（而非 <span class="arithmatex">\(\ln\)</span>）的理由。</li>
+<li><strong>Q10 的 <span class="arithmatex">\(t = x-\frac1x\)</span></strong> 覆盖 <span class="arithmatex">\(\mathbb R\)</span> 需要说明单调性（<span class="arithmatex">\(1+\frac{1}{x^2}&gt;0\)</span>）；<span class="arithmatex">\(a&gt;-1\)</span> 的条件恰好用在 <span class="arithmatex">\(t^2+2(a+1)&gt;0\)</span> 上。</li>
+</ol>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      MAT1011 · 2026 Fall
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.instant", "navigation.top", "content.code.copy", "search.highlight"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../assets/vendor/mathjax-config.js"></script>
+      
+        <script src="../assets/vendor/mathjax/tex-mml-chtml.js"></script>
+      
+        <script src="../assets/lang-switch.js"></script>
+      
+    
+  </body>
+</html>
