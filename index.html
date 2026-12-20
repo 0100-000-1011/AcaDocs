@@ -43,8 +43,8 @@
 <body>
 <div class="wrap">
   <h1>课程网站索引</h1>
-  <p class="sub" id="sub">本页为本地静态索引，双击即可打开。点「启动」会自动运行该站部署脚本并打开网站。</p>
-  <div class="hint" id="hint">
+  <p class="sub" id="sub">各课程网站的总览页，点击即可打开对应网站。</p>
+  <div class="hint" id="hint" style="display:none">
     各站按钮需要通过本地控制器执行部署脚本。若尚未启动控制器，请先双击 <code>启动索引.command</code>（macOS）或 <code>启动索引.bat</code>（Windows）；未启动时按钮将退化为直接用 <code>file://</code> 打开页面。
   </div>
   <div id="list"><div class="empty">正在读取站点…</div></div>
@@ -100,10 +100,10 @@ function openDirect(name){
 }
 
 if(ONLINE){
-  $("#sub").textContent = "各课程网站的总览页，点击「进入」即可打开对应网站。";
-  $("#hint").style.display = "none";
   render(BUILTIN);
 }else{
+  $("#sub").textContent = "本页为本地静态索引，双击即可打开。点「启动」会自动运行该站部署脚本并打开网站。";
+  $("#hint").style.display = "block";
   fetch(API + "/api/sites", {cache:"no-store"})
     .then(r => r.json())
     .then(j => { $("#hint").style.display = "none"; render(j.sites); })
