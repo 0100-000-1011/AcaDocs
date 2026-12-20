@@ -26,7 +26,14 @@
   function fixLogo() {
     try {
       var r = rootCN(), segs = r.root.split('/').filter(function (x) { return x.length; });
-      if (segs.length < 2) return; // served from the web root (local 8735): keep site home
+      if (segs.length < 2) {
+        // served from the web root on 127.0.0.1:8735 -> local Website index controller (8734)
+        if (location.protocol === 'http:' && /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) {
+          var ll = document.querySelectorAll('.md-logo');
+          for (var j = 0; j < ll.length; j++) ll[j].setAttribute('href', 'http://127.0.0.1:8734/index.html');
+        }
+        return;
+      }
       var href = '/' + segs.slice(0, -1).join('/') + '/index.html';
       var logos = document.querySelectorAll('.md-logo');
       for (var i = 0; i < logos.length; i++) logos[i].setAttribute('href', href);
