@@ -1,5 +1,0 @@
-#lang-switch{position:fixed;right:18px;bottom:18px;z-index:100;background:var(--md-accent-fg-color,#ff1947);color:#fff;padding:.4rem .8rem;border-radius:999px;font-size:.72rem;font-weight:700;letter-spacing:.03em;box-shadow:0 2px 8px rgba(0,0,0,.28);text-decoration:none;opacity:.92;font-family:"Fira Sans",Roboto,Arial,sans-serif}
-[data-md-color-scheme="slate"] #lang-switch{color:#062a25}
-#lang-switch:hover{opacity:1;color:#fff;filter:brightness(.9)}
-[data-md-color-scheme="slate"] #lang-switch:hover{color:#062a25}
-.archive-note{margin:0 0 1rem;padding:.5rem .8rem;border-left:3px solid var(--md-typeset-a-color,#5e8bde);background:color-mix(in srgb,var(--md-typeset-a-color,#5e8bde) 10%,transparent);font-size:.8rem;color:inherit;opacity:.9}

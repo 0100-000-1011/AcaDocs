@@ -1,0 +1,205 @@
+site_name: MAT1011 Wiki (EN)
+site_description: MAT1011 Honors Calculus I — bilingual knowledge base (English edition)
+site_author: Eason Liang
+site_url: https://0100-000-1011.github.io/AcaDocs/Calculus/en/
+site_dir: ../dist/Calculus/en
+docs_dir: docs_en
+use_directory_urls: true
+strict: false
+copyright: 'Eason Liang · 2026 Fall'
+repo_name: '0100-000-1011/AcaDocs'
+repo_url: 'https://github.com/0100-000-1011/AcaDocs'
+edit_uri: 'edit/main/calculus/docs_en/'
+nav:
+  - Home:
+    - Introduction: index.md
+    - Knowledge map: map.md
+    - Symbol table: symbols.md
+    - Appendix:
+      - Appendix overview: appendix/index.md
+      - "Index and quick reference":
+        - "Q&A master index": appendix/qa-index.md
+        - "Terminology & phrasing": appendix/qa-language.md
+        - "Lecture table of contents": appendix/lecture-toc.md
+        - "Theorem index": appendix/theorem-index.md
+        - "Example compendium": appendix/example-index.md
+        - "Concept Q&A": appendix/concept-qa.md
+        - "Practice integrals": appendix/practice.md
+      - "Homework solutions archive":
+        - "HW4":
+          - "Q2": appendix/hw4-q2.md
+          - "Q7": appendix/hw4-q7.md
+          - "Q8": appendix/hw4-q8.md
+          - "Q11": appendix/hw4-q11.md
+          - "Thomas answers": appendix/hw4-thomas.md
+        - "HW5":
+          - "Full solutions": appendix/hw5.md
+          - "Q2": appendix/hw5-q2.md
+        - "HW6": appendix/hw6.md
+        - "HW7": appendix/hw7.md
+        - "HW8": appendix/hw8.md
+        - "HW9": appendix/hw9.md
+        - "HW10": appendix/hw10.md
+        - "HW11": appendix/hw11.md
+        - "HW12": appendix/hw12.md
+      - "Lecture maps":
+        - "HW4 lecture map": appendix/map-hw4.md
+        - "HW5 lecture map": appendix/map-hw5.md
+        - "HW7 lecture map": appendix/map-hw7.md
+        - "HW8 lecture map": appendix/map-hw8.md
+        - "HW9 lecture map": appendix/map-hw9.md
+        - "HW11 lecture map": appendix/map-hw11.md
+      - "Original PDFs and course documents":
+        - "Course information and original PDFs": appendix/course-info.md
+        - "Homework assignment PDFs": appendix/homework-pdfs.md
+        - "Tutorial materials": appendix/tutorials.md
+  - "Limits and Continuity":
+    - Theme overview: limits/index.md
+    - "Limits: intuition and definition":
+      - "Intuition, and three ways a limit fails": limits/three-failures.md
+      - "The ε–δ definition of a limit": limits/epsilon-delta.md
+    - "Limit laws and existence":
+      - "Limit laws and the squeeze theorem": limits/limit-laws.md
+      - "One-sided limits": limits/one-sided.md
+      - "The important limit sinθ/θ": limits/important-limit.md
+    - "Continuity":
+      - "Definition of continuity and discontinuity points": limits/continuity-def.md
+      - "Operations and composition of continuous functions": limits/continuity-props.md
+      - "The Intermediate Value Theorem (IVT)": limits/ivt.md
+    - "Infinite limits and asymptotes": limits/infinity-asymptote.md
+    - "Sequence limits and supremum theorems": limits/sequence-limit.md
+    - "Selected Q&A for this theme": limits/qa-limits.md
+  - "Derivatives and Differentials":
+    - Theme overview: derivative/index.md
+    - "Derivatives and rules":
+      - "Definition of the derivative": derivative/derivative-def.md
+      - "Differentiation rules": derivative/derivative-rules.md
+      - "Derivative limits and MVT proof problems": derivative/derivative-mvt-ex.md
+    - "Differentials, linearization and infinitesimals":
+      - "Linearization and differentials": derivative/linearization.md
+      - "Big O and little o": derivative/bigO-littleo.md
+    - "Mean value theorems":
+      - "Extrema and Fermat's theorem": derivative/extremum-fermat.md
+      - "Rolle, Lagrange and Cauchy mean value theorems": derivative/mvt.md
+    - "Applications of derivatives":
+      - "Monotonicity: first and second derivative tests": derivative/monotonicity.md
+      - "Convexity, concavity and inflection points": derivative/convexity.md
+      - "Curve sketching": derivative/curve-sketching.md
+      - "Newton's method": derivative/newton.md
+    - "Antiderivatives and the indefinite integral": derivative/antiderivative.md
+    - "Selected Q&A for this theme": derivative/qa-derivative.md
+  - "Integration":
+    - Theme overview: integration/index.md
+    - "Definition of the definite integral and integrability":
+      - "Area, partitions and Riemann sums": integration/riemann-sum.md
+      - "Integrable and non-integrable functions, Darboux sums": integration/integrability.md
+      - "Uniform continuity and the Heine–Cantor theorem": integration/uniform-continuity.md
+    - "Properties of the definite integral and the Fundamental Theorem":
+      - "Properties and inequalities of definite integrals": integration/integral-props.md
+      - "The Fundamental Theorem of Calculus (FTC)": integration/ftc.md
+    - "Techniques of integration":
+      - "Integration by substitution": integration/substitution.md
+      - "Integration by parts": integration/by-parts.md
+    - "Applications of the definite integral":
+      - "Area and volume": integration/area-volume.md
+      - "Arc length, surfaces of revolution and physical applications": integration/arc-surface-physics.md
+    - "Selected Q&A for this theme": integration/qa-integration.md
+  - "Transcendental Functions":
+    - Theme overview: transcendental/index.md
+    - "Inverse functions, logarithms and exponentials":
+      - "Inverse functions and their derivatives": transcendental/inverse-function.md
+      - "The logarithmic function ln": transcendental/logarithm.md
+      - "Exponential functions and general powers": transcendental/exponential.md
+    - "Inverse trigonometric and hyperbolic functions":
+      - "Inverse trigonometric functions": transcendental/inverse-trig.md
+      - "Hyperbolic functions": transcendental/hyperbolic.md
+  - "L'Hôpital, Infinitesimals and Taylor":
+    - Theme overview: lhopital-taylor/index.md
+    - "L'Hôpital's rule and indeterminate forms": lhopital-taylor/lhopital.md
+    - "Infinitesimals and orders (big O / little o)": lhopital-taylor/orders.md
+    - "Taylor's formula":
+      - "Taylor's formula with Peano remainder": lhopital-taylor/taylor-peano.md
+      - "Taylor's formula with Lagrange remainder": lhopital-taylor/taylor-lagrange.md
+      - "Applications of Taylor: limits and approximation": lhopital-taylor/taylor-applications.md
+    - "Selected Q&A for this theme": lhopital-taylor/qa-lhopital-taylor.md
+  - "Integration Techniques":
+    - Theme overview: integral-tech/index.md
+    - "Basics and trigonometric substitution":
+      - "Basic integral formulas and Wallis": integral-tech/basic-formulas.md
+      - "Trigonometric substitution": integral-tech/trig-sub.md
+    - "Rational functions and partial fractions":
+      - "Rational functions and partial fractions": integral-tech/partial-fractions.md
+      - "Proof of the partial fraction theorem": integral-tech/partial-fractions-proof.md
+    - "Other techniques":
+      - "Rationalizing trigonometric integrands": integral-tech/trig-rational.md
+      - "The second mean value formula and irrational integrands": integral-tech/second-mvt.md
+    - "Selected Q&A for this theme": integral-tech/qa-integral-tech.md
+  - "Improper Integrals":
+    - Theme overview: improper/index.md
+    - "Definitions and criteria":
+      - "Improper integrals: definition and Cauchy criterion": improper/improper-def.md
+      - "Unbounded integrands: integrals with a singularity": improper/unbounded-integrand.md
+      - "Properties of improper integrals": improper/improper-props.md
+    - "Comparison tests and p-integrals": improper/comparison-tests.md
+    - "The monotone convergence theorem and applications": improper/mct.md
+    - "Dirichlet's and Abel's tests": improper/dirichlet-abel.md
+    - "Infinite series":
+      - "Series: definitions and tests for positive-term series": improper/series-basics.md
+      - "Series tests: Leibniz, rearrangement, Dirichlet/Abel": improper/series-tests.md
+    - "Fourier transform and the δ distribution":
+      - "The Fourier transform and formal inversion": improper/fourier-transform.md
+      - "The Dirac δ distribution and the sifting property": improper/delta-distribution.md
+    - "Selected Q&A for this theme": improper/qa-improper.md
+  - "Ordinary Differential Equations":
+    - Theme overview: ode/index.md
+    - "Basic concepts, direction fields and Euler's method": ode/ode-basics.md
+    - "First-order linear equations and separable equations": ode/ode-linear-separable.md
+    - "Population, decay, cooling and orthogonal trajectories": ode/ode-applications.md
+    - "Theory and phase portraits":
+      - "Existence and uniqueness, counterexamples and the brachistochrone": ode/ode-theory.md
+      - "Autonomous equations, stability and the phase plane": ode/ode-phase-plane.md
+    - "Selected Q&A for this theme": ode/qa-ode.md
+
+theme:
+  name: material
+  language: 'en'
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: white
+      accent: red
+      toggle: {icon: material/weather-sunny, name: Switch to dark mode}
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue
+      accent: blue
+      toggle: {icon: material/weather-night, name: Switch to light mode}
+  icon: {logo: material/school}
+  features: [navigation.tabs, navigation.instant, navigation.top, content.code.copy, search.highlight]
+  font: {text: 'Fira Sans', code: 'Fira Mono'}
+plugins: [search]
+extra_css:
+  - assets/oi-theme.css
+  - assets/lang-switch.css
+extra_javascript:
+  - assets/vendor/mathjax-config.js
+  - assets/vendor/mathjax/tex-mml-chtml.js
+  - assets/lang-switch.js
+markdown_extensions:
+  - admonition
+  - def_list
+  - footnotes
+  - meta
+  - toc: {permalink: ""}
+  - pymdownx.arithmatex: {generic: true}
+  - pymdownx.caret
+  - pymdownx.critic
+  - pymdownx.details
+  - pymdownx.highlight: {linenums: true}
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.superfences
+  - pymdownx.tasklist: {custom_checkbox: true}
+  - pymdownx.tilde

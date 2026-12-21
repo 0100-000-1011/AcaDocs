@@ -1,0 +1,170 @@
+site_name: Linear Algebra Wiki
+site_description: 线性代数知识库（主题式编排）
+site_author: Linear Algebra
+site_url: https://0100-000-1011.github.io/AcaDocs/Linear%20Algebra/
+site_dir: ../dist/Linear Algebra
+docs_dir: docs
+use_directory_urls: true
+strict: false
+edit_uri: 'edit/main/linear-algebra/docs/'
+copyright: 'Eason Liang · 2026 Fall'
+repo_name: '0100-000-1011/AcaDocs'
+repo_url: 'https://github.com/0100-000-1011/AcaDocs'
+nav:
+  - "首页":
+      - "简介": "index.md"
+      - "知识地图": "map.md"
+      - "数学符号表": "symbols.md"
+      - "附录":
+          - "附录总览": "appendix/index.md"
+          - "索引与速查":
+              - "定义与定理总表": "appendix/theorem-index.md"
+          - "作业解答存档":
+              - "作业总览": "appendix/homework.md"
+              - "Assignments 1–3":
+                  - "Assignment 1": "appendix/hw01.md"
+                  - "Assignment 2": "appendix/hw02.md"
+                  - "Assignment 3": "appendix/hw03.md"
+              - "HW4–HW9":
+                  - "HW4": "appendix/hw04.md"
+                  - "HW5": "appendix/hw05.md"
+                  - "HW6": "appendix/hw06.md"
+                  - "HW7": "appendix/hw07.md"
+                  - "HW8": "appendix/hw08.md"
+                  - "HW9": "appendix/hw09.md"
+          - "习题课资料":
+              - "习题课总览": "appendix/tutorials/index.md"
+              - "Tutorial 1–5":
+                  - "Tutorial 1": "appendix/tutorials/tut01.md"
+                  - "Tutorial 2": "appendix/tutorials/tut02.md"
+                  - "Tutorial 3": "appendix/tutorials/tut03.md"
+                  - "Tutorial 4": "appendix/tutorials/tut04.md"
+                  - "Tutorial 5": "appendix/tutorials/tut05.md"
+              - "Tutorial 6–9":
+                  - "Tutorial 6": "appendix/tutorials/tut06.md"
+                  - "Tutorial 7": "appendix/tutorials/tut07.md"
+                  - "Tutorial 8": "appendix/tutorials/tut08.md"
+                  - "Tutorial 9": "appendix/tutorials/tut09.md"
+              - "Tutorial 10–13":
+                  - "Tutorial 10": "appendix/tutorials/tut10.md"
+                  - "Tutorial 11": "appendix/tutorials/tut11.md"
+                  - "Tutorial 12": "appendix/tutorials/tut12.md"
+                  - "Tutorial 13": "appendix/tutorials/tut13.md"
+          - "原始 PDF 与课程资料":
+              - "课程资料": "appendix/course-info.md"
+  - "线性方程组与矩阵":
+      - "主题概览": "systems/index.md"
+      - "线性方程组与高斯消元":
+          - "线性方程组与矩阵表示": "systems/linear-systems.md"
+          - "高斯消元、REF 与 RREF": "systems/gaussian-elimination.md"
+          - "线性方程组的解与齐次方程": "systems/solution-structure.md"
+      - "矩阵运算与逆矩阵":
+          - "矩阵加法、数乘与乘法": "systems/matrix-operations.md"
+          - "特殊矩阵与转置": "systems/special-matrices-transpose.md"
+          - "逆矩阵与初等矩阵": "systems/inverse-and-elementary.md"
+      - "可逆性与 LU 分解":
+          - "可逆矩阵的等价刻画": "systems/nonsingular-equivalences.md"
+          - "置换矩阵、三角矩阵与 LU 分解": "systems/lu-decomposition.md"
+  - "向量空间":
+      - "主题概览": "spaces/index.md"
+      - "向量、线性组合与解结构":
+          - "向量、线性组合与生成空间": "spaces/vectors-and-span.md"
+          - "线性无关与线性相关": "spaces/linear-independence.md"
+          - "参数向量形式": "spaces/parametric-vector-form.md"
+      - "抽象向量空间与子空间":
+          - "向量空间与函数空间": "spaces/vector-space-axioms.md"
+          - "子空间的判定": "spaces/subspaces.md"
+      - "基、维数与坐标":
+          - "基与维数": "spaces/basis-and-dimension.md"
+          - "坐标向量与过渡矩阵": "spaces/coordinates-and-transition.md"
+      - "四个基本子空间与秩":
+          - "零空间、列空间与基的求法": "spaces/nullspace-and-columnspace.md"
+          - "行空间与秩": "spaces/rowspace-and-rank.md"
+          - "秩-零度定理": "spaces/rank-nullity.md"
+  - "行列式":
+      - "主题概览": "determinant/index.md"
+      - "行列式的定义与展开":
+          - "行列式的公理化定义": "determinant/determinant-axioms.md"
+          - "余子式、代数余子式与按行展开": "determinant/cofactor-expansion.md"
+      - "行列式的性质与组合公式":
+          - "行列式的性质与伴随矩阵": "determinant/determinant-properties-adjugate.md"
+          - "排列、逆序数与 Leibniz 公式": "determinant/leibniz-formula.md"
+  - "线性变换":
+      - "主题概览": "lt/index.md"
+      - "线性变换与核像":
+          - "线性变换的定义与性质": "lt/linear-transformations.md"
+          - "核、像与单射满射": "lt/kernel-and-image.md"
+      - "矩阵表示与相似":
+          - "线性变换的矩阵表示": "lt/matrix-representation.md"
+          - "相似矩阵与基变换": "lt/similarity.md"
+  - "正交性与内积空间":
+      - "主题概览": "inner/index.md"
+      - "点积、正交与投影":
+          - "点积、范数与正交投影": "inner/dot-product-and-orthogonality.md"
+          - "正交子空间与正交补": "inner/orthogonal-subspaces.md"
+          - "直和分解与二次正交补": "inner/direct-sum-and-orthogonal-complement.md"
+      - "最小二乘":
+          - "最小二乘与正规方程": "inner/least-squares.md"
+          - "线性拟合与最小二乘应用": "inner/least-squares-fitting.md"
+      - "内积空间与标准正交基":
+          - "内积公理、范数与 Cauchy–Schwarz 不等式": "inner/inner-product-spaces.md"
+          - "正交集、标准正交集与标准正交基": "inner/orthonormal-sets-and-bases.md"
+          - "正交矩阵": "inner/orthogonal-matrices.md"
+      - "Gram-Schmidt 与 QR 分解":
+          - "Gram–Schmidt 正交化": "inner/gram-schmidt.md"
+          - "QR 分解与窄 QR 分解": "inner/qr-decomposition.md"
+  - "特征值与二次型":
+      - "主题概览": "eigen/index.md"
+      - "特征值与特征向量":
+          - "特征值、特征向量与特征方程": "eigen/eigenvalues-and-characteristic-equation.md"
+          - "特征值的运算性质、迹与行列式": "eigen/eigenvalue-properties.md"
+      - "对角化与谱定理":
+          - "可对角化条件与特征向量基": "eigen/diagonalization.md"
+          - "Schur 分解与对称矩阵谱定理": "eigen/schur-and-spectral-theorem.md"
+      - "二次型与正定矩阵":
+          - "二次型及其对称矩阵": "eigen/quadratic-forms.md"
+          - "正定矩阵与主子矩阵判别": "eigen/positive-definite-matrices.md"
+theme:
+  name: material
+  language: 'zh'
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: white
+      accent: red
+      toggle: {icon: material/weather-sunny, name: Switch to dark mode}
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue
+      accent: blue
+      toggle: {icon: material/weather-night, name: Switch to light mode}
+  icon: {logo: material/school}
+  features: [navigation.tabs, navigation.instant, navigation.top, content.code.copy, search.highlight]
+  font: {text: 'Fira Sans', code: 'Fira Mono'}
+plugins: [search]
+extra_css:
+  - assets/oi-theme.css
+  - assets/extra.css
+  - assets/lang-switch.css
+extra_javascript:
+  - assets/vendor/mathjax-config.js
+  - assets/vendor/mathjax/tex-mml-chtml.js
+  - assets/lang-switch.js
+markdown_extensions:
+  - admonition
+  - def_list
+  - footnotes
+  - meta
+  - toc: {permalink: ""}
+  - pymdownx.arithmatex: {generic: true}
+  - pymdownx.caret
+  - pymdownx.critic
+  - pymdownx.details
+  - pymdownx.highlight: {linenums: true}
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.superfences
+  - pymdownx.tasklist: {custom_checkbox: true}
+  - pymdownx.tilde
