@@ -18,6 +18,7 @@ linear-algebra/            同上
 index/                     共享索引页（index.html、favicon.png、_index_server.py、启动索引.*）
 scripts/build.py           只渲染：mkdocs build → dist/，补旧 .html 存根、拷索引页与启动器
 scripts/check_links.py     全站内部链接检查，有死链则 exit 1（CI gate）
+scripts/qa_add.py          往 qa-<theme>.md 追加一条答疑（纯 append，不改旧条目）
 requirements.txt           构建依赖
 ```
 
@@ -38,9 +39,14 @@ cd dist && python3 -m http.server 8080 # 预览 http://127.0.0.1:8080/
 
 ## 发布
 
-push 到 `main` 后由 `.github/workflows/build.yml` 自动：装依赖 → `build.py` → `check_links.py`
-→ `peaceiris/actions-gh-pages` 把 `dist/` 推到 `gh-pages` 分支（orphan，每次单提交）。
-GitHub Pages 的发布源是 `gh-pages`。`main` 上只有源，没有产物。
+`main` 上只有源，没有产物；GitHub Pages 的发布源是 **`gh-pages`** 分支。
+
+`.github/workflows/build.yml` 在 push 到 `main` 时自动：装依赖 → `build.py` → `check_links.py`
+→ `peaceiris/actions-gh-pages` 把 `dist/` 推到 `gh-pages`（orphan，每次单提交）。
+
+> 该工作流需要 token 带 `workflow` scope 才能推送。若当前凭证只有 `repo` scope，
+> 可在 GitHub 网页端添加，或本地构建后用
+> `python scripts/build.py && git push` 走 `gh-pages` 分支手动发布。
 
 ## URL 约定
 
