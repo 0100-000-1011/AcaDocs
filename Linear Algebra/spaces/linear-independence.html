@@ -2581,38 +2581,43 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="定义与定理">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#73" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        讲义 § 7.3
+        定义
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#74" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        讲义 § 7.4
+        要点与性质
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4062,7 +4067,7 @@
   <span class="md-ellipsis">
     
   
-    内积公理、范数与 Cauchy-Schwarz 不等式
+    内积公理、范数与 Cauchy–Schwarz 不等式
   
 
     
@@ -4204,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt 正交化
+    Gram–Schmidt 正交化
   
 
     
@@ -4718,38 +4723,43 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="定义与定理">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#73" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        讲义 § 7.3
+        定义
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#74" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        讲义 § 7.4
+        要点与性质
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4776,15 +4786,26 @@
 对应讲义：第 7 章 §3、§4<br />
 原始讲义：<a href="../assets/files/Lecture%20Notes/chapter%207.pdf">第 7 章 PDF</a></p>
 </blockquote>
-<p>线性无关与线性相关的定义，以及用齐次方程和列数作判别。</p>
-<h2 id="_2">定义与定理<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
-<h3 id="73">讲义 § 7.3<a class="headerlink" href="#73" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> For <span class="arithmatex">\(u_1,\cdots,u_n \in \mathbb{R}^m\)</span>, <span class="arithmatex">\(c_1,\cdots,c_n \in \mathbb{R}\)</span>, <span class="arithmatex">\(u_1,\cdots,u_n\)</span> are "linearly independent (LI)" if <span class="arithmatex">\(c_1u_1+\cdots+c_nu_n=0\)</span> only when <span class="arithmatex">\(c_1=c_2=\cdots=c_n=0\)</span>, otherwise <span class="arithmatex">\(u_1,\cdots,u_n\)</span> are "linearly dependent (LD)".</p>
-<p><strong>Thm:</strong> If <span class="arithmatex">\(u_1,\cdots,u_n\)</span> are LD, then there is <span class="arithmatex">\(k \in \{1,\cdots,n\}\)</span> so that <span class="arithmatex">\(u_k = \sum_{j\ne k} \alpha_j u_j\)</span>, <span class="arithmatex">\(\alpha_j \in \mathbb{R}\)</span></p>
-<p><span class="pgmark">p. 4</span></p>
-<h3 id="74">讲义 § 7.4<a class="headerlink" href="#74" title="Permanent link"></a></h3>
-<p><strong>Thm:</strong> Let <span class="arithmatex">\(A=\begin{bmatrix}a_1 &amp; \cdots &amp; a_n\end{bmatrix} \in \mathbb{R}^{m\times n}\)</span>, <span class="arithmatex">\(a_1,\cdots,a_n\)</span> are LI <span class="arithmatex">\(\iff Ax=0\)</span> has unique sol <span class="arithmatex">\(x=0\)</span>.</p>
-<p><strong>Thm:</strong> For <span class="arithmatex">\(a_1,\cdots,a_n \in \mathbb{R}^m\)</span>. If <span class="arithmatex">\(m&lt;n\)</span> then <span class="arithmatex">\(a_1,\cdots,a_n\)</span> are LD</p>
+<p>线性组合可以"拼"出无数向量，但其中是否有多余成员？线性无关正是回答这一问题的概念。它区分两类向量组：一组中每个向量都真正贡献了新方向，还是存在依赖从而可以删去。这一概念是基与维数、秩等一切后续理论的基石。</p>
+<h2 id="_2">定义<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
+<p>设 <span class="arithmatex">\(u_1,\ldots,u_n \in \mathbb{R}^m\)</span>。若齐次关系
+$<span class="arithmatex">\(c_1u_1+\cdots+c_nu_n=0\)</span>$
+只有当系数全为零，即 <span class="arithmatex">\(c_1=c_2=\cdots=c_n=0\)</span> 时才成立，则称 <span class="arithmatex">\(u_1,\ldots,u_n\)</span> <strong>线性无关</strong>（LI）。若存在不全为零的系数使上式成立，则称它们<strong>线性相关</strong>（LD）。</p>
+<p>等价地，线性无关意味着零向量的表示方式唯一；线性相关意味着零向量能用一组非平凡的组合表示出来。</p>
+<h2 id="_3">要点与性质<a class="headerlink" href="#_3" title="Permanent link"></a></h2>
+<p>线性相关意味着组内必有一个向量可由其余向量表示：若 <span class="arithmatex">\(u_1,\ldots,u_n\)</span> 线性相关，则存在某个 <span class="arithmatex">\(k \in \{1,\ldots,n\}\)</span> 使
+$<span class="arithmatex">\(u_k=\sum_{j\ne k}\alpha_j u_j,\qquad \alpha_j \in \mathbb{R}.\)</span>$
+（§ 7.3）这条结论把"存在非平凡零组合"翻译成"存在冗余向量"，正是生成集可以约简的依据。</p>
+<p>与方程组的联系最为实用：设 <span class="arithmatex">\(A=\begin{bmatrix}a_1 &amp; \cdots &amp; a_n\end{bmatrix} \in \mathbb{R}^{m\times n}\)</span>，则列向量 <span class="arithmatex">\(a_1,\ldots,a_n\)</span> 线性无关当且仅当齐次方程 <span class="arithmatex">\(Ax=0\)</span> 只有唯一解 <span class="arithmatex">\(x=0\)</span>（§ 7.4）。于是"是否线性无关"变成对方程解集的判定。</p>
+<p>数量关系上也有一条硬约束：对 <span class="arithmatex">\(a_1,\ldots,a_n \in \mathbb{R}^m\)</span>，若 <span class="arithmatex">\(m&lt;n\)</span>，则这 <span class="arithmatex">\(n\)</span> 个向量必线性相关（§ 7.4）。换言之，在 <span class="arithmatex">\(m\)</span> 维空间中不可能放下超过 <span class="arithmatex">\(m\)</span> 个线性无关的向量。</p>
+<h2 id="_4">例子<a class="headerlink" href="#_4" title="Permanent link"></a></h2>
+<p>在 <span class="arithmatex">\(\mathbb{R}^3\)</span> 中取 <span class="arithmatex">\(u_1=\begin{bmatrix}1\\0\\0\end{bmatrix}\)</span>，<span class="arithmatex">\(u_2=\begin{bmatrix}0\\1\\0\end{bmatrix}\)</span>，<span class="arithmatex">\(u_3=\begin{bmatrix}2\\3\\0\end{bmatrix}\)</span>。显然 <span class="arithmatex">\(u_3=2u_1+3u_2\)</span>，于是 <span class="arithmatex">\(2u_1+3u_2-u_3=0\)</span> 给出一个非平凡零组合，故三者线性相关，且 <span class="arithmatex">\(u_3\)</span> 是冗余的。若改为 <span class="arithmatex">\(u_3=\begin{bmatrix}0\\0\\1\end{bmatrix}\)</span>，那么方程 <span class="arithmatex">\(c_1u_1+c_2u_2+c_3u_3=0\)</span> 逐分量读出 <span class="arithmatex">\(c_1=c_2=c_3=0\)</span>，三者线性无关。此时以它们为列的矩阵 <span class="arithmatex">\(A=I_3\)</span> 只有零解 <span class="arithmatex">\(Ax=0\)</span>，与上面的判定一致。</p>
+<h2 id="_5">相关<a class="headerlink" href="#_5" title="Permanent link"></a></h2>
+<ul>
+<li><a href="vectors-and-span.html">R^n、线性组合与生成空间</a></li>
+<li><a href="basis-and-dimension.html">基与维数</a></li>
+<li><a href="nullspace-and-columnspace.html">零空间、列空间与基的求法</a></li>
+</ul>
 
 
 

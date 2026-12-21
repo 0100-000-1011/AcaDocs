@@ -3969,7 +3969,7 @@
   <span class="md-ellipsis">
     
   
-    内积公理、范数与 Cauchy-Schwarz 不等式
+    内积公理、范数与 Cauchy–Schwarz 不等式
   
 
     
@@ -4111,7 +4111,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt 正交化
+    Gram–Schmidt 正交化
   
 
     
@@ -4401,38 +4401,43 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="定义与定理">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#223" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        讲义 § 22.3
+        定义
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#224" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        讲义 § 22.4
+        要点与性质
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4718,38 +4723,43 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="定义与定理">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#223" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        讲义 § 22.3
+        定义
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#224" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        讲义 § 22.4
+        要点与性质
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4776,23 +4786,37 @@
 对应讲义：第 22 章 §3、§4<br />
 原始讲义：<a href="../assets/files/Lecture%20Notes/chapter%2022.pdf">第 22 章 PDF</a></p>
 </blockquote>
-<p>矩阵幂、逆、转置与相似下的特征值，以及迹与行列式等于特征值之和与积。</p>
-<h2 id="_2">定义与定理<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
-<h3 id="223">讲义 § 22.3<a class="headerlink" href="#223" title="Permanent link"></a></h3>
-<p><strong>Thm:</strong> If <span class="arithmatex">\(Ax = \lambda x\)</span>, then <span class="arithmatex">\(A^k x = \lambda^k x\)</span> for <span class="arithmatex">\(k = 2, 3, \cdots\)</span>.</p>
-<p><strong>Thm:</strong> If <span class="arithmatex">\(x\)</span> is an eigenvector of <span class="arithmatex">\(A\)</span> associated with <span class="arithmatex">\(\lambda\)</span>, then so is <span class="arithmatex">\(\alpha x\)</span> for any <span class="arithmatex">\(\alpha \ne 0\)</span>.</p>
-<p><span class="pgmark">p. 3</span></p>
-<p><strong>Thm:</strong> If <span class="arithmatex">\(\lambda\)</span> is an eigenvalue of a nonsingular <span class="arithmatex">\(A\)</span>, then <span class="arithmatex">\(\frac{1}{\lambda}\)</span> is an eigenvalue of <span class="arithmatex">\(A^{-1}\)</span>.</p>
-<p><strong>Thm:</strong> If <span class="arithmatex">\(\lambda\)</span> is an eigenvalue of <span class="arithmatex">\(A\)</span>, then <span class="arithmatex">\(\lambda\)</span> is also an eigenvalue of <span class="arithmatex">\(A^T\)</span>.</p>
-<p><strong>Thm:</strong> If <span class="arithmatex">\(A\)</span> and <span class="arithmatex">\(B\)</span> are similar (i.e. <span class="arithmatex">\(\exists S\)</span> nonsingular such that <span class="arithmatex">\(B = S^{-1}AS\)</span>), then <span class="arithmatex">\(A\)</span> and <span class="arithmatex">\(B\)</span> have the same eigenvalues (in fact <span class="arithmatex">\(p_A(\lambda) = p_B(\lambda)\)</span>).</p>
-<p><span class="pgmark">p. 4</span></p>
-<p><strong>Thm:</strong> Suppose <span class="arithmatex">\(Ax_i = \lambda_i x_i\)</span> with <span class="arithmatex">\(x_i \ne 0\)</span>, <span class="arithmatex">\(i = 1, \cdots, n\)</span>. If <span class="arithmatex">\(\lambda_1, \cdots, \lambda_n\)</span> are distinct, then <span class="arithmatex">\(x_1, \cdots, x_n\)</span> are linearly independent.</p>
-<p><span class="pgmark">p. 5</span></p>
-<h3 id="224">讲义 § 22.4<a class="headerlink" href="#224" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> For <span class="arithmatex">\(A \in \mathbb{R}^{n\times n}\)</span>, its "trace" is <span class="arithmatex">\(\operatorname{tr}(A) = \sum_{i=1}^{n} a_{ii}\)</span>.</p>
-<p><strong>Thm:</strong> Let <span class="arithmatex">\(\lambda_1, \cdots, \lambda_n\)</span> be the eigenvalues of <span class="arithmatex">\(A\)</span>, i.e. <span class="arithmatex">\(\lambda_1, \cdots, \lambda_n\)</span> are the roots of <span class="arithmatex">\(\det(A-\lambda I) = 0\)</span> (counted with multiplicity). Then
-① <span class="arithmatex">\(\sum_{i=1}^{n} \lambda_i = \operatorname{tr}(A)\)</span>;
-② <span class="arithmatex">\(\prod_{i=1}^{n} \lambda_i = \det(A)\)</span>.</p>
+<p>特征值把矩阵的乘法变成一个数，于是关于 <span class="arithmatex">\(A\)</span> 的运算几乎都能翻译成关于 <span class="arithmatex">\(\lambda\)</span> 的运算。这一页汇总几条常用的翻译表，以及两个便于验算的守恒量。</p>
+<h2 id="_2">定义<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
+<p>设 <span class="arithmatex">\(A\in\mathbb{R}^{n\times n}\)</span>。</p>
+<ul>
+<li><span class="arithmatex">\(A\)</span> 的<strong>迹</strong>定义为对角元之和：<span class="arithmatex">\(\operatorname{tr}(A)=\sum_{i=1}^n a_{ii}\)</span>。</li>
+<li>把 <span class="arithmatex">\(p_A(\lambda)\)</span> 的 <span class="arithmatex">\(n\)</span> 个根（按代数重数计）记为 <span class="arithmatex">\(\lambda_1,\dots,\lambda_n\)</span>，它们是 <span class="arithmatex">\(A\)</span> 的全部特征值。</li>
+</ul>
+<h2 id="_3">要点与性质<a class="headerlink" href="#_3" title="Permanent link"></a></h2>
+<p><strong>幂：<span class="arithmatex">\(A^kx=\lambda^k x\)</span>。</strong> 由 <span class="arithmatex">\(Ax=\lambda x\)</span> 反复左乘 <span class="arithmatex">\(A\)</span> 即得，对 <span class="arithmatex">\(k=1,2,3,\dots\)</span> 都成立。这意味着 <span class="arithmatex">\(A^k\)</span> 的特征值是 <span class="arithmatex">\(\lambda^k\)</span>，特征向量不变。指数的「爆炸」行为正是差分方程与马尔可夫链收敛性分析的出发点。</p>
+<p><strong>数乘与多项式。</strong> <span class="arithmatex">\(\alpha x\)</span> 仍是 <span class="arithmatex">\(\lambda\)</span> 的特征向量，<span class="arithmatex">\((\alpha A)\)</span> 的特征值是 <span class="arithmatex">\(\alpha\lambda\)</span>。更一般地，对任何多项式 <span class="arithmatex">\(q\)</span>，<span class="arithmatex">\(q(A)\)</span> 的特征值是 <span class="arithmatex">\(q(\lambda)\)</span>，特征向量仍是 <span class="arithmatex">\(x\)</span>——因为 <span class="arithmatex">\(q(A)x=q(\lambda)x\)</span> 逐项成立。</p>
+<p><strong>逆：<span class="arithmatex">\(1/\lambda\)</span>。</strong> 设 <span class="arithmatex">\(A\)</span> 非奇异、<span class="arithmatex">\(Ax=\lambda x\)</span>。若 <span class="arithmatex">\(\lambda=0\)</span> 则 <span class="arithmatex">\(Ax=0\)</span> 有非零解，与可逆矛盾，故 <span class="arithmatex">\(\lambda\ne0\)</span>。于是</p>
+<div class="arithmatex">\[A^{-1}x=\frac{1}{\lambda}x,\]</div>
+<p>即 <span class="arithmatex">\(A^{-1}\)</span> 的特征值为 <span class="arithmatex">\(1/\lambda\)</span>，特征向量相同。这也说明「<span class="arithmatex">\(0\)</span> 是特征值 <span class="arithmatex">\(\iff\)</span> <span class="arithmatex">\(A\)</span> 奇异」，是同一件事的两种说法。</p>
+<p><strong>转置：特征值不变。</strong> <span class="arithmatex">\(\det(A^T-\lambda I)=\det((A-\lambda I)^T)=\det(A-\lambda I)\)</span>，故 <span class="arithmatex">\(p_{A^T}=p_A\)</span>，特征值（含重数）完全相同。但<strong>特征向量一般会变</strong>，这是常见的错误来源。</p>
+<p><strong>相似：特征多项式不变。</strong> 若 <span class="arithmatex">\(B=S^{-1}AS\)</span>，则</p>
+<div class="arithmatex">\[p_B(\lambda)=\det(S^{-1}AS-\lambda I)=\det\big(S^{-1}(A-\lambda I)S\big)=\det(S^{-1})\det(A-\lambda I)\det(S)=\det(A-\lambda I)=p_A(\lambda).\]</div>
+<p>所以相似矩阵有相同特征值、相同迹、相同行列式。反向不成立：特征多项式相同并不表示相似。</p>
+<p><strong>互异特征值的特征向量线性无关。</strong> 若 <span class="arithmatex">\(x_1,\dots,x_k\)</span> 分别对应互不相同的 <span class="arithmatex">\(\lambda_1,\dots,\lambda_k\)</span>，则它们线性无关。证明用归纳：设 <span class="arithmatex">\(\sum\alpha_ix_i=0\)</span>，左乘 <span class="arithmatex">\((A-\lambda_kI)\)</span> 可把最后一项消掉，得 <span class="arithmatex">\(\sum_{i&lt;k}\alpha_i(\lambda_i-\lambda_k)x_i=0\)</span>，由归纳假设各 <span class="arithmatex">\(\alpha_i=0\)</span>，最后一个也随之为 <span class="arithmatex">\(0\)</span>。这条定理是可对角化的充分条件。</p>
+<p><strong>和与积：<span class="arithmatex">\(\sum\lambda_i=\operatorname{tr}(A)\)</span>，<span class="arithmatex">\(\prod\lambda_i=\det(A)\)</span>。</strong> 比较 <span class="arithmatex">\(p_A(\lambda)=\det(A-\lambda I)\)</span> 的展开式中 <span class="arithmatex">\(\lambda^{n-1}\)</span> 与常数项即可。这是最实用的两个验算公式：算完特征值立刻核对，能挡掉大量算术错误。</p>
+<h2 id="_4">例子<a class="headerlink" href="#_4" title="Permanent link"></a></h2>
+<p>取</p>
+<div class="arithmatex">\[A=\begin{bmatrix}4&amp;1\\ 2&amp;3\end{bmatrix}.\]</div>
+<p><span class="arithmatex">\(p_A(\lambda)=\lambda^2-7\lambda+10\)</span>，根为 <span class="arithmatex">\(\lambda_1=5\)</span>、<span class="arithmatex">\(\lambda_2=2\)</span>。核对：<span class="arithmatex">\(5+2=7=\operatorname{tr}A\)</span>，<span class="arithmatex">\(5\cdot2=10=\det A=12-2\)</span>。</p>
+<p>于是：<span class="arithmatex">\(A^{-1}\)</span> 的特征值是 <span class="arithmatex">\(1/5,1/2\)</span>；<span class="arithmatex">\(A^3\)</span> 的特征值是 <span class="arithmatex">\(125,8\)</span>；<span class="arithmatex">\(A^2-3A+2I\)</span> 的特征值是 <span class="arithmatex">\(25-15+2=12\)</span> 与 <span class="arithmatex">\(4-6+2=0\)</span>。最后一个结果值得注意：<span class="arithmatex">\(\lambda=2\)</span> 使该多项式为零，意味着 <span class="arithmatex">\((A^2-3A+2I)\)</span> 奇异。</p>
+<p>换个角度验证转置的陷阱：<span class="arithmatex">\(A^T=\begin{bmatrix}4&amp;2\\ 1&amp;3\end{bmatrix}\)</span> 的特征值仍是 <span class="arithmatex">\(5,2\)</span>，但 <span class="arithmatex">\(A\)</span> 对 <span class="arithmatex">\(\lambda=5\)</span> 的特征向量是 <span class="arithmatex">\((1,1)^T\)</span>，而 <span class="arithmatex">\(A^T\)</span> 对 <span class="arithmatex">\(\lambda=5\)</span> 的是 <span class="arithmatex">\((2,1)^T\)</span>——不同。</p>
+<h2 id="_5">相关<a class="headerlink" href="#_5" title="Permanent link"></a></h2>
+<ul>
+<li><a href="eigenvalues-and-characteristic-equation.html">特征值、特征向量与特征方程</a></li>
+<li><a href="diagonalization.html">可对角化条件与特征向量基</a></li>
+<li><a href="../lt/similarity.html">相似与矩阵表示</a></li>
+</ul>
 
 
 

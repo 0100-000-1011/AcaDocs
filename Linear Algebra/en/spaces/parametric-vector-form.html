@@ -2606,10 +2606,43 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
+        Definitions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Points and Properties
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
       
     </span>
   </a>
@@ -4034,7 +4067,7 @@
   <span class="md-ellipsis">
     
   
-    Inner Product Axioms, Norms, and Cauchy-Schwarz
+    Inner Product Axioms, Norms, and Cauchy–Schwarz
   
 
     
@@ -4176,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt Process
+    Gram–Schmidt Process
   
 
     
@@ -4687,10 +4720,43 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
+        Definitions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Points and Properties
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
       
     </span>
   </a>
@@ -4720,13 +4786,29 @@
 Lecture notes: Chapter 7 §2<br />
 Original PDFs: <a href="../assets/files/Lecture%20Notes/chapter%207.pdf">Chapter 7 PDF</a></p>
 </blockquote>
-<p>Parametric vector form of solution sets, particular solutions, and the homogeneous solution space.</p>
-<h2 id="definitions-and-theorems">Definitions and Theorems<a class="headerlink" href="#definitions-and-theorems" title="Permanent link"></a></h2>
-<p><span class="pgmark">p. 2</span></p>
-<p><strong>Def:</strong> Sol <span class="arithmatex">\(x\)</span> is in "parametric vector form" if <span class="arithmatex">\(x = \sum_i x_i p_i + q\)</span>, where <span class="arithmatex">\(x_i\)</span> is free var.</p>
-<p><strong>Note:</strong> ① <span class="arithmatex">\(q\)</span> must be a sol. ② <span class="arithmatex">\(\sum_i x_i p_i + q\)</span> nonunique.</p>
-<p><strong>Thm:</strong> If <span class="arithmatex">\(\tilde{x}\)</span> is a "particular sol" to <span class="arithmatex">\(Ax=b\)</span> and <span class="arithmatex">\(\{x=\sum_i x_i p_i\}\)</span> is sol set of <span class="arithmatex">\(Ax=0\)</span>, then <span class="arithmatex">\(\{x=\tilde{x}+\sum_i x_i p_i\}\)</span> is sol set of <span class="arithmatex">\(Ax=b\)</span>.</p>
-<p><span class="pgmark">p. 3</span></p>
+<p>A linear system often has infinitely many solutions. How can we write them all down at once? Parametric vector form gives a uniform notation: it uses the free variables as parameters and describes the whole solution set as one particular solution plus the homogeneous solution space. This exposes the geometric structure of the solution set and prepares the ground for null spaces and column spaces.</p>
+<h2 id="definitions">Definitions<a class="headerlink" href="#definitions" title="Permanent link"></a></h2>
+<p>Let <span class="arithmatex">\(x\)</span> solve <span class="arithmatex">\(Ax=b\)</span>. We say <span class="arithmatex">\(x\)</span> is in <strong>parametric vector form</strong> if
+$<span class="arithmatex">\(x=\sum_i x_i p_i + q,\)</span>$
+where the <span class="arithmatex">\(x_i\)</span> range over the free variables and <span class="arithmatex">\(p_i\)</span> and <span class="arithmatex">\(q\)</span> are constant vectors. The parameters are precisely the free variables, <span class="arithmatex">\(q\)</span> is a definite solution, and <span class="arithmatex">\(\sum_i x_i p_i\)</span> describes all variation of the homogeneous part (§ 7.2).</p>
+<p>Two cautions apply. First, <span class="arithmatex">\(q\)</span> in this expression must genuinely be a solution. Second, the representation is generally not unique: different parameterizations can describe the same solution set.</p>
+<h2 id="key-points-and-properties">Key Points and Properties<a class="headerlink" href="#key-points-and-properties" title="Permanent link"></a></h2>
+<p>The central theorem links inhomogeneous and homogeneous solution sets. If <span class="arithmatex">\(\tilde{x}\)</span> is a <strong>particular solution</strong> of <span class="arithmatex">\(Ax=b\)</span> and <span class="arithmatex">\(\{x=\sum_i x_i p_i\}\)</span> is the solution set of <span class="arithmatex">\(Ax=0\)</span>, then
+$<span class="arithmatex">\(\left\{x=\tilde{x}+\sum_i x_i p_i\right\}\)</span>$
+is exactly the solution set of <span class="arithmatex">\(Ax=b\)</span> (§ 7.2).</p>
+<p>In short, the inhomogeneous solution set equals one particular solution plus the homogeneous solution set. This explains why a solution set is either empty or affine: its shape is governed entirely by the homogeneous part, while the particular solution merely shifts it. When <span class="arithmatex">\(Ax=0\)</span> has only the zero solution, the set collapses to the single point <span class="arithmatex">\(\tilde{x}\)</span>.</p>
+<h2 id="examples">Examples<a class="headerlink" href="#examples" title="Permanent link"></a></h2>
+<p>Solve
+$<span class="arithmatex">\(x_1+2x_2+3x_3=6.\)</span>$
+Row-reducing to RREF leaves <span class="arithmatex">\(x_2\)</span> and <span class="arithmatex">\(x_3\)</span> free, with pivot variable <span class="arithmatex">\(x_1=6-2x_2-3x_3\)</span>. Hence
+$<span class="arithmatex">\(x=\begin{bmatrix}x_1\\x_2\\x_3\end{bmatrix}=\begin{bmatrix}6\\0\\0\end{bmatrix}+x_2\begin{bmatrix}-2\\1\\0\end{bmatrix}+x_3\begin{bmatrix}-3\\0\\1\end{bmatrix}.\)</span>$
+Here <span class="arithmatex">\(\tilde{x}=\begin{bmatrix}6\\0\\0\end{bmatrix}\)</span> is a particular solution, and the two direction vectors <span class="arithmatex">\(\begin{bmatrix}-2\\1\\0\end{bmatrix}\)</span> and <span class="arithmatex">\(\begin{bmatrix}-3\\0\\1\end{bmatrix}\)</span> span the homogeneous solution space. Choosing <span class="arithmatex">\(x_2=1,x_3=0\)</span> yields another solution <span class="arithmatex">\(\begin{bmatrix}4\\1\\0\end{bmatrix}\)</span>; it satisfies the equation, and its difference from <span class="arithmatex">\(\tilde{x}\)</span> lies in the homogeneous space.</p>
+<h2 id="related">Related<a class="headerlink" href="#related" title="Permanent link"></a></h2>
+<ul>
+<li><a href="nullspace-and-columnspace.html">Null Space, Column Space, and Finding Bases</a></li>
+<li><a href="vector-space-axioms.html">Vector Space Axioms and Function Spaces</a></li>
+<li><a href="rank-nullity.html">Rank-Nullity Theorem</a></li>
+</ul>
 
 
 

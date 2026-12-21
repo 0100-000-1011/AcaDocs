@@ -2095,41 +2095,46 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Definitions and Theorems">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-21" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Lecture notes § 2.1
+        Definitions
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-22" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lecture notes § 2.2
+        Key Points and Properties
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4062,7 +4067,7 @@
   <span class="md-ellipsis">
     
   
-    Inner Product Axioms, Norms, and Cauchy-Schwarz
+    Inner Product Axioms, Norms, and Cauchy–Schwarz
   
 
     
@@ -4204,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt Process
+    Gram–Schmidt Process
   
 
     
@@ -4715,41 +4720,46 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Definitions and Theorems">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-21" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Lecture notes § 2.1
+        Definitions
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-22" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lecture notes § 2.2
+        Key Points and Properties
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4776,23 +4786,42 @@
 Lecture notes: Chapter 2 §1, §2<br />
 Original PDFs: <a href="../assets/files/Lecture%20Notes/chapter%202.pdf">Chapter 2 PDF</a></p>
 </blockquote>
-<p>Leading entries, row echelon form, reduced row echelon form, and simplifying augmented matrices with elementary row operations.</p>
-<h2 id="definitions-and-theorems">Definitions and Theorems<a class="headerlink" href="#definitions-and-theorems" title="Permanent link"></a></h2>
-<h3 id="lecture-notes-21">Lecture notes § 2.1<a class="headerlink" href="#lecture-notes-21" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> Consider a row <span class="arithmatex">\(R_i\)</span> of matrix <span class="arithmatex">\(A\)</span>. The leftmost nonzero entry of <span class="arithmatex">\(R_i\)</span> is "leading entry". The zeros before leading entry are "leading zeros".</p>
-<p><strong>Def:</strong> Matrix <span class="arithmatex">\(A\)</span> is in "row echelon form (REF)" if it satisfies the following conditions:
-① if <span class="arithmatex">\(R_i \ne (0,\cdots,0)\)</span>, then for any <span class="arithmatex">\(R_j\)</span> with <span class="arithmatex">\(j&gt;i\)</span>, # of leading zeros of <span class="arithmatex">\(R_i\)</span> &lt; # of leading zeros of <span class="arithmatex">\(R_j\)</span>
-② if <span class="arithmatex">\(R_i = (0,\cdots,0)\)</span>, then <span class="arithmatex">\(R_j = (0,\cdots,0)\)</span> <span class="arithmatex">\(\forall j&gt;i\)</span></p>
-<p><span class="pgmark">p. 2</span></p>
-<p>Gaussian elimination method: If <span class="arithmatex">\(A\)</span> is not REF, then we first modify <span class="arithmatex">\(R_1\)</span>, then <span class="arithmatex">\(R_2\)</span>, then <span class="arithmatex">\(R_3\cdots\)</span> by ERO to convert it to REF, a.k.a. "forward elimination".</p>
-<p><strong>Note:</strong> The way of using ERO is not unique, and the resulting REF is also not unique.</p>
-<h3 id="lecture-notes-22">Lecture notes § 2.2<a class="headerlink" href="#lecture-notes-22" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> If <span class="arithmatex">\(A\)</span> is already REF, then it is "reduced REF (RREF)" if it meets the conditions:
-① leading entry of each <span class="arithmatex">\(R_i = 1\)</span> if it exists. such leading entry is "pivot"
-② each pivot is the only nonzero entry on its column</p>
-<p>Gauss-Jordan method: If <span class="arithmatex">\(A\)</span> is REF but not RREF then we first modify <span class="arithmatex">\(R_n\)</span>, then <span class="arithmatex">\(R_{n-1}\)</span>, then <span class="arithmatex">\(R_{n-2}\cdots\)</span> by ERO to convert it to RREF, a.k.a. "backward elimination".</p>
-<p><span class="pgmark">p. 3</span></p>
-<p><strong>Note:</strong> The way of using ERO is not unique, but the resulting RREF is unique.</p>
+<p>Gaussian elimination is the standard procedure for turning any matrix into a "staircase" shape, and it yields a systematic method for solving linear systems. The idea is to use elementary row operations to clear the entries below (and then above) each leading entry, reducing the augmented matrix to its simplest form so the solution can be read off directly. This page covers leading entries, row echelon form (REF), reduced row echelon form (RREF), and the forward and backward sweeps.</p>
+<h2 id="definitions">Definitions<a class="headerlink" href="#definitions" title="Permanent link"></a></h2>
+<p>For a row <span class="arithmatex">\(R_i\)</span> of a matrix <span class="arithmatex">\(A\)</span>, its leftmost nonzero entry is the <strong>leading entry</strong>, and the zeros before it are the <strong>leading zeros</strong>.</p>
+<p>A matrix <span class="arithmatex">\(A\)</span> is in <strong>row echelon form (REF)</strong> if: (i) whenever <span class="arithmatex">\(R_i\ne(0,\dots,0)\)</span>, every later row <span class="arithmatex">\(R_j\)</span> with <span class="arithmatex">\(j&gt;i\)</span> has strictly more leading zeros than <span class="arithmatex">\(R_i\)</span>; and (ii) whenever <span class="arithmatex">\(R_i=(0,\dots,0)\)</span>, every later row <span class="arithmatex">\(R_j\)</span> with <span class="arithmatex">\(j&gt;i\)</span> is also a zero row.</p>
+<p>If in addition: (i) each leading entry equals <span class="arithmatex">\(1\)</span> (such an entry is a <strong>pivot</strong>); and (ii) each pivot is the only nonzero entry of its column, then <span class="arithmatex">\(A\)</span> is in <strong>reduced row echelon form (RREF)</strong>.</p>
+<p><strong>Gaussian elimination (forward elimination)</strong>: if <span class="arithmatex">\(A\)</span> is not in REF, process <span class="arithmatex">\(R_1,R_2,R_3,\dots\)</span> in order with EROs to reach REF. <strong>Gauss–Jordan elimination (backward elimination)</strong>: if <span class="arithmatex">\(A\)</span> is in REF but not RREF, process <span class="arithmatex">\(R_n,R_{n-1},\dots\)</span> in reverse to reach RREF.</p>
+<h2 id="key-points-and-properties">Key Points and Properties<a class="headerlink" href="#key-points-and-properties" title="Permanent link"></a></h2>
+<ul>
+<li>The choice of EROs is <strong>not unique</strong>, and consequently the resulting REF is <strong>not unique</strong>: the same matrix can have several different row echelon forms.</li>
+<li>The RREF, however, <strong>is unique</strong>: no matter which sequence of EROs is used, the final reduced row echelon form is the same (lecture §2.2). This makes RREF a canonical form of a matrix, useful for deciding rank, computing inverses, and more.</li>
+<li>Both REF and RREF have an upper-triangular structure (in the square case), and the pivot positions are fixed once they are determined.</li>
+</ul>
+<h2 id="examples">Examples<a class="headerlink" href="#examples" title="Permanent link"></a></h2>
+<p>Start from the augmented matrix</p>
+<div class="arithmatex">\[
+\tilde{A}=\begin{bmatrix}1&amp;2&amp;1&amp;4\\2&amp;4&amp;3&amp;9\\0&amp;1&amp;1&amp;3\end{bmatrix}
+\]</div>
+<p>and apply <span class="arithmatex">\(E_2\to E_2-2E_1\)</span>:</p>
+<div class="arithmatex">\[
+\begin{bmatrix}1&amp;2&amp;1&amp;4\\0&amp;0&amp;1&amp;1\\0&amp;1&amp;1&amp;3\end{bmatrix}.
+\]</div>
+<p>Swapping the second and third rows gives the row echelon form</p>
+<div class="arithmatex">\[
+\begin{bmatrix}1&amp;2&amp;1&amp;4\\0&amp;1&amp;1&amp;3\\0&amp;0&amp;1&amp;1\end{bmatrix}.
+\]</div>
+<p>Now sweep backward: <span class="arithmatex">\(E_2\to E_2-E_3\)</span>, <span class="arithmatex">\(E_1\to E_1-E_3\)</span>, then <span class="arithmatex">\(E_1\to E_1-2E_2\)</span>, producing the RREF</p>
+<div class="arithmatex">\[
+\begin{bmatrix}1&amp;0&amp;0&amp;1\\0&amp;1&amp;0&amp;2\\0&amp;0&amp;1&amp;1\end{bmatrix},
+\]</div>
+<p>so <span class="arithmatex">\(x=(1,2,1)^T\)</span>.</p>
+<h2 id="related">Related<a class="headerlink" href="#related" title="Permanent link"></a></h2>
+<ul>
+<li><a href="linear-systems.html">Linear Systems and Matrix Representation</a></li>
+<li><a href="solution-structure.html">Solution Sets and Homogeneous Systems</a></li>
+<li><a href="inverse-and-elementary.html">Inverse Matrices and Elementary Matrices</a></li>
+</ul>
 
 
 

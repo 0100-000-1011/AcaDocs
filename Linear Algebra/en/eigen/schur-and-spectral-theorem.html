@@ -3969,7 +3969,7 @@
   <span class="md-ellipsis">
     
   
-    Inner Product Axioms, Norms, and Cauchy-Schwarz
+    Inner Product Axioms, Norms, and Cauchy–Schwarz
   
 
     
@@ -4111,7 +4111,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt Process
+    Gram–Schmidt Process
   
 
     
@@ -4512,41 +4512,46 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Definitions and Theorems">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-232" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Lecture notes § 23.2
+        Definitions
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-233" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lecture notes § 23.3
+        Key Points and Properties
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4715,41 +4720,46 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Definitions and Theorems">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-232" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Lecture notes § 23.2
+        Definitions
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-233" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lecture notes § 23.3
+        Key Points and Properties
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4776,14 +4786,40 @@
 Lecture notes: Chapter 23 §2, §3<br />
 Original PDFs: <a href="../assets/files/Lecture%20Notes/chapter%2023.pdf">Chapter 23 PDF</a></p>
 </blockquote>
-<p>Schur decomposition of real matrices, and orthogonal diagonalization of symmetric matrices.</p>
-<h2 id="definitions-and-theorems">Definitions and Theorems<a class="headerlink" href="#definitions-and-theorems" title="Permanent link"></a></h2>
-<h3 id="lecture-notes-232">Lecture notes § 23.2<a class="headerlink" href="#lecture-notes-232" title="Permanent link"></a></h3>
-<p><strong>Thm (Schur):</strong> <span class="arithmatex">\(\forall A \in \mathbb{R}^{n\times n}\)</span>, we can write <span class="arithmatex">\(A = QRQ^T\)</span>, where <span class="arithmatex">\(Q\)</span> is orthogonal and <span class="arithmatex">\(R\)</span> is upper triangular.</p>
-<p><span class="pgmark">p. 3</span></p>
-<p><strong>Thm:</strong> If <span class="arithmatex">\(A\)</span> is symmetric, then <span class="arithmatex">\(A = QDQ^T\)</span> with <span class="arithmatex">\(Q\)</span> orthogonal and <span class="arithmatex">\(D\)</span> diagonal.</p>
-<h3 id="lecture-notes-233">Lecture notes § 23.3<a class="headerlink" href="#lecture-notes-233" title="Permanent link"></a></h3>
-<p><em>How to get <span class="arithmatex">\(A = QDQ^T\)</span> for symmetric <span class="arithmatex">\(A\)</span>:</em> ① compute the eigenvalues <span class="arithmatex">\(\lambda_1, \cdots, \lambda_n\)</span>; ② find a basis of eigenvectors <span class="arithmatex">\(\{x_1, \cdots, x_n\}\)</span> and orthonormalize it to <span class="arithmatex">\(\{w_1, \cdots, w_n\}\)</span>; ③ set <span class="arithmatex">\(Q = [w_1 \cdots w_n]\)</span>, <span class="arithmatex">\(D = \operatorname{diag}(\lambda_1, \cdots, \lambda_n)\)</span>.</p>
+<p>Not every matrix can be diagonalized. Schur's theorem takes one step back: every real square matrix can at least be brought to upper triangular form by an orthogonal change of basis. Symmetric matrices can go all the way — they get orthogonally diagonalized.</p>
+<h2 id="definitions">Definitions<a class="headerlink" href="#definitions" title="Permanent link"></a></h2>
+<p>For any <span class="arithmatex">\(A\in\mathbb{R}^{n\times n}\)</span> there are an orthogonal matrix <span class="arithmatex">\(Q\)</span> and an upper triangular matrix <span class="arithmatex">\(R\)</span> with</p>
+<div class="arithmatex">\[A=QRQ^T .\]</div>
+<p>This is the <strong>Schur decomposition</strong> (real Schur form) of <span class="arithmatex">\(A\)</span>.</p>
+<p>If in addition <span class="arithmatex">\(A\)</span> is <strong>symmetric</strong> (<span class="arithmatex">\(A^T=A\)</span>), then there are an orthogonal <span class="arithmatex">\(Q\)</span> and a diagonal <span class="arithmatex">\(D\)</span> with</p>
+<div class="arithmatex">\[A=QDQ^T .\]</div>
+<p>This is the <strong>orthogonal diagonalization</strong> of <span class="arithmatex">\(A\)</span>, i.e. the <strong>spectral theorem</strong> for symmetric matrices. Note <span class="arithmatex">\(Q^{-1}=Q^T\)</span>: compared with general diagonalization <span class="arithmatex">\(A=XDX^{-1}\)</span>, the similarity here is by an orthogonal matrix.</p>
+<h2 id="key-points-and-properties">Key Points and Properties<a class="headerlink" href="#key-points-and-properties" title="Permanent link"></a></h2>
+<p><strong>Schur is proved by induction plus orthogonal similarity.</strong> Take a unit eigenvector <span class="arithmatex">\(q_1\)</span> of <span class="arithmatex">\(A\)</span> and complete it to an orthonormal basis, forming the orthogonal matrix <span class="arithmatex">\(Q_1=[q_1\ \cdots\ q_n]\)</span>. Then the first column of <span class="arithmatex">\(Q_1^TAQ_1\)</span> is <span class="arithmatex">\(Q_1^T(\lambda_1q_1)=\lambda_1Q_1^Tq_1=(\lambda_1,0,\dots,0)^T\)</span>, so</p>
+<div class="arithmatex">\[Q_1^TAQ_1=\begin{bmatrix}\lambda_1&amp;*\\ 0&amp;A_1\end{bmatrix}.\]</div>
+<p>Recursing on the lower-right block <span class="arithmatex">\(A_1\)</span> produces an upper triangular matrix. Orthogonality of <span class="arithmatex">\(Q_1\)</span> is what makes <span class="arithmatex">\(Q_1^TAQ_1\)</span> similar to <span class="arithmatex">\(A\)</span>, preserving the eigenvalues; peeling off layer by layer, the diagonal of <span class="arithmatex">\(R\)</span> is precisely the list of eigenvalues.</p>
+<p><strong>The symmetric case needs one extra fact: eigenvalues of a symmetric matrix are real.</strong> If <span class="arithmatex">\(Ax=\lambda x\)</span>, then <span class="arithmatex">\(\lambda x^Tx=x^TAx\)</span>. But <span class="arithmatex">\(x^TAx\)</span> is real when <span class="arithmatex">\(A\)</span> is real symmetric, since <span class="arithmatex">\(x^TAx=(x^TAx)^T=x^TA^Tx\)</span>, and <span class="arithmatex">\(x^Tx&gt;0\)</span>, so <span class="arithmatex">\(\lambda\)</span> is real. This cannot be skipped: in general the diagonal of <span class="arithmatex">\(R\)</span> may be complex, whereas for a real symmetric matrix <span class="arithmatex">\(R\)</span> turns out to be diagonal.</p>
+<p><strong>Eigenvectors for distinct eigenvalues of a symmetric matrix are automatically orthogonal.</strong> Let <span class="arithmatex">\(Ax=\lambda x\)</span> and <span class="arithmatex">\(Ay=\mu y\)</span> with <span class="arithmatex">\(\lambda\ne\mu\)</span>. Then</p>
+<div class="arithmatex">\[\lambda\, x^Ty=(Ax)^Ty=x^TA^Ty=x^TAy=\mu\, x^Ty,\]</div>
+<p>so <span class="arithmatex">\((\lambda-\mu)x^Ty=0\)</span> and hence <span class="arithmatex">\(x^Ty=0\)</span>. Here <span class="arithmatex">\(A^T=A\)</span> is essential. Consequently the eigenspaces of a symmetric matrix are mutually orthogonal, and Gram–Schmidt is needed only <em>inside</em> each eigenspace.</p>
+<p><strong>Three steps to <span class="arithmatex">\(A=QDQ^T\)</span>.</strong> ① Compute all eigenvalues <span class="arithmatex">\(\lambda_1,\dots,\lambda_n\)</span> (all real); ② for each, find a basis of its eigenspace, orthogonalise and normalise, producing an orthonormal eigenvector basis <span class="arithmatex">\(\{w_1,\dots,w_n\}\)</span> of <span class="arithmatex">\(\mathbb{R}^n\)</span>; ③ set <span class="arithmatex">\(Q=[w_1\ \cdots\ w_n]\)</span> and <span class="arithmatex">\(D=\operatorname{diag}(\lambda_1,\dots,\lambda_n)\)</span>. By symmetry, the orthogonalisation step is only ever needed within repeated eigenvalues.</p>
+<p><strong>What orthogonal diagonalization means.</strong> <span class="arithmatex">\(A=QDQ^T\)</span> says there is an orthonormal set of principal axes along which <span class="arithmatex">\(A\)</span> merely stretches by <span class="arithmatex">\(\lambda_i\)</span>. This is exactly the mathematical content of simplifying quadratic forms, the principal axis theorem, and principal component analysis.</p>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link"></a></h2>
+<p>Take</p>
+<div class="arithmatex">\[A=\begin{bmatrix}2&amp;1\\ 1&amp;2\end{bmatrix},\]</div>
+<p>which is symmetric. Then <span class="arithmatex">\(p_A(\lambda)=(2-\lambda)^2-1=\lambda^2-4\lambda+3\)</span>, with roots <span class="arithmatex">\(3\)</span> and <span class="arithmatex">\(1\)</span>.</p>
+<p>For <span class="arithmatex">\(\lambda=3\)</span>: <span class="arithmatex">\(A-3I=\begin{bmatrix}-1&amp;1\\ 1&amp;-1\end{bmatrix}\)</span> gives eigenvector <span class="arithmatex">\((1,1)^T\)</span>, normalised to <span class="arithmatex">\(w_1=\frac{1}{\sqrt2}(1,1)^T\)</span>.</p>
+<p>For <span class="arithmatex">\(\lambda=1\)</span>: <span class="arithmatex">\(A-I=\begin{bmatrix}1&amp;1\\ 1&amp;1\end{bmatrix}\)</span> gives <span class="arithmatex">\((1,-1)^T\)</span>, so <span class="arithmatex">\(w_2=\frac{1}{\sqrt2}(1,-1)^T\)</span>.</p>
+<p>The two eigenvectors are already orthogonal, as symmetry promises, and normalising makes them orthonormal. Thus</p>
+<div class="arithmatex">\[Q=\frac{1}{\sqrt2}\begin{bmatrix}1&amp;1\\ 1&amp;-1\end{bmatrix},\qquad D=\begin{bmatrix}3&amp;0\\ 0&amp;1\end{bmatrix}.\]</div>
+<p>Check: <span class="arithmatex">\(QDQ^T=\frac12\begin{bmatrix}1&amp;1\\ 1&amp;-1\end{bmatrix}\begin{bmatrix}3&amp;0\\ 0&amp;1\end{bmatrix}\begin{bmatrix}1&amp;1\\ 1&amp;-1\end{bmatrix}=\frac12\begin{bmatrix}3&amp;1\\ 1&amp;3\end{bmatrix}\begin{bmatrix}1&amp;1\\ 1&amp;-1\end{bmatrix}=\frac12\begin{bmatrix}4&amp;2\\ 2&amp;4\end{bmatrix}=\begin{bmatrix}2&amp;1\\ 1&amp;2\end{bmatrix}\)</span>, which is <span class="arithmatex">\(A\)</span>.</p>
+<p>Incidentally <span class="arithmatex">\(Q\)</span> is orthogonal with <span class="arithmatex">\(\det Q=-1\)</span>, so it contains a reflection, and <span class="arithmatex">\(A^k=QD^kQ^T\)</span> follows at once. Without symmetry, e.g. for <span class="arithmatex">\(\begin{bmatrix}2&amp;1\\ 0&amp;2\end{bmatrix}\)</span>, the double eigenvalue <span class="arithmatex">\(2\)</span> yields only one eigendirection and even plain diagonalization fails — the symmetry hypothesis is not decoration.</p>
+<h2 id="related">Related<a class="headerlink" href="#related" title="Permanent link"></a></h2>
+<ul>
+<li><a href="diagonalization.html">Diagonalizability and Eigenvector Bases</a></li>
+<li><a href="quadratic-forms.html">Quadratic Forms and Their Symmetric Matrices</a></li>
+<li><a href="positive-definite-matrices.html">Positive Definite Matrices and Principal Minors</a></li>
+</ul>
 
 
 

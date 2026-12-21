@@ -3829,10 +3829,43 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definition" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
+        Definition
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Points and Properties
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
       
     </span>
   </a>
@@ -4034,7 +4067,7 @@
   <span class="md-ellipsis">
     
   
-    Inner Product Axioms, Norms, and Cauchy-Schwarz
+    Inner Product Axioms, Norms, and Cauchy–Schwarz
   
 
     
@@ -4176,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt Process
+    Gram–Schmidt Process
   
 
     
@@ -4687,10 +4720,43 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definition" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
+        Definition
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Points and Properties
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
       
     </span>
   </a>
@@ -4720,12 +4786,36 @@
 Lecture notes: Chapter 19 §1<br />
 Original PDFs: <a href="../assets/files/Lecture%20Notes/chapter%2019.pdf">Chapter 19 PDF</a></p>
 </blockquote>
-<p>Direct sums, the decomposition R<sup>n=V⊕V</sup>\perp, and (V<sup>\perp)</sup>\perp=V.</p>
-<h2 id="definitions-and-theorems">Definitions and Theorems<a class="headerlink" href="#definitions-and-theorems" title="Permanent link"></a></h2>
-<p><strong>Def:</strong> For <span class="arithmatex">\(U, W \subseteq V\)</span>, if <span class="arithmatex">\(\forall x \in V\)</span>, it can be uniquely written as <span class="arithmatex">\(x = y + z\)</span>, where <span class="arithmatex">\(y \in U\)</span>, <span class="arithmatex">\(z \in W\)</span>. Then <span class="arithmatex">\(V\)</span> is "direct sum" of <span class="arithmatex">\(U\)</span> and <span class="arithmatex">\(W\)</span>, denoted by <span class="arithmatex">\(V = U \oplus W\)</span>.</p>
-<p><strong>Thm:</strong> For subspace <span class="arithmatex">\(V\)</span> of <span class="arithmatex">\(\mathbb{R}^n\)</span>, <span class="arithmatex">\(\mathbb{R}^n = V \oplus V^{\perp}\)</span>.</p>
-<p><span class="pgmark">p. 2</span></p>
-<p><strong>Thm:</strong> <span class="arithmatex">\((V^{\perp})^{\perp} = V\)</span>.</p>
+<p>With orthogonal complements available, <span class="arithmatex">\(\mathbb{R}^n\)</span> splits cleanly into <span class="arithmatex">\(V\)</span> and <span class="arithmatex">\(V^\perp\)</span>. This page pins down what that split means (a direct sum) and shows that taking the orthogonal complement twice returns the original space.</p>
+<h2 id="definition">Definition<a class="headerlink" href="#definition" title="Permanent link"></a></h2>
+<p>Let <span class="arithmatex">\(U,W\)</span> be subspaces of a vector space <span class="arithmatex">\(V\)</span>. If every <span class="arithmatex">\(x\in V\)</span> can be written <strong>uniquely</strong> as</p>
+<div class="arithmatex">\[x=y+z,\qquad y\in U,\ z\in W,\]</div>
+<p>then <span class="arithmatex">\(V\)</span> is the <strong>direct sum</strong> of <span class="arithmatex">\(U\)</span> and <span class="arithmatex">\(W\)</span>, written</p>
+<div class="arithmatex">\[V=U\oplus W .\]</div>
+<p>The key word is <em>uniquely</em>. Merely being expressible is an ordinary sum <span class="arithmatex">\(V=U+W\)</span>; uniqueness rules out a nonzero intersection. Indeed</p>
+<div class="arithmatex">\[V=U\oplus W \iff V=U+W \text{ and } U\cap W=\{0\}.\]</div>
+<h2 id="key-points-and-properties">Key Points and Properties<a class="headerlink" href="#key-points-and-properties" title="Permanent link"></a></h2>
+<p><strong>An orthogonal complement always gives a direct sum.</strong> For any subspace <span class="arithmatex">\(V\)</span> of <span class="arithmatex">\(\mathbb{R}^n\)</span>,</p>
+<div class="arithmatex">\[\mathbb{R}^n=V\oplus V^\perp .\]</div>
+<p>Existence: take an orthogonal basis of <span class="arithmatex">\(V\)</span>, project <span class="arithmatex">\(x\)</span> onto <span class="arithmatex">\(V\)</span> to get <span class="arithmatex">\(y\)</span>; then <span class="arithmatex">\(x-y\perp V\)</span>, so <span class="arithmatex">\(x=y+(x-y)\)</span> with <span class="arithmatex">\(x-y\in V^\perp\)</span>. Uniqueness: if <span class="arithmatex">\(y_1+z_1=y_2+z_2\)</span>, then <span class="arithmatex">\(y_1-y_2=z_2-z_1\in V\cap V^\perp=\{0\}\)</span>. That step uses exactly the fact that orthogonal subspaces meet only at zero.</p>
+<p><strong>The double complement returns the space.</strong></p>
+<div class="arithmatex">\[(V^\perp)^\perp=V .\]</div>
+<p>One inclusion is immediate: <span class="arithmatex">\(x\in V\)</span> is orthogonal to everything in <span class="arithmatex">\(V^\perp\)</span>, so <span class="arithmatex">\(x\in(V^\perp)^\perp\)</span>, i.e. <span class="arithmatex">\(V\subseteq(V^\perp)^\perp\)</span>. The other direction is a dimension count: from <span class="arithmatex">\(\dim V+\dim V^\perp=n\)</span> and <span class="arithmatex">\(\dim V^\perp+\dim(V^\perp)^\perp=n\)</span>, subtract to get <span class="arithmatex">\(\dim V=\dim(V^\perp)^\perp\)</span>. Equal dimension plus one inclusion forces equality.</p>
+<p>Caveat: this holds for finite-dimensional subspaces. In infinite dimensions <span class="arithmatex">\((V^\perp)^\perp\)</span> can be strictly larger than <span class="arithmatex">\(V\)</span> — it equals the closure of <span class="arithmatex">\(V\)</span>.</p>
+<p><strong>Direct sums make coordinates unique.</strong> Once <span class="arithmatex">\(\mathbb{R}^n=V\oplus V^\perp\)</span>, every <span class="arithmatex">\(x\)</span> has a unique "<span class="arithmatex">\(V\)</span> part plus perpendicular part". That is the starting point of least squares: <span class="arithmatex">\(Ax=b\)</span> usually has no solution, but <span class="arithmatex">\(b\)</span> can be split into a part inside <span class="arithmatex">\(\operatorname{col}(A)\)</span>, which is attainable, and a perpendicular part, which is exactly the minimal residual.</p>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link"></a></h2>
+<p>Take <span class="arithmatex">\(V=\operatorname{span}\{(1,1,0)^T\}\)</span> in <span class="arithmatex">\(\mathbb{R}^3\)</span>. Then <span class="arithmatex">\(V^\perp\)</span> is the solution space of <span class="arithmatex">\(x_1+x_2=0\)</span>, of dimension <span class="arithmatex">\(2\)</span>, with basis <span class="arithmatex">\((1,-1,0)^T\)</span> and <span class="arithmatex">\((0,0,1)^T\)</span>.</p>
+<p>Let <span class="arithmatex">\(x=(3,1,5)^T\)</span>. Its component in <span class="arithmatex">\(V\)</span> is the projection</p>
+<div class="arithmatex">\[y=\frac{x\cdot (1,1,0)^T}{\lVert (1,1,0)^T\rVert^2}(1,1,0)^T=\frac{4}{2}(1,1,0)^T=(2,2,0)^T,\]</div>
+<p>and the perpendicular component is <span class="arithmatex">\(z=x-y=(1,-1,5)^T\)</span>. Check: <span class="arithmatex">\(z\cdot(1,1,0)^T=1-1=0\)</span>, so <span class="arithmatex">\(z\in V^\perp\)</span>. Thus</p>
+<div class="arithmatex">\[(3,1,5)^T=\underbrace{(2,2,0)^T}_{\in V}+\underbrace{(1,-1,5)^T}_{\in V^\perp},\]</div>
+<p>and the decomposition is unique. Taking the complement again: <span class="arithmatex">\((V^\perp)^\perp\)</span> consists of vectors orthogonal to both <span class="arithmatex">\((1,-1,0)^T\)</span> and <span class="arithmatex">\((0,0,1)^T\)</span>, i.e. <span class="arithmatex">\(x_1-x_2=0\)</span> and <span class="arithmatex">\(x_3=0\)</span>, whose solution space is <span class="arithmatex">\(\operatorname{span}\{(1,1,0)^T\}=V\)</span>.</p>
+<h2 id="related">Related<a class="headerlink" href="#related" title="Permanent link"></a></h2>
+<ul>
+<li><a href="orthogonal-subspaces.html">Orthogonal Subspaces and Orthogonal Complements</a></li>
+<li><a href="least-squares.html">Least Squares and Normal Equations</a></li>
+<li><a href="../spaces/basis-and-dimension.html">Basis and Dimension</a></li>
+</ul>
 
 
 

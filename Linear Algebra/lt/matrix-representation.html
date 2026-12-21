@@ -3577,38 +3577,43 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="定义与定理">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#171-matrix-representation" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        讲义 § 17.1 Matrix Representation
+        定义
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#172-matrix-representation-of-general-lt" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        讲义 § 17.2 Matrix Representation of General LT
+        要点与性质
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4062,7 +4067,7 @@
   <span class="md-ellipsis">
     
   
-    内积公理、范数与 Cauchy-Schwarz 不等式
+    内积公理、范数与 Cauchy–Schwarz 不等式
   
 
     
@@ -4204,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt 正交化
+    Gram–Schmidt 正交化
   
 
     
@@ -4718,38 +4723,43 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="定义与定理">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#171-matrix-representation" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        讲义 § 17.1 Matrix Representation
+        定义
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#172-matrix-representation-of-general-lt" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        讲义 § 17.2 Matrix Representation of General LT
+        要点与性质
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4776,16 +4786,34 @@
 对应讲义：第 17 章 §1、§2<br />
 原始讲义：<a href="../assets/files/Lecture%20Notes/chapter%2017.pdf">第 17 章 PDF</a></p>
 </blockquote>
-<p>标准基与一般基下线性变换的矩阵表示及其列向量求法。</p>
-<h2 id="_2">定义与定理<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
-<h3 id="171-matrix-representation">讲义 § 17.1 Matrix Representation<a class="headerlink" href="#171-matrix-representation" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> For <span class="arithmatex">\(L: \mathbb{R}^n \to \mathbb{R}^m\)</span>, <span class="arithmatex">\(A \in \mathbb{R}^{m \times n}\)</span> is the matrix representation of <span class="arithmatex">\(L\)</span> if <span class="arithmatex">\(L(x) = Ax\)</span>.</p>
-<p><strong>Theorem:</strong> <span class="arithmatex">\(A = [a_1, \cdots, a_n]\)</span>, where <span class="arithmatex">\(a_j = L(e_j)\)</span>, <span class="arithmatex">\(a_j = \begin{bmatrix}0 \\ \vdots \\ 1 \\ \vdots \\ 0\end{bmatrix}\)</span> (<span class="arithmatex">\(\leftarrow\)</span> jth row).</p>
-<h3 id="172-matrix-representation-of-general-lt">讲义 § 17.2 Matrix Representation of General LT<a class="headerlink" href="#172-matrix-representation-of-general-lt" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> For <span class="arithmatex">\(L: V \to W\)</span>, <span class="arithmatex">\(V\)</span> has basis <span class="arithmatex">\(P\)</span>, <span class="arithmatex">\(W\)</span> has basis <span class="arithmatex">\(Q\)</span>, <span class="arithmatex">\(\dim(V) = n\)</span>, <span class="arithmatex">\(\dim(W) = m\)</span>, then <span class="arithmatex">\(A \in \mathbb{R}^{m \times n}\)</span> is the matrix representation of <span class="arithmatex">\(L\)</span> if <span class="arithmatex">\(\forall v \in V\)</span>, <span class="arithmatex">\([L(v)]_Q = A[v]_P\)</span>.</p>
-<p><span class="pgmark">p. 2</span></p>
-<p><strong>Theorem:</strong> For <span class="arithmatex">\(L: V \to W\)</span>, <span class="arithmatex">\(A = [a_1 \cdots a_n]\)</span>, <span class="arithmatex">\(a_j = [L(\gamma_j)]_Q\)</span>.</p>
-<p><span class="pgmark">p. 3</span></p>
+<p>线性变换是几何对象，矩阵是数值对象，二者之间靠"取基下的坐标"架桥。一旦在定义域和陪域各选定一组基，线性变换就可以完整地写成一个矩阵，而且这个矩阵的每一列都有明确的出处。理解了列的来源，矩阵就不再是抽象符号，而是变换在选定坐标系中的照片。</p>
+<h2 id="_2">定义<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
+<p>先看最简情形。设 <span class="arithmatex">\(L:\mathbb{R}^n\to\mathbb{R}^m\)</span>，若存在 <span class="arithmatex">\(A\in\mathbb{R}^{m\times n}\)</span> 使对一切 <span class="arithmatex">\(x\)</span> 有 <span class="arithmatex">\(L(x)=Ax\)</span>，则称 <span class="arithmatex">\(A\)</span> 是 <span class="arithmatex">\(L\)</span> 的矩阵表示（§ 17.1）。此时 <span class="arithmatex">\(A\)</span> 的第 <span class="arithmatex">\(j\)</span> 列恰是 <span class="arithmatex">\(L\)</span> 在标准基向量 <span class="arithmatex">\(e_j\)</span> 上的取值：
+$<span class="arithmatex">\(A=[\,L(e_1)\ \cdots\ L(e_n)\,].\)</span>$</p>
+<p>一般情形需要基。设 <span class="arithmatex">\(L:V\to W\)</span>，<span class="arithmatex">\(V\)</span> 的基为 <span class="arithmatex">\(P=\{\gamma_1,\ldots,\gamma_n\}\)</span>，<span class="arithmatex">\(W\)</span> 的基为 <span class="arithmatex">\(Q=\{\delta_1,\ldots,\delta_m\}\)</span>。若 <span class="arithmatex">\(A\in\mathbb{R}^{m\times n}\)</span> 满足对一切 <span class="arithmatex">\(v\in V\)</span>
+$<span class="arithmatex">\([L(v)]_Q=A\,[v]_P,\)</span>$
+则称 <span class="arithmatex">\(A\)</span> 是 <span class="arithmatex">\(L\)</span> 关于基对 <span class="arithmatex">\((P,Q)\)</span> 的矩阵表示（§ 17.2）。其列由
+$<span class="arithmatex">\(a_j=[L(\gamma_j)]_Q\)</span>$
+给出，即把第 <span class="arithmatex">\(j\)</span> 个定义域基向量送过去，再在 <span class="arithmatex">\(Q\)</span> 下读出坐标（§ 17.2）。</p>
+<h2 id="_3">要点与性质<a class="headerlink" href="#_3" title="Permanent link"></a></h2>
+<p>列的公式值得单独咀嚼。任意 <span class="arithmatex">\(v=\sum_j c_j\gamma_j\)</span> 的坐标为 <span class="arithmatex">\([v]_P=(c_1,\ldots,c_n)^{T}\)</span>，而线性性给出 <span class="arithmatex">\(L(v)=\sum_j c_j L(\gamma_j)\)</span>。在 <span class="arithmatex">\(Q\)</span> 下取坐标是线性的，于是
+$<span class="arithmatex">\([L(v)]_Q=\sum_j c_j\,[L(\gamma_j)]_Q=\sum_j c_j\,a_j=A[v]_P.\)</span>$
+所以"矩阵表示"并非需要额外验证的假设，而是由列的定义与线性性自动推出的等式。这也说明：给定基对，矩阵表示唯一；反之矩阵一旦给定，<span class="arithmatex">\(L\)</span> 在基上的取值被完全锁定，从而 <span class="arithmatex">\(L\)</span> 被唯一确定。</p>
+<p>与 § 17.1 的关系是特例：取 <span class="arithmatex">\(P\)</span> 与 <span class="arithmatex">\(Q\)</span> 都是标准基，坐标就是向量本身，<span class="arithmatex">\(a_j=[L(e_j)]_Q=L(e_j)\)</span>，回到 <span class="arithmatex">\(A=[L(e_1)\ \cdots\ L(e_n)]\)</span>。</p>
+<p>尺寸由维数决定：<span class="arithmatex">\(\dim V=n\)</span>，<span class="arithmatex">\(\dim W=m\)</span>，则 <span class="arithmatex">\(A\)</span> 是 <span class="arithmatex">\(m\times n\)</span> 矩阵。若还知道 <span class="arithmatex">\(L\)</span> 的核与像，可以进一步用秩与零化度记账：<span class="arithmatex">\(A\)</span> 的秩等于 <span class="arithmatex">\(\dim L(V)\)</span>。</p>
+<h2 id="_4">例子<a class="headerlink" href="#_4" title="Permanent link"></a></h2>
+<p>取 <span class="arithmatex">\(V=W=\mathbb{R}^2\)</span>，<span class="arithmatex">\(L(x,y)=(2x+y,\ x-y)\)</span>，标准基下
+$<span class="arithmatex">\(A=\begin{bmatrix}2&amp;1\\1&amp;-1\end{bmatrix},\)</span>$
+列分别是 <span class="arithmatex">\(L(e_1)=(2,1)\)</span> 与 <span class="arithmatex">\(L(e_2)=(1,-1)\)</span>。</p>
+<p>现在换基。令 <span class="arithmatex">\(P=Q=\{v_1,v_2\}\)</span>，其中 <span class="arithmatex">\(v_1=\begin{bmatrix}1\\1\end{bmatrix}\)</span>，<span class="arithmatex">\(v_2=\begin{bmatrix}1\\-1\end{bmatrix}\)</span>。先算像：<span class="arithmatex">\(L(v_1)=L(1,1)=(3,0)\)</span>，<span class="arithmatex">\(L(v_2)=L(1,-1)=(1,2)\)</span>。再把它们写成 <span class="arithmatex">\(v_1,v_2\)</span> 的组合。设 <span class="arithmatex">\((3,0)=c_1(1,1)+c_2(1,-1)\)</span>，得 <span class="arithmatex">\(c_1+c_2=3\)</span>、<span class="arithmatex">\(c_1-c_2=0\)</span>，故 <span class="arithmatex">\(c_1=c_2=1.5\)</span>，即 <span class="arithmatex">\([L(v_1)]_Q=\begin{bmatrix}1.5\\1.5\end{bmatrix}\)</span>。对 <span class="arithmatex">\((1,2)\)</span>：<span class="arithmatex">\(c_1+c_2=1\)</span>、<span class="arithmatex">\(c_1-c_2=2\)</span>，得 <span class="arithmatex">\(c_1=1.5\)</span>、<span class="arithmatex">\(c_2=-0.5\)</span>。于是
+$<span class="arithmatex">\(B=\begin{bmatrix}1.5&amp;1.5\\1.5&amp;-0.5\end{bmatrix}.\)</span>$
+用 <span class="arithmatex">\(v=(1,1)\)</span> 检验：<span class="arithmatex">\([v]_P=(1,0)^{T}\)</span>，<span class="arithmatex">\(B[v]_P=(1.5,1.5)^{T}\)</span>，而 <span class="arithmatex">\(L(v)=(3,0)=1.5v_1+1.5v_2\)</span>，一致。同一变换在两组基下写出两个不同矩阵，这正是下一节相似关系的来源。</p>
+<h2 id="_5">相关<a class="headerlink" href="#_5" title="Permanent link"></a></h2>
+<ul>
+<li><a href="linear-transformations.html">线性变换的定义与性质</a></li>
+<li><a href="../spaces/coordinates-and-transition.html">坐标向量与过渡矩阵</a></li>
+<li><a href="similarity.html">相似矩阵与基变换</a></li>
+</ul>
 
 
 

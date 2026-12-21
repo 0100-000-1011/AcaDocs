@@ -2237,41 +2237,46 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Definitions and Theorems">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-34" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Lecture notes § 3.4
+        Definitions
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-35" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lecture notes § 3.5
+        Key Points and Properties
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4062,7 +4067,7 @@
   <span class="md-ellipsis">
     
   
-    Inner Product Axioms, Norms, and Cauchy-Schwarz
+    Inner Product Axioms, Norms, and Cauchy–Schwarz
   
 
     
@@ -4204,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt Process
+    Gram–Schmidt Process
   
 
     
@@ -4715,41 +4720,46 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Definitions and Theorems">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-34" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Lecture notes § 3.4
+        Definitions
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-35" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lecture notes § 3.5
+        Key Points and Properties
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4776,38 +4786,37 @@
 Lecture notes: Chapter 3 §4, §5<br />
 Original PDFs: <a href="../assets/files/Lecture%20Notes/chapter%203.pdf">Chapter 3 PDF</a></p>
 </blockquote>
-<p>Triangular and identity matrices, matrix powers, transpose rules, and symmetric matrices.</p>
-<h2 id="definitions-and-theorems">Definitions and Theorems<a class="headerlink" href="#definitions-and-theorems" title="Permanent link"></a></h2>
-<h3 id="lecture-notes-34">Lecture notes § 3.4<a class="headerlink" href="#lecture-notes-34" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> Let <span class="arithmatex">\(A \in \mathbb{R}^{n\times n}\)</span>. If <span class="arithmatex">\(a_{ij}=0\)</span> when <span class="arithmatex">\(i\ne j\)</span>, then <span class="arithmatex">\(A = \begin{bmatrix}a_{11} &amp; 0\\ \ddots\\ 0 &amp; a_{nn}\end{bmatrix} = \begin{bmatrix}a_{11} &amp; \ddots &amp; a_{nn}\end{bmatrix}\)</span>, called "diagonal matrix".</p>
-<p><strong>Def:</strong> If <span class="arithmatex">\(A = \begin{bmatrix}1 &amp; \ddots &amp; 1\end{bmatrix}\)</span>, then <span class="arithmatex">\(A\)</span> is "identity matrix", denoted by <span class="arithmatex">\(I_n\)</span></p>
-<p><strong>Thm:</strong> For <span class="arithmatex">\(A \in \mathbb{R}^{m\times n}\)</span>, <span class="arithmatex">\(AI_n = I_m A = A\)</span>
-<span class="arithmatex">\(AO = OA = O\)</span></p>
-<p><strong>Def:</strong> When <span class="arithmatex">\(A \in \mathbb{R}^{m\times n}\)</span> is written as <span class="arithmatex">\(\begin{bmatrix}A_{11} &amp; \cdots &amp; A_{1t}\\ \vdots\\ A_{s1} &amp; \cdots &amp; A_{st}\end{bmatrix}\)</span> where each <span class="arithmatex">\(A_{ij}\)</span> is a "matrix". This is "matrix partition". Each <span class="arithmatex">\(A_{ij}\)</span> is called "block".</p>
-<p><span class="pgmark">p. 4</span></p>
-<p><strong>Thm:</strong> ① <span class="arithmatex">\(A\cdot\left[B_1 \mid B_2\right] = \left[AB_1 \mid AB_2\right]\)</span>
-② <span class="arithmatex">\(\begin{bmatrix}A_1\\ A_2\end{bmatrix}B = \begin{bmatrix}A_1B\\ A_2B\end{bmatrix}\)</span>
-③ <span class="arithmatex">\(\left[A_1 \mid A_2\right]\begin{bmatrix}B_1\\ B_2\end{bmatrix} = A_1B_1 + A_2B_2\)</span>
-④ <span class="arithmatex">\(\begin{bmatrix}A_{11} &amp; \mid &amp; A_{12}\\ A_{21} &amp; \mid &amp; A_{22}\end{bmatrix}\begin{bmatrix}B_{11} &amp; \mid &amp; B_{12}\\ B_{21} &amp; \mid &amp; B_{22}\end{bmatrix} = \begin{bmatrix}A_{11}B_{11}+A_{12}B_{21} &amp; \mid &amp; A_{11}B_{12}+A_{12}B_{22}\\ A_{21}B_{11}+A_{22}B_{21} &amp; \mid &amp; A_{21}B_{12}+A_{22}B_{22}\end{bmatrix}\)</span></p>
-<p><strong>Note:</strong> ① Each block can be treated as an entry of <span class="arithmatex">\(A\)</span> so all the operations can be extended.
-② Since <span class="arithmatex">\(AO=OA=O\)</span> and <span class="arithmatex">\(IA=AI=A\)</span>, we can create blocks <span class="arithmatex">\(O\)</span> and <span class="arithmatex">\(I\)</span> to ease computation.</p>
-<p><span class="pgmark">p. 5</span></p>
-<h3 id="lecture-notes-35">Lecture notes § 3.5<a class="headerlink" href="#lecture-notes-35" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> For <span class="arithmatex">\(a=\begin{bmatrix}a_1\\ \vdots\\ a_n\end{bmatrix}\)</span>, its "transpose" <span class="arithmatex">\(a^T=\begin{bmatrix}a_1 &amp; \cdots &amp; a_n\end{bmatrix}\)</span>
-<span class="arithmatex">\(\bar{a}=\begin{bmatrix}a_1 &amp; \cdots &amp; a_n\end{bmatrix}\)</span>, <span class="arithmatex">\(\bar{a}^T=\begin{bmatrix}a_1\\ \vdots\\ a_n\end{bmatrix}\)</span></p>
-<p><strong>Def:</strong> For <span class="arithmatex">\(A=\begin{bmatrix}a_1 &amp; \cdots &amp; a_n\end{bmatrix}=\begin{bmatrix}\bar{a}_1\\ \vdots\\ \bar{a}_m\end{bmatrix} \in \mathbb{R}^{m\times n}\)</span>, <span class="arithmatex">\(A^T=\begin{bmatrix}a_1^T\\ \vdots\\ a_n^T\end{bmatrix}=\begin{bmatrix}\bar{a}_1^T &amp; \cdots &amp; \bar{a}_m^T\end{bmatrix} \in \mathbb{R}^{n\times m}\)</span></p>
-<p><strong>Thm:</strong> ① If <span class="arithmatex">\(A = B^T\)</span>, then <span class="arithmatex">\(A_{ij} = B_{ji}\)</span>
-② <span class="arithmatex">\((A+B)^T = A^T+B^T\)</span>
-③ <span class="arithmatex">\((\alpha A)^T = \alpha A^T\)</span>
-④ <span class="arithmatex">\((A^T)^T = A\)</span>
-⑤ <span class="arithmatex">\((AB)^T = B^T A^T \ne A^T B^T\)</span></p>
-<p><span class="pgmark">p. 6</span></p>
-<p><strong>Def:</strong> <span class="arithmatex">\(A \in \mathbb{R}^{n\times n}\)</span> is "symmetric" if <span class="arithmatex">\(a_{ij} = a_{ji}\)</span></p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(A\)</span> is symmetric <span class="arithmatex">\(\leftrightarrow A = A^T\)</span></p>
-<p><strong>Thm:</strong> For <span class="arithmatex">\(A \in \mathbb{R}^{m\times n}\)</span>, <span class="arithmatex">\(A^T A\)</span> and <span class="arithmatex">\(AA^T\)</span> are both symmetric.</p>
-<p><strong>Def:</strong> <span class="arithmatex">\(A \in \mathbb{R}^{n\times n}\)</span> is "skew-symmetric" if <span class="arithmatex">\(a_{ij} = -a_{ji}\)</span></p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(A\)</span> is skew-symmetric <span class="arithmatex">\(\leftrightarrow A = -A^T\)</span></p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(\forall A \in \mathbb{R}^{n\times n}\)</span>, there exist <span class="arithmatex">\(S = S^T\)</span> and <span class="arithmatex">\(Q = -Q^T\)</span> so that <span class="arithmatex">\(A = S + Q\)</span></p>
+<p>A family of specially structured matrices recurs throughout computation: diagonal, identity, and triangular matrices, as well as symmetric and skew-symmetric ones. Their structure simplifies multiplication, inversion, and factorization. The <strong>transpose</strong>—which swaps rows and columns—is the tool that expresses symmetry. This page covers these matrices, matrix powers and partitioning, and the rules of the transpose.</p>
+<h2 id="definitions">Definitions<a class="headerlink" href="#definitions" title="Permanent link"></a></h2>
+<p>For <span class="arithmatex">\(A\in\mathbb{R}^{n\times n}\)</span>, if <span class="arithmatex">\(a_{ij}=0\)</span> whenever <span class="arithmatex">\(i\ne j\)</span> then <span class="arithmatex">\(A\)</span> is a <strong>diagonal matrix</strong>. When every diagonal entry is <span class="arithmatex">\(1\)</span>, <span class="arithmatex">\(A\)</span> is the <strong>identity matrix</strong>, written <span class="arithmatex">\(I_n\)</span>.</p>
+<p>Writing a matrix in blocks, <span class="arithmatex">\(\begin{bmatrix}A_{11}&amp;\cdots&amp;A_{1t}\\ \vdots\\ A_{s1}&amp;\cdots&amp;A_{st}\end{bmatrix}\)</span> where each <span class="arithmatex">\(A_{ij}\)</span> is itself a matrix, is a <strong>partition</strong> of the matrix and each <span class="arithmatex">\(A_{ij}\)</span> is a <strong>block</strong>.</p>
+<p><strong>Transpose</strong>: for <span class="arithmatex">\(A=\begin{bmatrix}a_1&amp;\cdots&amp;a_n\end{bmatrix}=\begin{bmatrix}\bar{a}_1\\ \vdots\\ \bar{a}_m\end{bmatrix}\in\mathbb{R}^{m\times n}\)</span>, its transpose is <span class="arithmatex">\(A^T=\begin{bmatrix}a_1^T\\ \vdots\\ a_n^T\end{bmatrix}=\begin{bmatrix}\bar{a}_1^T&amp;\cdots&amp;\bar{a}_m^T\end{bmatrix}\in\mathbb{R}^{n\times m}\)</span>, i.e. rows and columns are exchanged.</p>
+<p>For <span class="arithmatex">\(A\in\mathbb{R}^{n\times n}\)</span>: if <span class="arithmatex">\(a_{ij}=a_{ji}\)</span> then <span class="arithmatex">\(A\)</span> is <strong>symmetric</strong>; if <span class="arithmatex">\(a_{ij}=-a_{ji}\)</span> then <span class="arithmatex">\(A\)</span> is <strong>skew-symmetric</strong>.</p>
+<h2 id="key-points-and-properties">Key Points and Properties<a class="headerlink" href="#key-points-and-properties" title="Permanent link"></a></h2>
+<ul>
+<li><strong>Identity and zero matrices</strong>: for <span class="arithmatex">\(A\in\mathbb{R}^{m\times n}\)</span>, <span class="arithmatex">\(AI_n=I_mA=A\)</span> and <span class="arithmatex">\(AO=OA=O\)</span>.</li>
+<li><strong>Block operations</strong>: <span class="arithmatex">\(A[B_1\mid B_2]=[AB_1\mid AB_2]\)</span>; <span class="arithmatex">\(\begin{bmatrix}A_1\\ A_2\end{bmatrix}B=\begin{bmatrix}A_1B\\ A_2B\end{bmatrix}\)</span>; <span class="arithmatex">\([A_1\mid A_2]\begin{bmatrix}B_1\\ B_2\end{bmatrix}=A_1B_1+A_2B_2\)</span>. In general each block may be treated as a single entry, so all matrix rules extend, and <span class="arithmatex">\(O\)</span> and <span class="arithmatex">\(I\)</span> blocks may be inserted to simplify computation.</li>
+<li><strong>Transpose rules</strong>: (i) if <span class="arithmatex">\(A=B^T\)</span> then <span class="arithmatex">\(a_{ij}=b_{ji}\)</span>; (ii) <span class="arithmatex">\((A+B)^T=A^T+B^T\)</span>; (iii) <span class="arithmatex">\((\alpha A)^T=\alpha A^T\)</span>; (iv) <span class="arithmatex">\((A^T)^T=A\)</span>; (v) <strong>the order reverses</strong>: <span class="arithmatex">\((AB)^T=B^TA^T\)</span>, generally <span class="arithmatex">\(\ne A^TB^T\)</span>.</li>
+<li><strong>Symmetry</strong>: <span class="arithmatex">\(A\)</span> is symmetric <span class="arithmatex">\(\iff A=A^T\)</span>. For any <span class="arithmatex">\(A\in\mathbb{R}^{m\times n}\)</span>, both <span class="arithmatex">\(A^TA\)</span> and <span class="arithmatex">\(AA^T\)</span> are symmetric.</li>
+<li><strong>Skew-symmetry</strong>: <span class="arithmatex">\(A\)</span> is skew-symmetric <span class="arithmatex">\(\iff A=-A^T\)</span>. Moreover every <span class="arithmatex">\(A\in\mathbb{R}^{n\times n}\)</span> splits uniquely as <span class="arithmatex">\(A=S+Q\)</span> with <span class="arithmatex">\(S=S^T\)</span> and <span class="arithmatex">\(Q=-Q^T\)</span>.</li>
+</ul>
+<h2 id="examples">Examples<a class="headerlink" href="#examples" title="Permanent link"></a></h2>
+<p>Take <span class="arithmatex">\(A=\begin{bmatrix}1&amp;2&amp;3\\0&amp;4&amp;5\end{bmatrix}\)</span>. Its transpose is</p>
+<div class="arithmatex">\[
+A^T=\begin{bmatrix}1&amp;0\\2&amp;4\\3&amp;5\end{bmatrix}.
+\]</div>
+<p>Computing <span class="arithmatex">\(A^TA\)</span>:</p>
+<div class="arithmatex">\[
+A^TA=\begin{bmatrix}1&amp;0\\2&amp;4\\3&amp;5\end{bmatrix}\begin{bmatrix}1&amp;2&amp;3\\0&amp;4&amp;5\end{bmatrix}
+=\begin{bmatrix}1&amp;2&amp;3\\2&amp;20&amp;26\\3&amp;26&amp;34\end{bmatrix},
+\]</div>
+<p>and the off-diagonal pairs <span class="arithmatex">\((1,2)/(2,1)\)</span>, <span class="arithmatex">\((1,3)/(3,1)\)</span>, <span class="arithmatex">\((2,3)/(3,2)\)</span> agree, confirming that <span class="arithmatex">\(A^TA\)</span> is symmetric.</p>
+<h2 id="related">Related<a class="headerlink" href="#related" title="Permanent link"></a></h2>
+<ul>
+<li><a href="matrix-operations.html">Matrix Addition, Scalar Multiplication, and Multiplication</a></li>
+<li><a href="inverse-and-elementary.html">Inverse Matrices and Elementary Matrices</a></li>
+<li><a href="lu-decomposition.html">Permutation, Triangular Matrices, and LU Decomposition</a></li>
+</ul>
 
 
 

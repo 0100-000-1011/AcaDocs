@@ -3974,7 +3974,7 @@
   <span class="md-ellipsis">
     
   
-    内积公理、范数与 Cauchy-Schwarz 不等式
+    内积公理、范数与 Cauchy–Schwarz 不等式
   
 
     
@@ -4118,7 +4118,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt 正交化
+    Gram–Schmidt 正交化
   
 
     
@@ -4202,38 +4202,43 @@
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="定义与定理">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#212-qr-decomposition" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        讲义 § 21.2 QR Decomposition
+        定义
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#213-narrow-qr-decomposition" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        讲义 § 21.3 Narrow QR Decomposition
+        要点与性质
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4718,38 +4723,43 @@
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="定义与定理">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#212-qr-decomposition" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        讲义 § 21.2 QR Decomposition
+        定义
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#213-narrow-qr-decomposition" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        讲义 § 21.3 Narrow QR Decomposition
+        要点与性质
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4776,16 +4786,42 @@
 对应讲义：第 21 章 §2、§3<br />
 原始讲义：<a href="../assets/files/Lecture%20Notes/chapter%2021.pdf">第 21 章 PDF</a></p>
 </blockquote>
-<p>方阵的 QR 分解与长方矩阵的窄 QR 分解。</p>
-<h2 id="_1">定义与定理<a class="headerlink" href="#_1" title="Permanent link"></a></h2>
-<h3 id="212-qr-decomposition">讲义 § 21.2 QR Decomposition<a class="headerlink" href="#212-qr-decomposition" title="Permanent link"></a></h3>
-<p><span class="pgmark">p. 3</span></p>
-<p><strong>Def:</strong> For <span class="arithmatex">\(A \in \mathbb{R}^{n \times n}\)</span>, <span class="arithmatex">\(A = QR\)</span> is called (upper <span class="arithmatex">\(\Delta : R\)</span>) "QR decomposition" where <span class="arithmatex">\(Q \in \mathbb{R}^{n \times n}\)</span> is orthogonal matrix while <span class="arithmatex">\(R \in \mathbb{R}^{n \times n}\)</span> is upper <span class="arithmatex">\(\Delta\)</span>.</p>
-<h3 id="213-narrow-qr-decomposition">讲义 § 21.3 Narrow QR Decomposition<a class="headerlink" href="#213-narrow-qr-decomposition" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> Fat matrix <span class="arithmatex">\(\tilde{Q} \in \mathbb{R}^{m \times n}\)</span> (<span class="arithmatex">\(m &gt; n\)</span>), <span class="arithmatex">\(\tilde{Q} = [\tilde{q}_1 \ldots \tilde{q}_n]\)</span> is "semi-orthogonal matrix" if <span class="arithmatex">\(\{\tilde{q}_1 \ldots \tilde{q}_n\}\)</span> is an orthonormal set.</p>
-<p><strong>Def:</strong> For <span class="arithmatex">\(A \in \mathbb{R}^{m \times n}\)</span> (<span class="arithmatex">\(m &gt; n\)</span>), <span class="arithmatex">\(A = QR\)</span> is "narrow QR decomposition" if <span class="arithmatex">\(Q \in \mathbb{R}^{m \times n}\)</span> is semi-orthogonal and <span class="arithmatex">\(R \in \mathbb{R}^{n \times n}\)</span> is upper <span class="arithmatex">\(\Delta\)</span>.</p>
-<p><span class="pgmark">p. 4</span></p>
-<p>[no labeled statements]</p>
+<p>Gram–Schmidt 的矩阵版本就是 QR 分解。它把 <span class="arithmatex">\(A\)</span> 拆成一个「正交的」因子和一个「上三角的」因子，而这两者各自都很好用。</p>
+<h2 id="_1">定义<a class="headerlink" href="#_1" title="Permanent link"></a></h2>
+<p>若 <span class="arithmatex">\(A\in\mathbb{R}^{n\times n}\)</span> 可写成</p>
+<div class="arithmatex">\[A=QR,\]</div>
+<p>其中 <span class="arithmatex">\(Q\in\mathbb{R}^{n\times n}\)</span> 是正交矩阵，<span class="arithmatex">\(R\in\mathbb{R}^{n\times n}\)</span> 是上三角矩阵，则称这是 <span class="arithmatex">\(A\)</span> 的 <strong>QR 分解</strong>。</p>
+<p>对长方（「胖」）矩阵 <span class="arithmatex">\(A\in\mathbb{R}^{m\times n}\)</span>（<span class="arithmatex">\(m&gt;n\)</span>），若</p>
+<div class="arithmatex">\[A=QR,\qquad Q\in\mathbb{R}^{m\times n},\ R\in\mathbb{R}^{n\times n},\]</div>
+<p>其中 <span class="arithmatex">\(Q\)</span> 的列构成标准正交集、<span class="arithmatex">\(R\)</span> 上三角，则称这是<strong>窄 QR 分解</strong>。这样的 <span class="arithmatex">\(Q\)</span> 称为<strong>半正交矩阵</strong>：<span class="arithmatex">\(Q^TQ=I_n\)</span>，但 <span class="arithmatex">\(QQ^T\ne I_m\)</span>（秩为 <span class="arithmatex">\(n\)</span>，不可能等于 <span class="arithmatex">\(I_m\)</span>）。</p>
+<h2 id="_2">要点与性质<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
+<p><strong>从 Gram–Schmidt 读出 QR。</strong> 把 <span class="arithmatex">\(A\)</span> 的列记作 <span class="arithmatex">\(a_1,\dots,a_n\)</span>，对它跑 Gram–Schmidt 得标准正交列 <span class="arithmatex">\(q_1,\dots,q_n\)</span>。每一步的残差写法反过来用：</p>
+<div class="arithmatex">\[a_i=\sum_{j&lt;i}\langle a_i,q_j\rangle q_j+r_i=\sum_{j&lt;i}\langle a_i,q_j\rangle q_j+\lVert r_i\rVert q_i .\]</div>
+<p>于是 <span class="arithmatex">\(a_i\)</span> 就是 <span class="arithmatex">\(q_1,\dots,q_i\)</span> 的组合，系数只到第 <span class="arithmatex">\(i\)</span> 项——这正是「<span class="arithmatex">\(Q\)</span> 的列乘以 <span class="arithmatex">\(R\)</span> 的列」的上三角结构：</p>
+<div class="arithmatex">\[R_{ji}=\langle a_i,q_j\rangle\ (j&lt;i),\qquad R_{ii}=\lVert r_i\rVert,\qquad R_{ji}=0\ (j&gt;i).\]</div>
+<p>因此 QR 分解与 Gram–Schmidt 是同一件事的两种说法，<span class="arithmatex">\(R\)</span> 的对角元就是每步残差的长度。这也说明：<strong>只要 <span class="arithmatex">\(A\)</span> 的列线性无关，QR 分解就存在</strong>；若允许 <span class="arithmatex">\(R\)</span> 对角元为零，则任意矩阵都有（此时 <span class="arithmatex">\(Q\)</span> 的列只要求标准正交，不做满秩要求）。</p>
+<p><strong>唯一性要加符号约定。</strong> 若规定 <span class="arithmatex">\(R\)</span> 的对角元全为正，则分解唯一。否则把 <span class="arithmatex">\(Q\)</span> 的某一列和 <span class="arithmatex">\(R\)</span> 的对应行同时变号，等式仍成立。</p>
+<p><strong>与正规方程的关系。</strong> 把 <span class="arithmatex">\(A=QR\)</span> 代入正规方程 <span class="arithmatex">\(A^TA\hat x=A^Tb\)</span>：</p>
+<div class="arithmatex">\[R^TQ^TQR\hat x=R^TQ^Tb\ \Longrightarrow\ R^T R\hat x=R^TQ^Tb\ \Longrightarrow\ R\hat x=Q^Tb .\]</div>
+<p><span class="arithmatex">\(R\)</span> 上三角，回代即可。QR 把最小二乘化成一个三角方程组，且不形成 <span class="arithmatex">\(A^TA\)</span>（后者会把条件数平方，是数值上的大忌）。这是 QR 在计算中取代正规方程的原因。</p>
+<p><strong>窄 QR 与最小二乘。</strong> 长方情形下 <span class="arithmatex">\(Q\)</span> 只有 <span class="arithmatex">\(n\)</span> 列，<span class="arithmatex">\(QQ^T\)</span> 是到 <span class="arithmatex">\(\operatorname{Col}(A)\)</span> 的投影矩阵。于是</p>
+<div class="arithmatex">\[\hat x=R^{-1}Q^Tb,\qquad p=QQ^Tb,\qquad b-p=(I-QQ^T)b .\]</div>
+<p>残差与 <span class="arithmatex">\(\operatorname{Col}(A)\)</span> 正交，这就是最小二乘的正交性条件在 QR 语言下的样子。</p>
+<p><strong>列主元（pivoting）。</strong> 若 <span class="arithmatex">\(A\)</span> 的列近似相关，<span class="arithmatex">\(R\)</span> 的对角元可能很小，算法不稳。实际实现会先对列做置换，得到 <span class="arithmatex">\(AP=QR\)</span>，让对角元按绝对值递减。</p>
+<h2 id="_3">例子<a class="headerlink" href="#_3" title="Permanent link"></a></h2>
+<p>取</p>
+<div class="arithmatex">\[A=\begin{bmatrix}1&amp;1\\ 1&amp;0\\ 0&amp;1\end{bmatrix}.\]</div>
+<p>它的列正是前一页 Gram–Schmidt 例子的 <span class="arithmatex">\(u_1,u_2\)</span>，于是</p>
+<div class="arithmatex">\[q_1=\frac{1}{\sqrt2}(1,1,0)^T,\qquad q_2=\frac{1}{\sqrt6}(1,-1,2)^T .\]</div>
+<p><span class="arithmatex">\(R\)</span> 的元素：<span class="arithmatex">\(R_{11}=\lVert a_1\rVert=\sqrt2\)</span>，<span class="arithmatex">\(R_{12}=\langle a_2,q_1\rangle=\frac{1}{\sqrt2}\)</span>，<span class="arithmatex">\(R_{22}=\lVert r_2\rVert=\sqrt{\tfrac32}\)</span>。所以</p>
+<div class="arithmatex">\[A=\begin{bmatrix}\frac{1}{\sqrt2}&amp;\frac{1}{\sqrt6}\\ \frac{1}{\sqrt2}&amp;-\frac{1}{\sqrt6}\\ 0&amp;\frac{2}{\sqrt6}\end{bmatrix}\begin{bmatrix}\sqrt2&amp;\frac{1}{\sqrt2}\\ 0&amp;\sqrt{\frac32}\end{bmatrix}.\]</div>
+<p>验算第 <span class="arithmatex">\((2,1)\)</span> 元：<span class="arithmatex">\(\frac{1}{\sqrt2}\cdot\sqrt2+(-\frac{1}{\sqrt6})\cdot0=1\)</span>，正确；第 <span class="arithmatex">\((1,2)\)</span> 元：<span class="arithmatex">\(\frac{1}{\sqrt2}\cdot\frac{1}{\sqrt2}+\frac{1}{\sqrt6}\cdot\sqrt{\frac32}=\frac12+\frac{1}{2}=1\)</span>，正确。这里 <span class="arithmatex">\(A\)</span> 是 <span class="arithmatex">\(3\times2\)</span>，<span class="arithmatex">\(Q\)</span> 是 <span class="arithmatex">\(3\times2\)</span> 半正交，<span class="arithmatex">\(R\)</span> 是 <span class="arithmatex">\(2\times2\)</span> 上三角——正是窄 QR 分解。</p>
+<h2 id="_4">相关<a class="headerlink" href="#_4" title="Permanent link"></a></h2>
+<ul>
+<li><a href="gram-schmidt.html">Gram–Schmidt 正交化</a></li>
+<li><a href="orthogonal-matrices.html">正交矩阵</a></li>
+<li><a href="least-squares.html">最小二乘与正规方程</a></li>
+</ul>
 
 
 

@@ -2070,49 +2070,43 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="定义与定理">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#11" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        讲义 § 1.1
+        定义
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#12" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        讲义 § 1.2
+        要点与性质
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#13" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
-        讲义 § 1.3
+        例子
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4073,7 +4067,7 @@
   <span class="md-ellipsis">
     
   
-    内积公理、范数与 Cauchy-Schwarz 不等式
+    内积公理、范数与 Cauchy–Schwarz 不等式
   
 
     
@@ -4215,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt 正交化
+    Gram–Schmidt 正交化
   
 
     
@@ -4729,49 +4723,43 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="定义与定理">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#11" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        讲义 § 1.1
+        定义
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#12" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        讲义 § 1.2
+        要点与性质
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#13" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
-        讲义 § 1.3
+        例子
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4798,48 +4786,44 @@
 对应讲义：第 1 章 §1、§2、§3<br />
 原始讲义：<a href="../assets/files/Lecture%20Notes/chapter%201.pdf">第 1 章 PDF</a></p>
 </blockquote>
-<p>线性方程组的术语、等价变换，以及系数矩阵、增广矩阵与矩阵-向量乘积。</p>
-<h2 id="_2">定义与定理<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
-<h3 id="11">讲义 § 1.1<a class="headerlink" href="#11" title="Permanent link"></a></h3>
-<p><strong>Def:</strong></p>
+<p>线性方程组是线性代数最原始、最核心的问题：给定若干条线性方程，求同时满足它们的变量取值。把未知数的系数整理成矩阵后，求解方程组就等价于研究一个矩阵方程，这也是后续秩、行列式、逆矩阵、子空间等概念的出发点。本页介绍方程组的术语、矩阵记号，以及"等价变换"这一贯穿全课的思想。</p>
+<h2 id="_2">定义<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
+<p>一个含 <span class="arithmatex">\(m\)</span> 个方程、<span class="arithmatex">\(n\)</span> 个未知数的<strong>线性方程组</strong>形如</p>
 <div class="arithmatex">\[
 \begin{cases}
-a_{11}x_1 + a_{12}x_2 + \cdots + a_{1n}x_n = b_1 \\
-a_{21}x_1 + a_{22}x_2 + \cdots + a_{2n}x_n = b_2 \\
-\vdots \\
-a_{m1}x_1 + a_{m2}x_2 + \cdots + a_{mn}x_n = b_m
+a_{11}x_1+\cdots+a_{1n}x_n=b_1\\
+\quad\vdots\\
+a_{m1}x_1+\cdots+a_{mn}x_n=b_m
 \end{cases}
 \]</div>
-<p>is "m<span class="arithmatex">\(\times\)</span>n" linear system</p>
-<p><strong>Def:</strong> m<span class="arithmatex">\(\times\)</span>n linear system is overdetermined if <span class="arithmatex">\(m&gt;n\)</span>; underdetermined if <span class="arithmatex">\(m&lt;n\)</span></p>
-<p><strong>Def:</strong> The set of all possible <span class="arithmatex">\((x_1,\cdots,x_n)\)</span> that satisfy the m<span class="arithmatex">\(\times\)</span>n linear system is "solution set"</p>
-<p><span class="pgmark">p. 2</span></p>
-<h3 id="12">讲义 § 1.2<a class="headerlink" href="#12" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> Two linear systems are "equivalent" if they have the same solution set</p>
-<p><strong>Note:</strong> equivalent linear systems may not have the same "m<span class="arithmatex">\(\times\)</span>n" value</p>
-<p><span class="pgmark">p. 3</span></p>
-<p><strong>Thm:</strong> These operations preserve "equivalence":</p>
-<ol>
-<li>
-<p><span class="arithmatex">\(E_i \leftrightarrow E_j\)</span>: interchange ith eq and jth eq</p>
-</li>
-<li>
-<p><span class="arithmatex">\(E_i \to \alpha E_i\)</span> (<span class="arithmatex">\(\alpha\ne 0\)</span>): multiply ith eq. by <span class="arithmatex">\(\alpha\)</span></p>
-</li>
-<li>
-<p><span class="arithmatex">\(E_i \to E_i + \beta E_j\)</span>: add a multiple of jth eq to ith eq</p>
-</li>
-</ol>
-<p><strong>Note:</strong> Combinations of these operations still preserve equivalence</p>
-<h3 id="13">讲义 § 1.3<a class="headerlink" href="#13" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> <span class="arithmatex">\(A = \begin{bmatrix}a_{11} &amp; a_{12} &amp; \cdots &amp; a_{1n} \\ a_{21} &amp; a_{22} &amp; \cdots &amp; a_{2n} \\ \vdots \\ a_{m1} &amp; a_{m2} &amp; \cdots &amp; a_{mn}\end{bmatrix}\)</span> is "m<span class="arithmatex">\(\times\)</span>n matrix"
-<span class="arithmatex">\(b = \begin{bmatrix}b_1 \\ \vdots \\ b_m\end{bmatrix}\)</span> is "m<span class="arithmatex">\(\times\)</span>1" vector</p>
-<p><strong>Def:</strong> <span class="arithmatex">\(A\)</span> is tall if <span class="arithmatex">\(m&gt;n\)</span>; fat if <span class="arithmatex">\(m&lt;n\)</span>; square if <span class="arithmatex">\(m=n\)</span></p>
-<p><strong>Def:</strong> <span class="arithmatex">\(Ab = \begin{bmatrix}a_{11}b_1 + a_{12}b_2 + \cdots + a_{1n}b_n \\ \vdots \\ a_{m1}b_1 + a_{m2}b_2 + \cdots + a_{mn}b_n\end{bmatrix}\)</span></p>
-<p><span class="pgmark">p. 4</span></p>
-<p><strong>Def:</strong> For <span class="arithmatex">\(Ax=b\)</span>, <span class="arithmatex">\(\tilde{A} = \left[A\mid b\right]\)</span> is "augmented matrix"</p>
-<p><strong>Def:</strong> If we can convert <span class="arithmatex">\(A\)</span> to <span class="arithmatex">\(B\)</span> by ERO, then <span class="arithmatex">\(A\)</span> and <span class="arithmatex">\(B\)</span> are "row equivalent", written <span class="arithmatex">\(A \sim B\)</span></p>
-<p><strong>Thm:</strong> Let <span class="arithmatex">\(\tilde{A} = \left[A\mid b\right]\)</span> and <span class="arithmatex">\(\tilde{A}' = \left[A'\mid b'\right]\)</span>. Then <span class="arithmatex">\(\tilde{A} \sim \tilde{A}' \Rightarrow Ax=b\)</span> is equivalent to <span class="arithmatex">\(A'x=b'\)</span></p>
+<p>称为 <span class="arithmatex">\(m\times n\)</span> 线性方程组；所有满足它的向量 <span class="arithmatex">\((x_1,\dots,x_n)\)</span> 的集合称为<strong>解集</strong>。当 <span class="arithmatex">\(m&gt;n\)</span> 时称方程组为<strong>超定（overdetermined）</strong>，当 <span class="arithmatex">\(m&lt;n\)</span> 时称<strong>欠定（underdetermined）</strong>。</p>
+<p>把系数与常数分别排成矩阵，方程组可记为 <span class="arithmatex">\(Ax=b\)</span>。其中系数矩阵 <span class="arithmatex">\(A\in\mathbb{R}^{m\times n}\)</span>，常数列 <span class="arithmatex">\(b\in\mathbb{R}^{m\times 1}\)</span>。把两者拼接得到的 <span class="arithmatex">\(\tilde{A}=[A\mid b]\)</span> 称为<strong>增广矩阵</strong>。若矩阵可以通过初等行变换（ERO）互相转化，则称它们<strong>行等价</strong>，记为 <span class="arithmatex">\(A\sim B\)</span>。</p>
+<h2 id="_3">要点与性质<a class="headerlink" href="#_3" title="Permanent link"></a></h2>
+<ul>
+<li><strong>等价方程组的定义</strong>：两个线性方程组若有相同的解集，就称它们<strong>等价</strong>。注意等价的方程组不一定具有相同的 <span class="arithmatex">\(m\times n\)</span> 规模。</li>
+<li><strong>保持等价的三种操作</strong>：①互换第 <span class="arithmatex">\(i\)</span>、<span class="arithmatex">\(j\)</span> 个方程（<span class="arithmatex">\(E_i\leftrightarrow E_j\)</span>）；②用非零常数 <span class="arithmatex">\(\alpha\)</span> 乘第 <span class="arithmatex">\(i\)</span> 个方程（<span class="arithmatex">\(E_i\to\alpha E_i\)</span>）；③把第 <span class="arithmatex">\(j\)</span> 个方程的 <span class="arithmatex">\(\beta\)</span> 倍加到第 <span class="arithmatex">\(i\)</span> 个方程（<span class="arithmatex">\(E_i\to E_i+\beta E_j\)</span>）。这三种操作的任意组合仍然保持等价。</li>
+<li><strong>增广矩阵刻画等价</strong>：设 <span class="arithmatex">\(\tilde{A}=[A\mid b]\)</span>，<span class="arithmatex">\(\tilde{A}'=[A'\mid b']\)</span>。则由讲义定理，<span class="arithmatex">\(\tilde{A}\sim\tilde{A}'\Rightarrow Ax=b\)</span> 与 <span class="arithmatex">\(A'x=b'\)</span> 等价，求解与分析都可在增广矩阵上进行。</li>
+</ul>
+<h2 id="_4">例子<a class="headerlink" href="#_4" title="Permanent link"></a></h2>
+<p>考察</p>
+<div class="arithmatex">\[
+\begin{cases}
+x_1+2x_2=3\\
+2x_1+5x_2=8
+\end{cases}
+\]</div>
+<p>其系数矩阵与增广矩阵为</p>
+<div class="arithmatex">\[
+A=\begin{bmatrix}1&amp;2\\2&amp;5\end{bmatrix},\qquad
+\tilde{A}=\begin{bmatrix}1&amp;2&amp;3\\2&amp;5&amp;8\end{bmatrix}.
+\]</div>
+<p>用 <span class="arithmatex">\(E_2\to E_2-2E_1\)</span> 把第二行化简，得 <span class="arithmatex">\(\begin{bmatrix}1&amp;2&amp;3\\0&amp;1&amp;2\end{bmatrix}\)</span>，于是 <span class="arithmatex">\(x_2=2\)</span>，回代得 <span class="arithmatex">\(x_1=3-2\cdot 2=-1\)</span>，唯一解为 <span class="arithmatex">\((-1,2)^T\)</span>。整个过程只用到保持等价的行变换，故化简前后方程组同解。</p>
+<h2 id="_5">相关<a class="headerlink" href="#_5" title="Permanent link"></a></h2>
+<ul>
+<li><a href="gaussian-elimination.html">高斯消元、REF 与 RREF</a></li>
+<li><a href="solution-structure.html">线性方程组的解与齐次方程</a></li>
+<li><a href="matrix-operations.html">矩阵加法、数乘与乘法</a></li>
+</ul>
 
 
 

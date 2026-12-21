@@ -3776,38 +3776,43 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="定义与定理">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#181-dot-product" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        讲义 § 18.1 Dot Product
+        定义
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#182-orthogonal-vectors" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        讲义 § 18.2 Orthogonal Vectors
+        要点与性质
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4062,7 +4067,7 @@
   <span class="md-ellipsis">
     
   
-    内积公理、范数与 Cauchy-Schwarz 不等式
+    内积公理、范数与 Cauchy–Schwarz 不等式
   
 
     
@@ -4204,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt 正交化
+    Gram–Schmidt 正交化
   
 
     
@@ -4718,38 +4723,43 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="定义与定理">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#181-dot-product" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        讲义 § 18.1 Dot Product
+        定义
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#182-orthogonal-vectors" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        讲义 § 18.2 Orthogonal Vectors
+        要点与性质
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4776,23 +4786,39 @@
 对应讲义：第 18 章 §1、§2<br />
 原始讲义：<a href="../assets/files/Lecture%20Notes/chapter%2018.pdf">第 18 章 PDF</a></p>
 </blockquote>
-<p>点积、欧氏长度与距离、正交向量，以及向量在方向上的投影。</p>
-<h2 id="_2">定义与定理<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
-<h3 id="181-dot-product">讲义 § 18.1 Dot Product<a class="headerlink" href="#181-dot-product" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> For <span class="arithmatex">\(x = \begin{bmatrix}x_1 \\ \vdots \\ x_n\end{bmatrix}\)</span>, <span class="arithmatex">\(y = \begin{bmatrix}y_1 \\ \vdots \\ y_n\end{bmatrix}\)</span>, the dot product <span class="arithmatex">\(x \cdot y = x^{T}y = x_1 y_1 + \cdots + x_n y_n\)</span></p>
-<p><strong>Remark:</strong> <span class="arithmatex">\(x \cdot y = y \cdot x\)</span></p>
-<p><strong>Def:</strong> For <span class="arithmatex">\(x \in \mathbb{R}^n\)</span>, its "Euclidean length" <span class="arithmatex">\(\lVert x \rVert = \sqrt{x \cdot x} = \sqrt{x_1^2 + \cdots + x_n^2}\)</span></p>
-<p><strong>Def:</strong> For <span class="arithmatex">\(x, y \in \mathbb{R}^n\)</span>, their "Euclidean distance" <span class="arithmatex">\(\lVert x - y \rVert = \sqrt{(x - y) \cdot (x - y)} = \sqrt{(x_1 - y_1)^2 + \cdots + (x_n - y_n)^2}\)</span></p>
-<p><strong>Theorem:</strong> If <span class="arithmatex">\(x, y \in \mathbb{R}^n\)</span> form an angle <span class="arithmatex">\(\theta\)</span>, then <span class="arithmatex">\(x \cdot y = \lVert x \rVert \lVert y \rVert \cos \theta\)</span></p>
-<p><span class="pgmark">p. 2</span></p>
-<p><strong>Theorem (Cauchy-Schwartz inequality):</strong> <span class="arithmatex">\(|x \cdot y| \le \lVert x \rVert \lVert y \rVert\)</span>
-i.e. <span class="arithmatex">\(|x \cdot y|^2 \le \lVert x \rVert^2 \lVert y \rVert^2\)</span>, so <span class="arithmatex">\((x_1 y_1 + \cdots + x_n y_n)^2 \le (x_1^2 + \cdots + x_n^2)(y_1^2 + \cdots + y_n^2)\)</span></p>
-<h3 id="182-orthogonal-vectors">讲义 § 18.2 Orthogonal Vectors<a class="headerlink" href="#182-orthogonal-vectors" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> For <span class="arithmatex">\(x, y \in \mathbb{R}^n\)</span>, they are orthogonal (so <span class="arithmatex">\(x \perp y\)</span>) then <span class="arithmatex">\(\theta = 90^\circ\)</span>, so <span class="arithmatex">\(x \cdot y = \lVert x \rVert \lVert y \rVert \cos \theta = 0\)</span></p>
-<p><strong>Theorem (Pythagorean Law):</strong> If <span class="arithmatex">\(x \perp y\)</span>, <span class="arithmatex">\(\lVert x - y \rVert^2 = \lVert x \rVert^2 + \lVert y \rVert^2\)</span></p>
-<p><strong>Def:</strong> For <span class="arithmatex">\(x, y \in \mathbb{R}^n\)</span>, <span class="arithmatex">\(w_p \in \mathbb{R}^n\)</span> is the projection of <span class="arithmatex">\(x\)</span> onto <span class="arithmatex">\(y\)</span> if ① <span class="arithmatex">\(w_p\)</span> and <span class="arithmatex">\(y\)</span> are aligned ② <span class="arithmatex">\(\lVert w_p - x \rVert\)</span> is minimized</p>
-<p><strong>Theorem:</strong> <span class="arithmatex">\(w_p = \frac{x \cdot y}{\lVert y \rVert^2} y\)</span></p>
-<p><span class="pgmark">p. 3</span></p>
+<p><span class="arithmatex">\(\mathbb{R}^n\)</span> 上最有用的一个运算是点积。它同时给出长度、距离与夹角，从而把几何直觉（垂直、投影、最近点）引进线性代数。</p>
+<h2 id="_2">定义<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
+<p>对 <span class="arithmatex">\(x=(x_1,\dots,x_n)^T\)</span>、<span class="arithmatex">\(y=(y_1,\dots,y_n)^T\)</span>，点积定义为</p>
+<div class="arithmatex">\[x\cdot y = x^Ty = x_1y_1+\cdots+x_ny_n.\]</div>
+<p>它显然对称：<span class="arithmatex">\(x\cdot y = y\cdot x\)</span>。由点积得到两个派生量：</p>
+<ul>
+<li><strong>欧氏长度</strong> <span class="arithmatex">\(\lVert x\rVert=\sqrt{x\cdot x}=\sqrt{x_1^2+\cdots+x_n^2}\)</span>；</li>
+<li><strong>欧氏距离</strong> <span class="arithmatex">\(\lVert x-y\rVert=\sqrt{(x-y)\cdot(x-y)}\)</span>。</li>
+</ul>
+<p>长度满足 <span class="arithmatex">\(\lVert \alpha x\rVert = \vert\alpha\vert\,\lVert x\rVert\)</span>，且 <span class="arithmatex">\(\lVert x\rVert=0\)</span> 只在 <span class="arithmatex">\(x=0\)</span> 时成立。</p>
+<h2 id="_3">要点与性质<a class="headerlink" href="#_3" title="Permanent link"></a></h2>
+<p><strong>点积与夹角。</strong> 若 <span class="arithmatex">\(x,y\)</span> 的夹角为 <span class="arithmatex">\(\theta\)</span>，则</p>
+<div class="arithmatex">\[x\cdot y = \lVert x\rVert\lVert y\rVert\cos\theta .\]</div>
+<p>这条公式是点积的几何内容：点积的符号告诉你两向量是锐角、直角还是钝角，大小则同时含了长度信息。</p>
+<p><strong>Cauchy–Schwarz 不等式。</strong> 对一切 <span class="arithmatex">\(x,y\in\mathbb{R}^n\)</span>，</p>
+<div class="arithmatex">\[\vert x\cdot y\vert \le \lVert x\rVert\lVert y\rVert .\]</div>
+<p>等价地 <span class="arithmatex">\((x\cdot y)^2\le \lVert x\rVert^2\lVert y\rVert^2\)</span>。它保证 <span class="arithmatex">\(\cos\theta\)</span> 的绝对值不超过 <span class="arithmatex">\(1\)</span>，因此夹角的存在性不成问题；它也是后面证明三角不等式与「内积诱导范数」的工具。</p>
+<p><strong>正交。</strong> 若 <span class="arithmatex">\(x\cdot y=0\)</span>，即 <span class="arithmatex">\(\theta=90^\circ\)</span>，称 <span class="arithmatex">\(x\)</span> 与 <span class="arithmatex">\(y\)</span> <strong>正交</strong>，记 <span class="arithmatex">\(x\perp y\)</span>。由此得到<strong>勾股定理</strong>：<span class="arithmatex">\(x\perp y\)</span> 时</p>
+<div class="arithmatex">\[\lVert x-y\rVert^2=\lVert x\rVert^2+\lVert y\rVert^2 .\]</div>
+<p>注意 <span class="arithmatex">\(x\perp y\)</span> 与 <span class="arithmatex">\(\lVert x+y\rVert=\lVert x-y\rVert\)</span> 等价（平行四边形两对角线相等）。</p>
+<p><strong>向 <span class="arithmatex">\(y\)</span> 的投影。</strong> 在 <span class="arithmatex">\(y\)</span> 方向的所有向量中，最接近 <span class="arithmatex">\(x\)</span> 的那个称为 <span class="arithmatex">\(x\)</span> 在 <span class="arithmatex">\(y\)</span> 上的<strong>投影</strong> <span class="arithmatex">\(w_p\)</span>：要求 <span class="arithmatex">\(w_p\)</span> 与 <span class="arithmatex">\(y\)</span> 同向，且 <span class="arithmatex">\(\lVert w_p-x\rVert\)</span> 取最小。其公式为</p>
+<div class="arithmatex">\[w_p=\frac{x\cdot y}{\lVert y\rVert^2}\,y .\]</div>
+<p>验证思路：把 <span class="arithmatex">\(w_p\)</span> 写成 <span class="arithmatex">\(ty\)</span>，最小化 <span class="arithmatex">\(\lVert ty-x\rVert^2 = t^2\lVert y\rVert^2-2t(x\cdot y)+\lVert x\rVert^2\)</span>，这是关于 <span class="arithmatex">\(t\)</span> 的二次函数，顶点在 <span class="arithmatex">\(t=\dfrac{x\cdot y}{\lVert y\rVert^2}\)</span>。投影的残差 <span class="arithmatex">\(x-w_p\)</span> 与 <span class="arithmatex">\(y\)</span> 正交，这是「最小」的几何原因。</p>
+<h2 id="_4">例子<a class="headerlink" href="#_4" title="Permanent link"></a></h2>
+<p>取 <span class="arithmatex">\(x=(3,4)^T\)</span>，<span class="arithmatex">\(y=(1,0)^T\)</span>。则 <span class="arithmatex">\(\lVert x\rVert=5\)</span>，<span class="arithmatex">\(x\cdot y=3\)</span>，投影</p>
+<div class="arithmatex">\[w_p=\frac{3}{1}(1,0)^T=(3,0)^T,\]</div>
+<p>残差 <span class="arithmatex">\(x-w_p=(0,4)^T\)</span> 与 <span class="arithmatex">\(y=(1,0)^T\)</span> 正交，符合预期。再取 <span class="arithmatex">\(y=(1,1)^T\)</span>：<span class="arithmatex">\(\lVert y\rVert^2=2\)</span>，<span class="arithmatex">\(x\cdot y=7\)</span>，故 <span class="arithmatex">\(w_p=\frac72(1,1)^T=(3.5,3.5)^T\)</span>，残差 <span class="arithmatex">\((-0.5,0.5)^T\)</span> 与 <span class="arithmatex">\(y\)</span> 的点积为 <span class="arithmatex">\(0\)</span>。</p>
+<h2 id="_5">相关<a class="headerlink" href="#_5" title="Permanent link"></a></h2>
+<ul>
+<li><a href="orthogonal-subspaces.html">正交子空间与正交补</a></li>
+<li><a href="least-squares.html">最小二乘与正规方程</a></li>
+<li><a href="inner-product-spaces.html">内积公理、范数与 Cauchy–Schwarz 不等式</a></li>
+</ul>
 
 
 

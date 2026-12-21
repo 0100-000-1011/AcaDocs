@@ -3943,10 +3943,43 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
+        Definitions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Points and Properties
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
       
     </span>
   </a>
@@ -4034,7 +4067,7 @@
   <span class="md-ellipsis">
     
   
-    Inner Product Axioms, Norms, and Cauchy-Schwarz
+    Inner Product Axioms, Norms, and Cauchy–Schwarz
   
 
     
@@ -4176,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt Process
+    Gram–Schmidt Process
   
 
     
@@ -4687,10 +4720,43 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
+        Definitions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Points and Properties
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
       
     </span>
   </a>
@@ -4720,11 +4786,36 @@
 Lecture notes: Chapter 19 §3<br />
 Original PDFs: <a href="../assets/files/Lecture%20Notes/chapter%2019.pdf">Chapter 19 PDF</a></p>
 </blockquote>
-<p>Finding the best-fitting line for data points by least squares.</p>
-<h2 id="definitions-and-theorems">Definitions and Theorems<a class="headerlink" href="#definitions-and-theorems" title="Permanent link"></a></h2>
-<p><strong>Def:</strong> Given points <span class="arithmatex">\((x_1, y_1) \ldots (x_n, y_n)\)</span>, we seek <span class="arithmatex">\(y = ax + b\)</span> that is close to most points, so that <span class="arithmatex">\(r = \begin{bmatrix}y_1 \\ \vdots \\ y_n\end{bmatrix} - \begin{bmatrix}ax_1+b \\ \vdots \\ ax_n+b\end{bmatrix}\)</span> has min length, a.k.a. "linear fitting".</p>
-<p><span class="pgmark">p. 6</span></p>
-<p>[blank page]</p>
+<p>The everyday use of least squares is fitting data. Given a cloud of points, drawing the line that "hugs them best" is nothing but a least-squares problem for an overdetermined system — more equations than unknowns, usually unsolvable, so we settle for the closest approximation.</p>
+<h2 id="definitions">Definitions<a class="headerlink" href="#definitions" title="Permanent link"></a></h2>
+<p>Given points <span class="arithmatex">\((x_1,y_1),\dots,(x_n,y_n)\)</span>, we want the line <span class="arithmatex">\(y=ax+b\)</span> to stay close to all of them. Define the residual vector</p>
+<div class="arithmatex">\[r=\begin{bmatrix}y_1\\ \vdots\\ y_n\end{bmatrix}-\begin{bmatrix}ax_1+b\\ \vdots\\ ax_n+b\end{bmatrix},\]</div>
+<p>and minimise <span class="arithmatex">\(\lVert r\rVert\)</span>. This is <strong>linear fitting</strong>.</p>
+<p>Cast it as <span class="arithmatex">\(Ac=\beta\)</span>: take</p>
+<div class="arithmatex">\[A=\begin{bmatrix}x_1 &amp; 1\\ \vdots &amp; \vdots\\ x_n &amp; 1\end{bmatrix},\qquad c=\begin{bmatrix}a\\ b\end{bmatrix},\qquad \beta=\begin{bmatrix}y_1\\ \vdots\\ y_n\end{bmatrix}.\]</div>
+<p>Then <span class="arithmatex">\(Ac\)</span> is exactly the vector of fitted values, and we are minimising <span class="arithmatex">\(\lVert \beta-Ac\rVert\)</span>.</p>
+<h2 id="key-points-and-properties">Key Points and Properties<a class="headerlink" href="#key-points-and-properties" title="Permanent link"></a></h2>
+<p>There are two unknowns <span class="arithmatex">\(a,b\)</span> and <span class="arithmatex">\(k\)</span> equations. As soon as <span class="arithmatex">\(k\ge 2\)</span> and the <span class="arithmatex">\(x_i\)</span> are not all equal, the columns of <span class="arithmatex">\(A\)</span> are independent, <span class="arithmatex">\(\operatorname{rank}(A)=2\)</span>, <span class="arithmatex">\(A^TA\)</span> is invertible, and the fitted line is unique, given by the normal equation <span class="arithmatex">\(A^TAc=A^T\beta\)</span>.</p>
+<p>Written out, the normal equation becomes the two familiar relations</p>
+<div class="arithmatex">\[\left(\sum x_i^2\right)a+\left(\sum x_i\right)b=\sum x_iy_i,$$
+$$\left(\sum x_i\right)a+k\,b=\sum y_i .\]</div>
+<p>Their solution is</p>
+<div class="arithmatex">\[a=\frac{k\sum x_iy_i-\left(\sum x_i\right)\left(\sum y_i\right)}{k\sum x_i^2-\left(\sum x_i\right)^2},\qquad b=\bar y-a\bar x,\]</div>
+<p>where <span class="arithmatex">\(\bar x,\bar y\)</span> are the means. In particular the least-squares line always passes through <span class="arithmatex">\((\bar x,\bar y)\)</span> — a handy self-check.</p>
+<p>If the model is a polynomial <span class="arithmatex">\(y=a_0+a_1x+a_2x^2\)</span> rather than a line, simply take the <span class="arithmatex">\(j\)</span>-th column of <span class="arithmatex">\(A\)</span> to be <span class="arithmatex">\(x_i^{\,j}\)</span>. <strong>"Linear" in linear fitting means linear in the parameters, not in <span class="arithmatex">\(x\)</span>.</strong> That is why polynomial fitting and even circle fitting fit into the same normal-equation machinery.</p>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link"></a></h2>
+<p>Four points <span class="arithmatex">\((0,1),(1,2),(2,4),(3,5)\)</span>.</p>
+<div class="arithmatex">\[\textstyle\sum x_i=6,\ \sum y_i=12,\ \sum x_i^2=14,\ \sum x_iy_i=0+2+8+15=25,\ k=4 .\]</div>
+<p>Hence</p>
+<div class="arithmatex">\[a=\frac{4\cdot 25-6\cdot 12}{4\cdot 14-36}=\frac{100-72}{56-36}=\frac{28}{20}=1.4,\qquad b=3-1.4\cdot 1.5=0.9 .\]</div>
+<p>The fitted line is <span class="arithmatex">\(y=1.4x+0.9\)</span>. Check the mean point: <span class="arithmatex">\(\bar x=1.5\)</span>, <span class="arithmatex">\(\bar y=3\)</span>, and <span class="arithmatex">\(1.4(1.5)+0.9=3\)</span>, as required.</p>
+<p>The residuals <span class="arithmatex">\(y_i-(1.4x_i+0.9)\)</span> are <span class="arithmatex">\(0.1\)</span>, <span class="arithmatex">\(-0.3\)</span>, <span class="arithmatex">\(0.3\)</span>, <span class="arithmatex">\(-0.1\)</span>. They sum to zero — the second normal equation guarantees exactly that, giving another instant sanity check.</p>
+<h2 id="related">Related<a class="headerlink" href="#related" title="Permanent link"></a></h2>
+<ul>
+<li><a href="least-squares.html">Least Squares and Normal Equations</a></li>
+<li><a href="qr-decomposition.html">QR and Narrow QR Decomposition</a></li>
+<li><a href="dot-product-and-orthogonality.html">Dot Product, Norms, and Orthogonal Projection</a></li>
+</ul>
 
 
 

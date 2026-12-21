@@ -3488,10 +3488,43 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
+        Definitions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Points and Properties
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
       
     </span>
   </a>
@@ -4034,7 +4067,7 @@
   <span class="md-ellipsis">
     
   
-    Inner Product Axioms, Norms, and Cauchy-Schwarz
+    Inner Product Axioms, Norms, and Cauchy–Schwarz
   
 
     
@@ -4176,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt Process
+    Gram–Schmidt Process
   
 
     
@@ -4687,10 +4720,43 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
+        Definitions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Points and Properties
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
       
     </span>
   </a>
@@ -4720,17 +4786,26 @@
 Lecture notes: Chapter 16 §4<br />
 Original PDFs: <a href="../assets/files/Lecture%20Notes/chapter%2016.pdf">Chapter 16 PDF</a></p>
 </blockquote>
-<p>Kernel, image of a subspace, range, and testing injectivity through the kernel.</p>
-<h2 id="definitions-and-theorems">Definitions and Theorems<a class="headerlink" href="#definitions-and-theorems" title="Permanent link"></a></h2>
-<p><strong>Def:</strong> For LT <span class="arithmatex">\(L: V \to W\)</span>, the kernel of <span class="arithmatex">\(L\)</span> is <span class="arithmatex">\(\operatorname{ker}(L) = \{v \in V : L(v) = \vec{0}_W\}\)</span>.</p>
-<p><strong>Note:</strong> <span class="arithmatex">\(\vec{0}_V \in \operatorname{ker}(L)\)</span>.</p>
-<p><strong>Def:</strong> For LT <span class="arithmatex">\(L: V \to W\)</span> and subspace <span class="arithmatex">\(S \le V\)</span>, the image of <span class="arithmatex">\(S\)</span> is <span class="arithmatex">\(L(S) = \{L(v) : \forall v \in S\}\)</span>.</p>
-<p><strong>Def:</strong> If <span class="arithmatex">\(S = V\)</span>, the image <span class="arithmatex">\(L(S)\)</span> is called "range".</p>
-<p><strong>Theorem:</strong> <span class="arithmatex">\(\operatorname{ker}(L)\)</span> is a subspace of <span class="arithmatex">\(V\)</span>.</p>
-<p><span class="pgmark">p. 4</span></p>
-<p><strong>Theorem:</strong> <span class="arithmatex">\(L(S)\)</span> is a subspace of <span class="arithmatex">\(W\)</span>.</p>
-<p><strong>Def:</strong> <span class="arithmatex">\(L: V \to W\)</span> is "injective" if <span class="arithmatex">\(L(v_1) \ne L(v_2)\)</span> if <span class="arithmatex">\(v_1 \ne v_2\)</span>; is "surjective" if <span class="arithmatex">\(L(V) = W\)</span>.</p>
-<p><strong>Theorem:</strong> <span class="arithmatex">\(L: V \to W\)</span> is injective <span class="arithmatex">\(\iff \operatorname{ker}(L) = \{\vec{0}_V\}\)</span>.</p>
+<p>Whether a linear map flattens the difference between <span class="arithmatex">\(v_1\)</span> and <span class="arithmatex">\(v_2\)</span> depends on which vectors it sends to zero. The set of all such vectors is the kernel, and it measures exactly how much information the map destroys; the image describes which outputs are reachable. Connecting these two sets with the geometric notions of injectivity and surjectivity yields the most frequently used toolkit of the chapter.</p>
+<h2 id="definitions">Definitions<a class="headerlink" href="#definitions" title="Permanent link"></a></h2>
+<p>Let <span class="arithmatex">\(L:V\to W\)</span> be linear. The <strong>kernel</strong> of <span class="arithmatex">\(L\)</span> is
+$<span class="arithmatex">\(\operatorname{ker}(L)=\{v\in V:\ L(v)=\vec{0}_W\}\)</span>$
+(§ 16.4). Because <span class="arithmatex">\(L(\vec{0}_V)=\vec{0}_W\)</span>, the kernel always contains the zero vector and is therefore nonempty.</p>
+<p>For a subspace <span class="arithmatex">\(S\le V\)</span>, the <strong>image</strong> of <span class="arithmatex">\(S\)</span> is <span class="arithmatex">\(L(S)=\{L(v):\ v\in S\}\)</span>; when <span class="arithmatex">\(S=V\)</span>, the image <span class="arithmatex">\(L(V)\)</span> is called the <strong>range</strong> of <span class="arithmatex">\(L\)</span> (§ 16.4).</p>
+<p>The map <span class="arithmatex">\(L\)</span> is <strong>injective</strong> if <span class="arithmatex">\(v_1\ne v_2\)</span> always implies <span class="arithmatex">\(L(v_1)\ne L(v_2)\)</span>, and <strong>surjective</strong> if <span class="arithmatex">\(L(V)=W\)</span> (§ 16.4).</p>
+<h2 id="key-points-and-properties">Key Points and Properties<a class="headerlink" href="#key-points-and-properties" title="Permanent link"></a></h2>
+<p>The kernel is a subspace of the domain and the image is a subspace of the codomain (§ 16.4). Closure of the kernel follows from linearity: if <span class="arithmatex">\(L(u)=L(v)=\vec{0}_W\)</span>, then <span class="arithmatex">\(L(\alpha u+\beta v)=\alpha\vec{0}_W+\beta\vec{0}_W=\vec{0}_W\)</span>, so <span class="arithmatex">\(\alpha u+\beta v\)</span> stays in the kernel. The image is closed for the same reason: a combination <span class="arithmatex">\(\alpha L(u)+\beta L(v)=L(\alpha u+\beta v)\)</span> is again an image.</p>
+<p>The decisive criterion is that <span class="arithmatex">\(L\)</span> is injective if and only if <span class="arithmatex">\(\operatorname{ker}(L)=\{\vec{0}_V\}\)</span> (§ 16.4). Sufficiency takes one line: if <span class="arithmatex">\(L(v_1)=L(v_2)\)</span>, then <span class="arithmatex">\(L(v_1-v_2)=\vec{0}_W\)</span>, so <span class="arithmatex">\(v_1-v_2\)</span> lies in the kernel, which contains only zero, hence <span class="arithmatex">\(v_1=v_2\)</span>. Necessity is even more direct: injectivity together with <span class="arithmatex">\(L(\vec{0}_V)=\vec{0}_W\)</span> means the zero vector is the only vector mapped to zero.</p>
+<p>This equivalence converts a statement about sets into a statement about equations — "the equation <span class="arithmatex">\(L(v)=\vec{0}_W\)</span> has only the trivial solution" — which is far cheaper to check in practice. It also tells us that a linear map with trivial kernel is invertible on its image, and that the inverse is again linear. Surjectivity has no comparably simple kernel test; usually one compares <span class="arithmatex">\(\dim W\)</span> with <span class="arithmatex">\(\dim L(V)\)</span>.</p>
+<h2 id="examples">Examples<a class="headerlink" href="#examples" title="Permanent link"></a></h2>
+<p>Let <span class="arithmatex">\(L:\mathbb{R}^3\to\mathbb{R}^3\)</span> be the projection onto the <span class="arithmatex">\(xy\)</span>-plane, <span class="arithmatex">\(L(x,y,z)=(x,y,0)\)</span>. The kernel is the whole vertical <span class="arithmatex">\(z\)</span>-axis, <span class="arithmatex">\(\operatorname{ker}(L)=\{(0,0,z)\}\)</span>, of dimension 1; the range is the entire <span class="arithmatex">\(xy\)</span>-plane, of dimension 2. A nontrivial kernel means <span class="arithmatex">\(L\)</span> is not injective — <span class="arithmatex">\((1,2,0)\)</span> and <span class="arithmatex">\((1,2,7)\)</span> share an image. The range is not all of <span class="arithmatex">\(\mathbb{R}^3\)</span>, so <span class="arithmatex">\(L\)</span> is not surjective either. Note that <span class="arithmatex">\(1+2=3\)</span> equals the dimension of the domain; this is no accident.</p>
+<p>Next consider <span class="arithmatex">\(T:\mathbb{R}^2\to\mathbb{R}^2\)</span> with <span class="arithmatex">\(T(x,y)=(x+y,\ 2x+2y)\)</span>. Solving <span class="arithmatex">\(T(x,y)=(0,0)\)</span> gives <span class="arithmatex">\(x+y=0\)</span>, so the kernel is <span class="arithmatex">\(\operatorname{span}\{(1,-1)\}\)</span>, nontrivial, and <span class="arithmatex">\(T\)</span> is not injective. In fact the two columns are proportional, so the image is just the line <span class="arithmatex">\(\operatorname{span}\{(1,2)\}\)</span> of dimension 1, and <span class="arithmatex">\(T\)</span> is not surjective either.</p>
+<h2 id="related">Related<a class="headerlink" href="#related" title="Permanent link"></a></h2>
+<ul>
+<li><a href="linear-transformations.html">Linear Transformations: Definition and Properties</a></li>
+<li><a href="../spaces/nullspace-and-columnspace.html">Null Space, Column Space, and Finding Bases</a></li>
+<li><a href="../spaces/rank-nullity.html">Rank and Nullity</a></li>
+</ul>
 
 
 

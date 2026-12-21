@@ -3976,7 +3976,7 @@
   <span class="md-ellipsis">
     
   
-    内积公理、范数与 Cauchy-Schwarz 不等式
+    内积公理、范数与 Cauchy–Schwarz 不等式
   
 
     
@@ -4088,7 +4088,40 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
+        定义
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        要点与性质
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
       
     </span>
   </a>
@@ -4176,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt 正交化
+    Gram–Schmidt 正交化
   
 
     
@@ -4690,7 +4723,40 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
+        定义
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        要点与性质
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
       
     </span>
   </a>
@@ -4720,14 +4786,37 @@
 对应讲义：第 20 章 §5<br />
 原始讲义：<a href="../assets/files/Lecture%20Notes/chapter%2020.pdf">第 20 章 PDF</a></p>
 </blockquote>
-<p>正交矩阵的定义、Q<sup>{-1}=Q</sup>T，以及保持内积与范数。</p>
-<h2 id="_2">定义与定理<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
-<p><strong>Def:</strong> If <span class="arithmatex">\(\{u_1 \ldots u_n\}\)</span> is an orthonormal basis of <span class="arithmatex">\(\mathbb{R}^n\)</span>, then <span class="arithmatex">\(Q = [u_1 \ldots u_n] \in \mathbb{R}^{n \times n}\)</span> is an "orthogonal matrix".</p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(Q\)</span> is orthogonal matrix <span class="arithmatex">\(\iff Q^{-1} = Q^{T}\)</span>.</p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(\langle Qx, Qy \rangle = \langle x, y \rangle\)</span>, <span class="arithmatex">\(\forall x, y \in \mathbb{R}^n\)</span>.</p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(\lVert Qx \rVert = \lVert x \rVert\)</span>, <span class="arithmatex">\(\forall x \in \mathbb{R}^n\)</span>.</p>
-<p><span class="pgmark">p. 6</span></p>
-<p>[blank page]</p>
+<p>正交矩阵是把标准正交基按列堆起来得到的方阵。它等价于「保持内积」的矩阵，因此代表旋转与反射。</p>
+<h2 id="_2">定义<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
+<p>若 <span class="arithmatex">\(\{u_1,\dots,u_n\}\)</span> 是 <span class="arithmatex">\(\mathbb{R}^n\)</span> 的标准正交基，令</p>
+<div class="arithmatex">\[Q=[\,u_1\ \cdots\ u_n\,]\in\mathbb{R}^{n\times n},\]</div>
+<p>则称 <span class="arithmatex">\(Q\)</span> 为<strong>正交矩阵</strong>。</p>
+<p>注意「正交矩阵」这个名字略有误导：矩阵的列彼此正交，矩阵本身并不是「正交于某物」。</p>
+<h2 id="_3">要点与性质<a class="headerlink" href="#_3" title="Permanent link"></a></h2>
+<p><strong>判据：<span class="arithmatex">\(Q^{-1}=Q^T\)</span>。</strong> 由定义，<span class="arithmatex">\(Q^TQ\)</span> 的第 <span class="arithmatex">\((i,j)\)</span> 元是 <span class="arithmatex">\(\langle u_i,u_j\rangle=\delta_{ij}\)</span>，故</p>
+<div class="arithmatex">\[Q^TQ=I ,\]</div>
+<p>即 <span class="arithmatex">\(Q^{-1}=Q^T\)</span>。反过来，若 <span class="arithmatex">\(Q^TQ=I\)</span>，则各列标准正交，是 <span class="arithmatex">\(\mathbb{R}^n\)</span> 的基，所以 <span class="arithmatex">\(Q\)</span> 正交。这条判据把正交性变成一个只需一次矩阵乘法的检验。</p>
+<p><strong>从 <span class="arithmatex">\(Q^TQ=I\)</span> 到 <span class="arithmatex">\(QQ^T=I\)</span>。</strong> 方阵左逆即右逆，所以正交矩阵的<strong>行</strong>也标准正交。这一点常被忽略：<span class="arithmatex">\(Q\)</span> 正交等价于 <span class="arithmatex">\(Q^T\)</span> 正交。</p>
+<p><strong>保持内积。</strong> 对任意 <span class="arithmatex">\(x,y\)</span>：</p>
+<div class="arithmatex">\[\langle Qx,Qy\rangle=(Qx)^T(Qy)=x^TQ^TQy=x^Ty=\langle x,y\rangle .\]</div>
+<p>特别地取 <span class="arithmatex">\(x=y\)</span> 得 <span class="arithmatex">\(\lVert Qx\rVert=\lVert x\rVert\)</span>：长度不变。几何上，正交变换就是刚体运动——旋转、反射，以及它们的复合。</p>
+<p><strong>保持夹角，因此保持正交补、投影与最小二乘的几何。</strong> 因为内积不变，<span class="arithmatex">\(x\perp y\iff Qx\perp Qy\)</span>，正交补映射到正交补。这也是为什么 QR 分解中的 <span class="arithmatex">\(Q\)</span> 能让最小二乘问题「不改变残差长度」。</p>
+<p><strong>行列式为 <span class="arithmatex">\(\pm1\)</span>。</strong> 由 <span class="arithmatex">\(Q^TQ=I\)</span> 取行列式：<span class="arithmatex">\((\det Q)^2=1\)</span>，故 <span class="arithmatex">\(\det Q=\pm1\)</span>。<span class="arithmatex">\(\det Q=1\)</span> 对应旋转（保持定向），<span class="arithmatex">\(\det Q=-1\)</span> 对应含反射的变换（翻转定向）。</p>
+<p><strong>行列标准正交带来方便的坐标公式。</strong> 若 <span class="arithmatex">\(Q\)</span> 的列为标准正交基，则 <span class="arithmatex">\([x]_Q=Q^Tx\)</span>，无需解方程。</p>
+<h2 id="_4">例子<a class="headerlink" href="#_4" title="Permanent link"></a></h2>
+<div class="arithmatex">\[Q=\frac{1}{\sqrt2}\begin{bmatrix}1&amp;-1\\ 1&amp;1\end{bmatrix}\]</div>
+<p>是 <span class="arithmatex">\(2\times2\)</span> 的旋转 <span class="arithmatex">\(45^\circ\)</span>。检验：</p>
+<div class="arithmatex">\[Q^TQ=\frac12\begin{bmatrix}1&amp;1\\ -1&amp;1\end{bmatrix}\begin{bmatrix}1&amp;-1\\ 1&amp;1\end{bmatrix}=\frac12\begin{bmatrix}2&amp;0\\ 0&amp;2\end{bmatrix}=I .\]</div>
+<p><span class="arithmatex">\(\det Q=\frac12(1\cdot1-(-1)\cdot1)=1\)</span>，确实是旋转。作用在 <span class="arithmatex">\(x=(1,0)^T\)</span> 上得 <span class="arithmatex">\(Qx=\frac{1}{\sqrt2}(1,1)^T\)</span>，长度仍为 <span class="arithmatex">\(1\)</span>，方向转了 <span class="arithmatex">\(45^\circ\)</span>。</p>
+<p>再看</p>
+<div class="arithmatex">\[P=\begin{bmatrix}1&amp;0\\ 0&amp;-1\end{bmatrix},\]</div>
+<p>列 <span class="arithmatex">\((1,0)^T,(0,-1)^T\)</span> 标准正交，<span class="arithmatex">\(\det P=-1\)</span>，它关于 <span class="arithmatex">\(x\)</span> 轴作反射。两个例子说明 <span class="arithmatex">\(|\det Q|=1\)</span> 还不够刻画「旋转」：符号才区分旋转与反射。</p>
+<h2 id="_5">相关<a class="headerlink" href="#_5" title="Permanent link"></a></h2>
+<ul>
+<li><a href="orthonormal-sets-and-bases.html">正交集、标准正交集与标准正交基</a></li>
+<li><a href="gram-schmidt.html">Gram–Schmidt 正交化</a></li>
+<li><a href="qr-decomposition.html">QR 分解与窄 QR 分解</a></li>
+</ul>
 
 
 

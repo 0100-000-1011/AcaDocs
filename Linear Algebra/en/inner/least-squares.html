@@ -3915,10 +3915,43 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
+        Definitions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Points and Properties
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
       
     </span>
   </a>
@@ -4034,7 +4067,7 @@
   <span class="md-ellipsis">
     
   
-    Inner Product Axioms, Norms, and Cauchy-Schwarz
+    Inner Product Axioms, Norms, and Cauchy–Schwarz
   
 
     
@@ -4176,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt Process
+    Gram–Schmidt Process
   
 
     
@@ -4687,10 +4720,43 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
+        Definitions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Points and Properties
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
       
     </span>
   </a>
@@ -4720,22 +4786,42 @@
 Lecture notes: Chapter 19 §2<br />
 Original PDFs: <a href="../assets/files/Lecture%20Notes/chapter%2019.pdf">Chapter 19 PDF</a></p>
 </blockquote>
-<p>Residuals, least-squares solutions, orthogonality conditions, and the normal equations A<sup>TAx=A</sup>Tb.</p>
-<h2 id="definitions-and-theorems">Definitions and Theorems<a class="headerlink" href="#definitions-and-theorems" title="Permanent link"></a></h2>
-<p><strong>Def:</strong> For <span class="arithmatex">\(Ax = b\)</span>, if use approximate sol <span class="arithmatex">\(\hat{x}\)</span>, then <span class="arithmatex">\(r(\hat{x}) = b - A\hat{x}\)</span> is "residual".</p>
-<p><strong>Def:</strong> The best approximate sol <span class="arithmatex">\(\hat{x}\)</span> minimizes <span class="arithmatex">\(\lVert r(\hat{x}) \rVert\)</span>, such <span class="arithmatex">\(\hat{x}\)</span> is "least squares (LS) solution".</p>
-<p><strong>Thm:</strong> If <span class="arithmatex">\(r(x^*) = b - Ax^*\)</span> is orthogonal to <span class="arithmatex">\(\operatorname{Col}(A)\)</span>, i.e., when <span class="arithmatex">\(r(x^*) \perp y\)</span>, <span class="arithmatex">\(\forall y \in \operatorname{Col}(A)\)</span>, then <span class="arithmatex">\(\lVert r(x^*) \rVert \le \lVert r(\hat{x}) \rVert\)</span>, <span class="arithmatex">\(\forall \hat{x}\)</span>.</p>
-<p><span class="pgmark">p. 3</span></p>
-<p><strong>Thm:</strong> There's a unique <span class="arithmatex">\(Ax^*\)</span> with <span class="arithmatex">\(r(x^*) \perp y\)</span>, <span class="arithmatex">\(\forall y \in \operatorname{Col}(A)\)</span>.</p>
-<p><strong>Note:</strong> [diagram]</p>
-<p><strong>Thm:</strong> LS sol <span class="arithmatex">\(x^*\)</span> is obtained by solving <span class="arithmatex">\(A^{T}Ax = A^{T}b\)</span>, which is called "normal eq."</p>
-<p><span class="pgmark">p. 4</span></p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(A^{T}Ax = A^{T}b\)</span> must be consistent.</p>
-<p><strong>Note:</strong> ① <span class="arithmatex">\(Ax^*\)</span> is unique; but <span class="arithmatex">\(x^*\)</span> may not be unique. ② <span class="arithmatex">\(A^{T}Ax = A^{T}b\)</span> may have multiple sol.</p>
-<p><strong>Thm:</strong> If <span class="arithmatex">\(\operatorname{rank}(A) = n\)</span> when <span class="arithmatex">\(A \in \mathbb{R}^{m \times n}\)</span>, <span class="arithmatex">\(b \in \mathbb{R}^m\)</span>. then <span class="arithmatex">\(x^*\)</span> is unique. If <span class="arithmatex">\(\operatorname{rank}(A) &lt; n\)</span>, then <span class="arithmatex">\(x^*\)</span> is nonunique.</p>
-<p><strong>Thm:</strong> If <span class="arithmatex">\(\operatorname{rank}(A) = n\)</span>, then <span class="arithmatex">\(Ax^* = Pb\)</span>, where <span class="arithmatex">\(P = A(A^{T}A)^{-1}A^{T}\)</span> is "projection matrix".</p>
-<p><strong>Note:</strong> <span class="arithmatex">\(P^k = P\)</span>, <span class="arithmatex">\(k = 1, 2, \ldots\)</span></p>
-<p><span class="pgmark">p. 5</span></p>
+<p><span class="arithmatex">\(Ax=b\)</span> need not have a solution. Least squares answers the follow-up question: when there is none, which <span class="arithmatex">\(x\)</span> makes <span class="arithmatex">\(b-Ax\)</span> as small as possible? The answer is delivered by a remarkably simple equation, the normal equation <span class="arithmatex">\(A^TAx=A^Tb\)</span>.</p>
+<h2 id="definitions">Definitions<a class="headerlink" href="#definitions" title="Permanent link"></a></h2>
+<p>For <span class="arithmatex">\(Ax=b\)</span> and an approximate solution <span class="arithmatex">\(\hat x\)</span>,</p>
+<div class="arithmatex">\[r(\hat x)=b-A\hat x\]</div>
+<p>is the <strong>residual</strong>. A vector <span class="arithmatex">\(\hat x\)</span> minimising <span class="arithmatex">\(\lVert r(\hat x)\rVert\)</span> is a <strong>least-squares (LS) solution</strong>.</p>
+<h2 id="key-points-and-properties">Key Points and Properties<a class="headerlink" href="#key-points-and-properties" title="Permanent link"></a></h2>
+<p><strong>Orthogonality characterises the minimum.</strong> If <span class="arithmatex">\(x^*\)</span> satisfies</p>
+<div class="arithmatex">\[r(x^*)\perp \operatorname{col}(A),\]</div>
+<p>i.e. <span class="arithmatex">\(r(x^*)\perp y\)</span> for every <span class="arithmatex">\(y\in\operatorname{col}(A)\)</span>, then <span class="arithmatex">\(\lVert r(x^*)\rVert\le\lVert r(\hat x)\rVert\)</span> for every <span class="arithmatex">\(\hat x\)</span>. Geometrically, the closest point of <span class="arithmatex">\(\operatorname{col}(A)\)</span> to <span class="arithmatex">\(b\)</span> is the orthogonal projection of <span class="arithmatex">\(b\)</span> onto it, and "closest" is exactly characterised by a perpendicular residual.</p>
+<p><strong>The fitted vector is unique.</strong> A vector <span class="arithmatex">\(Ax^*\)</span> satisfying that orthogonality condition exists and is unique. What is unique is the <strong>fitted vector</strong> <span class="arithmatex">\(Ax^*\)</span>, not <span class="arithmatex">\(x^*\)</span> itself: different <span class="arithmatex">\(x\)</span> may produce the same <span class="arithmatex">\(Ax\)</span>.</p>
+<p><strong>Normal equation.</strong> LS solutions are exactly the solutions of</p>
+<div class="arithmatex">\[A^TAx=A^Tb,\]</div>
+<p>called the <strong>normal equation</strong>. The derivation is one line: <span class="arithmatex">\(r\perp\operatorname{col}(A)\)</span> means <span class="arithmatex">\(A^T(b-Ax)=0\)</span>, that is <span class="arithmatex">\(A^Tb=A^TAx\)</span>.</p>
+<p><strong>The normal equation is always solvable.</strong> <span class="arithmatex">\(A^TAx=A^Tb\)</span> is consistent for every <span class="arithmatex">\(b\)</span>, because <span class="arithmatex">\(\operatorname{col}(A^TA)=\operatorname{col}(A^T)\)</span> and <span class="arithmatex">\(A^Tb\)</span> trivially lies in <span class="arithmatex">\(\operatorname{col}(A^T)\)</span>.</p>
+<p><strong>Uniqueness depends on rank.</strong> Let <span class="arithmatex">\(A\in\mathbb{R}^{m\times n}\)</span>:</p>
+<ul>
+<li>If <span class="arithmatex">\(\operatorname{rank}(A)=n\)</span> (full column rank), then <span class="arithmatex">\(A^TA\)</span> is invertible, <span class="arithmatex">\(x^*\)</span> is unique, and
+  $<span class="arithmatex">\(x^*=(A^TA)^{-1}A^Tb;\)</span>$</li>
+<li>If <span class="arithmatex">\(\operatorname{rank}(A)&lt;n\)</span>, then <span class="arithmatex">\(x^*\)</span> is not unique, though every solution yields the same <span class="arithmatex">\(Ax^*\)</span>.</li>
+</ul>
+<p><strong>Projection matrix.</strong> In the full-column-rank case the fitted vector is</p>
+<div class="arithmatex">\[Ax^*=Pb,\qquad P=A(A^TA)^{-1}A^T .\]</div>
+<p><span class="arithmatex">\(P\)</span> projects <span class="arithmatex">\(\mathbb{R}^m\)</span> onto <span class="arithmatex">\(\operatorname{col}(A)\)</span>; it is idempotent (<span class="arithmatex">\(P^k=P\)</span>) and symmetric (<span class="arithmatex">\(P^T=P\)</span>). Idempotence says projecting twice is the same as projecting once, which is precisely the defining property of a projection.</p>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link"></a></h2>
+<p>Let</p>
+<div class="arithmatex">\[A=\begin{bmatrix}1\\1\\1\end{bmatrix},\qquad b=\begin{bmatrix}1\\2\\4\end{bmatrix}.\]</div>
+<p>This fits three observations by a single constant <span class="arithmatex">\(\hat x\)</span>. The normal equation reads</p>
+<div class="arithmatex">\[A^TA=3,\qquad A^Tb=7 \Rightarrow 3x=7 \Rightarrow x^*=\frac73 .\]</div>
+<p>The fitted values are <span class="arithmatex">\(Ax^*=(7/3,7/3,7/3)^T\)</span> and the residual is <span class="arithmatex">\((-4/3,-1/3,5/3)^T\)</span>. Check orthogonality: <span class="arithmatex">\(A^Tr=-\frac43-\frac13+\frac53=0\)</span>, as required.</p>
+<p>For a rank-deficient case, replace <span class="arithmatex">\(A\)</span> by <span class="arithmatex">\(\begin{bmatrix}1&amp;1\\1&amp;1\\1&amp;1\end{bmatrix}\)</span> with two identical columns. Then <span class="arithmatex">\(A^TA=\begin{bmatrix}3&amp;3\\3&amp;3\end{bmatrix}\)</span> is singular and the normal equation only says <span class="arithmatex">\(x_1+x_2=7/3\)</span>: the solution set is a whole line, yet <span class="arithmatex">\(Ax^*=(7/3,7/3,7/3)^T\)</span> is unchanged.</p>
+<h2 id="related">Related<a class="headerlink" href="#related" title="Permanent link"></a></h2>
+<ul>
+<li><a href="least-squares-fitting.html">Least-Squares Linear Fitting</a></li>
+<li><a href="dot-product-and-orthogonality.html">Dot Product, Norms, and Orthogonal Projection</a></li>
+<li><a href="qr-decomposition.html">QR and Narrow QR Decomposition</a></li>
+</ul>
 
 
 

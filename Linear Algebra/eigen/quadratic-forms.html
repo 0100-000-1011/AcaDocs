@@ -3969,7 +3969,7 @@
   <span class="md-ellipsis">
     
   
-    内积公理、范数与 Cauchy-Schwarz 不等式
+    内积公理、范数与 Cauchy–Schwarz 不等式
   
 
     
@@ -4111,7 +4111,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt 正交化
+    Gram–Schmidt 正交化
   
 
     
@@ -4601,7 +4601,40 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
+        定义
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        要点与性质
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
       
     </span>
   </a>
@@ -4690,7 +4723,40 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
+        定义
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        要点与性质
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
       
     </span>
   </a>
@@ -4720,10 +4786,42 @@
 对应讲义：第 24 章 §1<br />
 原始讲义：<a href="../assets/files/Lecture%20Notes/chapter%2024.pdf">第 24 章 PDF</a></p>
 </blockquote>
-<p>二次型的定义及其对称矩阵表示。</p>
-<h2 id="_2">定义与定理<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
-<p><strong>Def:</strong> For <span class="arithmatex">\(x_1, \cdots, x_n \in \mathbb{R}\)</span>, <span class="arithmatex">\(f(x_1, \cdots, x_n) = \sum_{i=1}^{n}\sum_{j=1}^{n} c_{ij}x_ix_j\)</span> (with <span class="arithmatex">\(c_{ij} \in \mathbb{R}\)</span>) is a "quadratic form".</p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(f(x_1, \cdots, x_n) = \sum_{i=1}^{n}\sum_{j=1}^{n} c_{ij}x_ix_j\)</span> can be rewritten as <span class="arithmatex">\(f(x) = x^T A x\)</span>, where <span class="arithmatex">\(x = \begin{bmatrix}x_1\\ \vdots\\ x_n\end{bmatrix}\)</span> and <span class="arithmatex">\(A\)</span> is symmetric; take <span class="arithmatex">\(a_{ij} = a_{ji} = \frac{1}{2}(c_{ij} + c_{ji})\)</span>.</p>
+<p>二次型是「只含二次项」的多项式函数。它在优化、几何（二次曲线分类）、统计（二次损失）里反复出现。核心事实只有一条：每个二次型都可以写成 <span class="arithmatex">\(x^TAx\)</span>，且 <span class="arithmatex">\(A\)</span> 能取成对称的。</p>
+<h2 id="_2">定义<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
+<p>设 <span class="arithmatex">\(x_1,\dots,x_n\in\mathbb{R}\)</span>，形如</p>
+<div class="arithmatex">\[f(x_1,\dots,x_n)=\sum_{i=1}^{n}\sum_{j=1}^{n}c_{ij}x_ix_j,\qquad c_{ij}\in\mathbb{R}\]</div>
+<p>的函数称为<strong>二次型</strong>。它每一项都是某个 <span class="arithmatex">\(x_ix_j\)</span> 的常数倍，没有一次项也没有常数项。</p>
+<p>任给二次型，都可以写成矩阵形式</p>
+<div class="arithmatex">\[f(x)=x^TAx,\qquad x=\begin{bmatrix}x_1\\ \vdots\\ x_n\end{bmatrix},\]</div>
+<p>只要取</p>
+<div class="arithmatex">\[a_{ij}=a_{ji}=\frac{1}{2}(c_{ij}+c_{ji}).\]</div>
+<p>这样的 <span class="arithmatex">\(A\)</span> 是<strong>对称矩阵</strong>，称为该二次型的（对称）矩阵。</p>
+<h2 id="_3">要点与性质<a class="headerlink" href="#_3" title="Permanent link"></a></h2>
+<p><strong>为什么可以强制对称。</strong> <span class="arithmatex">\(x^TAx\)</span> 只依赖 <span class="arithmatex">\(A\)</span> 的对称部分。事实上把 <span class="arithmatex">\(A\)</span> 拆成 <span class="arithmatex">\(A=\frac{A+A^T}{2}+\frac{A-A^T}{2}\)</span>，对任何 <span class="arithmatex">\(x\)</span>，</p>
+<div class="arithmatex">\[x^T\frac{A-A^T}{2}x=\frac{1}{2}\big(x^TAx-x^TA^Tx\big)=\frac{1}{2}\big(x^TAx-x^TAx\big)=0,\]</div>
+<p>因为 <span class="arithmatex">\(x^TAx\)</span> 是标量、等于自己的转置。所以反对称部分对二次型的值毫无贡献。这就是定义里那个 <span class="arithmatex">\(\frac12(c_{ij}+c_{ji})\)</span> 的来源：把 <span class="arithmatex">\(c_{ij}\)</span> 与 <span class="arithmatex">\(c_{ji}\)</span> 平均，二者对 <span class="arithmatex">\(x_ix_j\)</span> 的系数贡献正好合成原来的和。</p>
+<p><strong>交叉项系数要除以 2。</strong> 这是最常见的出错点。以 <span class="arithmatex">\(f=2x_1x_2\)</span> 为例，它在定义式中对应 <span class="arithmatex">\(c_{12}=c_{21}=1\)</span>。于是</p>
+<div class="arithmatex">\[a_{12}=a_{21}=\frac12(1+1)=1,\qquad A=\begin{bmatrix}0&amp;1\\ 1&amp;0\end{bmatrix},\]</div>
+<p>而不是 <span class="arithmatex">\(\begin{bmatrix}0&amp;2\\ 2&amp;0\end{bmatrix}\)</span>。原因是 <span class="arithmatex">\(x^TAx\)</span> 展开时 <span class="arithmatex">\(a_{12}x_1x_2\)</span> 与 <span class="arithmatex">\(a_{21}x_2x_1\)</span> 各出现一次，合计 <span class="arithmatex">\(2a_{12}x_1x_2\)</span>，所以系数被「算了两次」。检验的办法永远是回到 <span class="arithmatex">\(x^TAx\)</span> 的展开式逐项核对，别凭记忆套公式。</p>
+<p><strong>对称性让谱定理可用，这是全部威力的来源。</strong> 因为 <span class="arithmatex">\(A\)</span> 对称，存在正交 <span class="arithmatex">\(Q\)</span> 与对角 <span class="arithmatex">\(D\)</span> 使 <span class="arithmatex">\(A=QDQ^T\)</span>。作变量替换 <span class="arithmatex">\(x=Qy\)</span>（正交变换，长度不变），则</p>
+<div class="arithmatex">\[f=x^TAx=y^TQ^TAQy=y^TDy=\lambda_1y_1^2+\cdots+\lambda_ny_n^2 .\]</div>
+<p>于是每个二次型都能通过一次旋转变成「平方和」——没有交叉项。这正是二次曲线/二次曲面分类的做法：看 <span class="arithmatex">\(\lambda_i\)</span> 的符号。</p>
+<p><strong>标准形与惯性。</strong> 上式里的 <span class="arithmatex">\(\lambda_i\)</span> 就是 <span class="arithmatex">\(A\)</span> 的特征值，因此正项个数 = 正特征值个数，负项个数 = 负特征值个数。这些个数（在非零项中）不随正交变换改变，称为二次型的<strong>惯性指数</strong>（Sylvester 惯性定律）。</p>
+<p><strong>二次型的值域由特征值夹住。</strong> 由 <span class="arithmatex">\(f(x)=\sum\lambda_iy_i^2\)</span> 与 <span class="arithmatex">\(\lVert y\rVert=\lVert x\rVert\)</span> 得</p>
+<div class="arithmatex">\[\lambda_{\min}\lVert x\rVert^2\le f(x)\le\lambda_{\max}\lVert x\rVert^2 .\]</div>
+<p>这是 Rayleigh 商估计，也是正定性的定量版本。</p>
+<h2 id="_4">例子<a class="headerlink" href="#_4" title="Permanent link"></a></h2>
+<p>取 <span class="arithmatex">\(f(x_1,x_2)=3x_1^2+4x_1x_2+x_2^2\)</span>。这里 <span class="arithmatex">\(c_{11}=3\)</span>，<span class="arithmatex">\(c_{22}=1\)</span>，<span class="arithmatex">\(c_{12}=c_{21}=2\)</span>，故</p>
+<div class="arithmatex">\[A=\begin{bmatrix}3&amp;2\\ 2&amp;1\end{bmatrix}.\]</div>
+<p>验算：<span class="arithmatex">\(x^TAx=3x_1^2+2x_1x_2+2x_2x_1+x_2^2=3x_1^2+4x_1x_2+x_2^2\)</span>，正确。</p>
+<p>求 <span class="arithmatex">\(A\)</span> 的特征值：<span class="arithmatex">\(p_A(\lambda)=(3-\lambda)(1-\lambda)-4=\lambda^2-4\lambda-1\)</span>，根为 <span class="arithmatex">\(\lambda=2\pm\sqrt5\)</span>，一正一负，故该二次型<strong>不定</strong>。取正根对应特征向量：由 <span class="arithmatex">\(2x_1-(1+\sqrt5)x_2=0\)</span> 得 <span class="arithmatex">\(x=(1+\sqrt5,\,2)^T\)</span>。沿这个方向 <span class="arithmatex">\(f\)</span> 增长，沿另一特征方向下降，所以原点是个鞍点。</p>
+<p>再取一个可手算的例子：<span class="arithmatex">\(g(x_1,x_2)=x_1^2+2x_1x_2+x_2^2\)</span>。<span class="arithmatex">\(A=\begin{bmatrix}1&amp;1\\ 1&amp;1\end{bmatrix}\)</span>，特征值 <span class="arithmatex">\(2,0\)</span>，于是 <span class="arithmatex">\(g=2y_1^2\)</span>——它其实只是 <span class="arithmatex">\((x_1+x_2)^2\)</span> 的另一种写法。验证：<span class="arithmatex">\(x^TAx=x_1^2+2x_1x_2+x_2^2\)</span>，确实是完全平方。这个例子说明二次型可能「退化」（有零特征值），此时它的图像是一条抛物柱面而非椭圆或双曲。</p>
+<h2 id="_5">相关<a class="headerlink" href="#_5" title="Permanent link"></a></h2>
+<ul>
+<li><a href="schur-and-spectral-theorem.html">Schur 分解与对称矩阵谱定理</a></li>
+<li><a href="positive-definite-matrices.html">正定矩阵与主子矩阵判别</a></li>
+<li><a href="../inner/inner-product-spaces.html">内积公理、范数与 Cauchy–Schwarz 不等式</a></li>
+</ul>
 
 
 

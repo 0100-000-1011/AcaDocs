@@ -3976,7 +3976,7 @@
   <span class="md-ellipsis">
     
   
-    Inner Product Axioms, Norms, and Cauchy-Schwarz
+    Inner Product Axioms, Norms, and Cauchy–Schwarz
   
 
     
@@ -4085,10 +4085,43 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definition" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
+        Definition
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Points and Properties
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
       
     </span>
   </a>
@@ -4176,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt Process
+    Gram–Schmidt Process
   
 
     
@@ -4687,10 +4720,43 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definition" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
+        Definition
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Points and Properties
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
       
     </span>
   </a>
@@ -4720,14 +4786,37 @@
 Lecture notes: Chapter 20 §5<br />
 Original PDFs: <a href="../assets/files/Lecture%20Notes/chapter%2020.pdf">Chapter 20 PDF</a></p>
 </blockquote>
-<p>Orthogonal matrices, Q<sup>{-1}=Q</sup>T, and preservation of inner products and norms.</p>
-<h2 id="definitions-and-theorems">Definitions and Theorems<a class="headerlink" href="#definitions-and-theorems" title="Permanent link"></a></h2>
-<p><strong>Def:</strong> If <span class="arithmatex">\(\{u_1 \ldots u_n\}\)</span> is an orthonormal basis of <span class="arithmatex">\(\mathbb{R}^n\)</span>, then <span class="arithmatex">\(Q = [u_1 \ldots u_n] \in \mathbb{R}^{n \times n}\)</span> is an "orthogonal matrix".</p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(Q\)</span> is orthogonal matrix <span class="arithmatex">\(\iff Q^{-1} = Q^{T}\)</span>.</p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(\langle Qx, Qy \rangle = \langle x, y \rangle\)</span>, <span class="arithmatex">\(\forall x, y \in \mathbb{R}^n\)</span>.</p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(\lVert Qx \rVert = \lVert x \rVert\)</span>, <span class="arithmatex">\(\forall x \in \mathbb{R}^n\)</span>.</p>
-<p><span class="pgmark">p. 6</span></p>
-<p>[blank page]</p>
+<p>An orthogonal matrix is what you get by stacking an orthonormal basis of <span class="arithmatex">\(\mathbb{R}^n\)</span> into the columns of a square matrix. It is equivalent to a matrix that preserves inner products, and therefore represents rotations and reflections.</p>
+<h2 id="definition">Definition<a class="headerlink" href="#definition" title="Permanent link"></a></h2>
+<p>If <span class="arithmatex">\(\{u_1,\dots,u_n\}\)</span> is an orthonormal basis of <span class="arithmatex">\(\mathbb{R}^n\)</span>, set</p>
+<div class="arithmatex">\[Q=[\,u_1\ \cdots\ u_n\,]\in\mathbb{R}^{n\times n}.\]</div>
+<p>Then <span class="arithmatex">\(Q\)</span> is an <strong>orthogonal matrix</strong>.</p>
+<p>The name is slightly misleading: the columns of the matrix are mutually orthogonal, not the matrix itself.</p>
+<h2 id="key-points-and-properties">Key Points and Properties<a class="headerlink" href="#key-points-and-properties" title="Permanent link"></a></h2>
+<p><strong>Criterion: <span class="arithmatex">\(Q^{-1}=Q^T\)</span>.</strong> By definition the <span class="arithmatex">\((i,j)\)</span> entry of <span class="arithmatex">\(Q^TQ\)</span> is <span class="arithmatex">\(\langle u_i,u_j\rangle=\delta_{ij}\)</span>, so</p>
+<div class="arithmatex">\[Q^TQ=I ,\]</div>
+<p>i.e. <span class="arithmatex">\(Q^{-1}=Q^T\)</span>. Conversely, if <span class="arithmatex">\(Q^TQ=I\)</span> then the columns are orthonormal, hence a basis, so <span class="arithmatex">\(Q\)</span> is orthogonal. The criterion turns orthogonality into a single matrix multiplication.</p>
+<p><strong>From <span class="arithmatex">\(Q^TQ=I\)</span> to <span class="arithmatex">\(QQ^T=I\)</span>.</strong> For square matrices a left inverse is a right inverse, so the <strong>rows</strong> of an orthogonal matrix are orthonormal too. This is easy to forget: <span class="arithmatex">\(Q\)</span> is orthogonal exactly when <span class="arithmatex">\(Q^T\)</span> is.</p>
+<p><strong>Inner products are preserved.</strong> For any <span class="arithmatex">\(x,y\)</span>,</p>
+<div class="arithmatex">\[\langle Qx,Qy\rangle=(Qx)^T(Qy)=x^TQ^TQy=x^Ty=\langle x,y\rangle .\]</div>
+<p>Taking <span class="arithmatex">\(x=y\)</span> gives <span class="arithmatex">\(\lVert Qx\rVert=\lVert x\rVert\)</span>: lengths are unchanged. Geometrically, an orthogonal map is a rigid motion — a rotation, a reflection, or a composite of those.</p>
+<p><strong>Angles are preserved, hence so are orthogonal complements, projections, and least-squares geometry.</strong> Since the inner product does not change, <span class="arithmatex">\(x\perp y\iff Qx\perp Qy\)</span>, and orthogonal complements map to orthogonal complements. This is why the <span class="arithmatex">\(Q\)</span> in a QR decomposition lets the least-squares problem keep its residual length.</p>
+<p><strong>The determinant is <span class="arithmatex">\(\pm1\)</span>.</strong> Taking determinants in <span class="arithmatex">\(Q^TQ=I\)</span> gives <span class="arithmatex">\((\det Q)^2=1\)</span>, so <span class="arithmatex">\(\det Q=\pm1\)</span>. The value <span class="arithmatex">\(+1\)</span> corresponds to a rotation (orientation preserved) and <span class="arithmatex">\(-1\)</span> to a map containing a reflection (orientation reversed).</p>
+<p><strong>Orthonormal columns give coordinates for free.</strong> If the columns of <span class="arithmatex">\(Q\)</span> form an orthonormal basis, then <span class="arithmatex">\([x]_Q=Q^Tx\)</span>, with no system to solve.</p>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link"></a></h2>
+<div class="arithmatex">\[Q=\frac{1}{\sqrt2}\begin{bmatrix}1&amp;-1\\ 1&amp;1\end{bmatrix}\]</div>
+<p>is the rotation by <span class="arithmatex">\(45^\circ\)</span>. Check:</p>
+<div class="arithmatex">\[Q^TQ=\frac12\begin{bmatrix}1&amp;1\\ -1&amp;1\end{bmatrix}\begin{bmatrix}1&amp;-1\\ 1&amp;1\end{bmatrix}=\frac12\begin{bmatrix}2&amp;0\\ 0&amp;2\end{bmatrix}=I .\]</div>
+<p>And <span class="arithmatex">\(\det Q=\frac12(1\cdot1-(-1)\cdot1)=1\)</span>, consistent with a rotation. Acting on <span class="arithmatex">\(x=(1,0)^T\)</span> it gives <span class="arithmatex">\(Qx=\frac{1}{\sqrt2}(1,1)^T\)</span>, still of length <span class="arithmatex">\(1\)</span> but turned by <span class="arithmatex">\(45^\circ\)</span>.</p>
+<p>Now consider</p>
+<div class="arithmatex">\[P=\begin{bmatrix}1&amp;0\\ 0&amp;-1\end{bmatrix}.\]</div>
+<p>Its columns <span class="arithmatex">\((1,0)^T\)</span> and <span class="arithmatex">\((0,-1)^T\)</span> are orthonormal and <span class="arithmatex">\(\det P=-1\)</span>; it reflects across the <span class="arithmatex">\(x\)</span>-axis. Together the two examples show that <span class="arithmatex">\(\vert\det Q\vert=1\)</span> alone does not capture "rotation" — the sign is what separates rotations from reflections.</p>
+<h2 id="related">Related<a class="headerlink" href="#related" title="Permanent link"></a></h2>
+<ul>
+<li><a href="orthonormal-sets-and-bases.html">Orthogonal Sets, Orthonormal Sets, and Bases</a></li>
+<li><a href="gram-schmidt.html">Gram–Schmidt Process</a></li>
+<li><a href="qr-decomposition.html">QR and Narrow QR Decomposition</a></li>
+</ul>
 
 
 

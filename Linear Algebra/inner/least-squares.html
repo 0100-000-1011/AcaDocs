@@ -3918,7 +3918,40 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
+        定义
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        要点与性质
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
       
     </span>
   </a>
@@ -4034,7 +4067,7 @@
   <span class="md-ellipsis">
     
   
-    内积公理、范数与 Cauchy-Schwarz 不等式
+    内积公理、范数与 Cauchy–Schwarz 不等式
   
 
     
@@ -4176,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt 正交化
+    Gram–Schmidt 正交化
   
 
     
@@ -4690,7 +4723,40 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
+        定义
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        要点与性质
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
       
     </span>
   </a>
@@ -4720,22 +4786,42 @@
 对应讲义：第 19 章 §2<br />
 原始讲义：<a href="../assets/files/Lecture%20Notes/chapter%2019.pdf">第 19 章 PDF</a></p>
 </blockquote>
-<p>残差、最小二乘解、正交条件与正规方程 A<sup>TAx=A</sup>Tb。</p>
-<h2 id="_2">定义与定理<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
-<p><strong>Def:</strong> For <span class="arithmatex">\(Ax = b\)</span>, if use approximate sol <span class="arithmatex">\(\hat{x}\)</span>, then <span class="arithmatex">\(r(\hat{x}) = b - A\hat{x}\)</span> is "residual".</p>
-<p><strong>Def:</strong> The best approximate sol <span class="arithmatex">\(\hat{x}\)</span> minimizes <span class="arithmatex">\(\lVert r(\hat{x}) \rVert\)</span>, such <span class="arithmatex">\(\hat{x}\)</span> is "least squares (LS) solution".</p>
-<p><strong>Thm:</strong> If <span class="arithmatex">\(r(x^*) = b - Ax^*\)</span> is orthogonal to <span class="arithmatex">\(\operatorname{Col}(A)\)</span>, i.e., when <span class="arithmatex">\(r(x^*) \perp y\)</span>, <span class="arithmatex">\(\forall y \in \operatorname{Col}(A)\)</span>, then <span class="arithmatex">\(\lVert r(x^*) \rVert \le \lVert r(\hat{x}) \rVert\)</span>, <span class="arithmatex">\(\forall \hat{x}\)</span>.</p>
-<p><span class="pgmark">p. 3</span></p>
-<p><strong>Thm:</strong> There's a unique <span class="arithmatex">\(Ax^*\)</span> with <span class="arithmatex">\(r(x^*) \perp y\)</span>, <span class="arithmatex">\(\forall y \in \operatorname{Col}(A)\)</span>.</p>
-<p><strong>Note:</strong> [diagram]</p>
-<p><strong>Thm:</strong> LS sol <span class="arithmatex">\(x^*\)</span> is obtained by solving <span class="arithmatex">\(A^{T}Ax = A^{T}b\)</span>, which is called "normal eq."</p>
-<p><span class="pgmark">p. 4</span></p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(A^{T}Ax = A^{T}b\)</span> must be consistent.</p>
-<p><strong>Note:</strong> ① <span class="arithmatex">\(Ax^*\)</span> is unique; but <span class="arithmatex">\(x^*\)</span> may not be unique. ② <span class="arithmatex">\(A^{T}Ax = A^{T}b\)</span> may have multiple sol.</p>
-<p><strong>Thm:</strong> If <span class="arithmatex">\(\operatorname{rank}(A) = n\)</span> when <span class="arithmatex">\(A \in \mathbb{R}^{m \times n}\)</span>, <span class="arithmatex">\(b \in \mathbb{R}^m\)</span>. then <span class="arithmatex">\(x^*\)</span> is unique. If <span class="arithmatex">\(\operatorname{rank}(A) &lt; n\)</span>, then <span class="arithmatex">\(x^*\)</span> is nonunique.</p>
-<p><strong>Thm:</strong> If <span class="arithmatex">\(\operatorname{rank}(A) = n\)</span>, then <span class="arithmatex">\(Ax^* = Pb\)</span>, where <span class="arithmatex">\(P = A(A^{T}A)^{-1}A^{T}\)</span> is "projection matrix".</p>
-<p><strong>Note:</strong> <span class="arithmatex">\(P^k = P\)</span>, <span class="arithmatex">\(k = 1, 2, \ldots\)</span></p>
-<p><span class="pgmark">p. 5</span></p>
+<p><span class="arithmatex">\(Ax=b\)</span> 未必有解。最小二乘处理的是「无解时怎么办」：找一个 <span class="arithmatex">\(x\)</span>，让 <span class="arithmatex">\(b-Ax\)</span> 尽量小。它的解由一条极简的方程给出——正规方程 <span class="arithmatex">\(A^TAx=A^Tb\)</span>。</p>
+<h2 id="_2">定义<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
+<p>对 <span class="arithmatex">\(Ax=b\)</span>，用近似解 <span class="arithmatex">\(\hat x\)</span> 代入后，</p>
+<div class="arithmatex">\[r(\hat x)=b-A\hat x\]</div>
+<p>称为<strong>残差</strong>（residual）。使 <span class="arithmatex">\(\lVert r(\hat x)\rVert\)</span> 取最小的 <span class="arithmatex">\(\hat x\)</span> 称为<strong>最小二乘解</strong>（LS solution）。</p>
+<h2 id="_3">要点与性质<a class="headerlink" href="#_3" title="Permanent link"></a></h2>
+<p><strong>正交条件等价于最小。</strong> 若 <span class="arithmatex">\(x^*\)</span> 满足</p>
+<div class="arithmatex">\[r(x^*)\perp \operatorname{col}(A),\]</div>
+<p>即 <span class="arithmatex">\(r(x^*)\perp y\)</span> 对一切 <span class="arithmatex">\(y\in\operatorname{col}(A)\)</span> 成立，则 <span class="arithmatex">\(\lVert r(x^*)\rVert\le\lVert r(\hat x)\rVert\)</span> 对一切 <span class="arithmatex">\(\hat x\)</span> 成立。几何上，<span class="arithmatex">\(\operatorname{col}(A)\)</span> 中离 <span class="arithmatex">\(b\)</span> 最近的点就是 <span class="arithmatex">\(b\)</span> 在其上的正交投影，而最近点的判定正是「残差垂直于该子空间」。</p>
+<p><strong>投影点唯一。</strong> 满足上述正交条件的 <span class="arithmatex">\(Ax^*\)</span> 存在且唯一。注意唯一的是<strong>拟合向量</strong> <span class="arithmatex">\(Ax^*\)</span>，不是 <span class="arithmatex">\(x^*\)</span> 本身——不同的 <span class="arithmatex">\(x\)</span> 可以给出同一个 <span class="arithmatex">\(Ax\)</span>。</p>
+<p><strong>正规方程。</strong> 最小二乘解由</p>
+<div class="arithmatex">\[A^TAx=A^Tb\]</div>
+<p>给出，这条方程称为<strong>正规方程</strong>（normal equation）。推导一行就够：<span class="arithmatex">\(r\perp\operatorname{col}(A)\)</span> 意味着 <span class="arithmatex">\(A^T(b-Ax)=0\)</span>，即 <span class="arithmatex">\(A^Tb=A^TAx\)</span>。</p>
+<p><strong>正规方程必有解。</strong> <span class="arithmatex">\(A^TAx=A^Tb\)</span> 对任意 <span class="arithmatex">\(b\)</span> 都相容。原因是 <span class="arithmatex">\(\operatorname{col}(A^TA)=\operatorname{col}(A^T)\)</span>，而 <span class="arithmatex">\(A^Tb\)</span> 当然落在 <span class="arithmatex">\(\operatorname{col}(A^T)\)</span> 里。</p>
+<p><strong>唯一性取决于秩。</strong> 设 <span class="arithmatex">\(A\in\mathbb{R}^{m\times n}\)</span>：</p>
+<ul>
+<li>若 <span class="arithmatex">\(\operatorname{rank}(A)=n\)</span>（列满秩），<span class="arithmatex">\(A^TA\)</span> 可逆，<span class="arithmatex">\(x^*\)</span> 唯一，且
+  $<span class="arithmatex">\(x^*=(A^TA)^{-1}A^Tb;\)</span>$</li>
+<li>若 <span class="arithmatex">\(\operatorname{rank}(A)&lt;n\)</span>，<span class="arithmatex">\(x^*\)</span> 不唯一，但所有解给出同一个 <span class="arithmatex">\(Ax^*\)</span>。</li>
+</ul>
+<p><strong>投影矩阵。</strong> 列满秩时，拟合向量为</p>
+<div class="arithmatex">\[Ax^*=Pb,\qquad P=A(A^TA)^{-1}A^T .\]</div>
+<p><span class="arithmatex">\(P\)</span> 把 <span class="arithmatex">\(\mathbb{R}^m\)</span> 投到 <span class="arithmatex">\(\operatorname{col}(A)\)</span> 上，满足 <span class="arithmatex">\(P^k=P\)</span>（幂等），且 <span class="arithmatex">\(P^T=P\)</span>（对称）。幂等的含义是「投两次与投一次一样」，这正是投影的定义性质。</p>
+<h2 id="_4">例子<a class="headerlink" href="#_4" title="Permanent link"></a></h2>
+<p>设</p>
+<div class="arithmatex">\[A=\begin{bmatrix}1\\1\\1\end{bmatrix},\qquad b=\begin{bmatrix}1\\2\\4\end{bmatrix}.\]</div>
+<p>这是用常数 <span class="arithmatex">\(\hat x\)</span> 去拟合三个观测值。正规方程：</p>
+<div class="arithmatex">\[A^TA=3,\qquad A^Tb=7 \Rightarrow 3x=7 \Rightarrow x^*=\frac73 .\]</div>
+<p>拟合值 <span class="arithmatex">\(Ax^*=(7/3,7/3,7/3)^T\)</span>，残差 <span class="arithmatex">\((1-7/3,\,2-7/3,\,4-7/3)^T=(-4/3,-1/3,5/3)^T\)</span>。检验正交性：<span class="arithmatex">\(A^Tr=-\frac43-\frac13+\frac53=0\)</span>，符合。</p>
+<p>再看列不满秩的情形：把 <span class="arithmatex">\(A\)</span> 换成两列相同的 <span class="arithmatex">\(\begin{bmatrix}1&amp;1\\1&amp;1\\1&amp;1\end{bmatrix}\)</span>，<span class="arithmatex">\(A^TA=\begin{bmatrix}3&amp;3\\3&amp;3\end{bmatrix}\)</span> 奇异，正规方程只给出 <span class="arithmatex">\(x_1+x_2=7/3\)</span>，解是一整条直线，但每组的 <span class="arithmatex">\(Ax^*\)</span> 仍是 <span class="arithmatex">\((7/3,7/3,7/3)^T\)</span>。</p>
+<h2 id="_5">相关<a class="headerlink" href="#_5" title="Permanent link"></a></h2>
+<ul>
+<li><a href="least-squares-fitting.html">线性拟合与最小二乘应用</a></li>
+<li><a href="dot-product-and-orthogonality.html">点积、范数与正交投影</a></li>
+<li><a href="qr-decomposition.html">QR 分解与窄 QR 分解</a></li>
+</ul>
 
 
 

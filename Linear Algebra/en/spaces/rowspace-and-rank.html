@@ -2948,41 +2948,46 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Definitions and Theorems">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-121" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Lecture notes § 12.1
+        Definitions
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-123" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lecture notes § 12.3
+        Key Points and Properties
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4062,7 +4067,7 @@
   <span class="md-ellipsis">
     
   
-    Inner Product Axioms, Norms, and Cauchy-Schwarz
+    Inner Product Axioms, Norms, and Cauchy–Schwarz
   
 
     
@@ -4204,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt Process
+    Gram–Schmidt Process
   
 
     
@@ -4715,41 +4720,46 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Definitions and Theorems">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-121" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Lecture notes § 12.1
+        Definitions
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-123" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lecture notes § 12.3
+        Key Points and Properties
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4776,23 +4786,30 @@
 Lecture notes: Chapter 12 §1, §3<br />
 Original PDFs: <a href="../assets/files/Lecture%20Notes/chapter%2012.pdf">Chapter 12 PDF</a></p>
 </blockquote>
-<p>Row space, its relation to column space and transpose, invariance under row operations, and equality of row and column rank.</p>
-<h2 id="definitions-and-theorems">Definitions and Theorems<a class="headerlink" href="#definitions-and-theorems" title="Permanent link"></a></h2>
-<h3 id="lecture-notes-121">Lecture notes § 12.1<a class="headerlink" href="#lecture-notes-121" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> For <span class="arithmatex">\(A \in \mathbb{R}^{m\times n}\)</span>, <span class="arithmatex">\(A = \begin{bmatrix}\vec{a}_1\\ \vdots\\ \vec{a}_m\end{bmatrix}\)</span>, then <span class="arithmatex">\(\operatorname{span}\{\vec{a}_1^T, \ldots, \vec{a}_m^T\}\)</span> is "row space" of <span class="arithmatex">\(A\)</span>, denoted by <span class="arithmatex">\(\operatorname{row}(A)\)</span>.</p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(\operatorname{row}(A)\)</span> is a subspace of <span class="arithmatex">\(\mathbb{R}^n\)</span>.</p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(\operatorname{row}(A) = \operatorname{col}(A^T)\)</span>.</p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(\operatorname{col}(A) = \operatorname{row}(A^T)\)</span>.</p>
-<p><strong>Thm:</strong> If <span class="arithmatex">\(A \sim B\)</span> then <span class="arithmatex">\(\operatorname{row}(A) = \operatorname{row}(B)\)</span>.</p>
-<p><span class="pgmark">p. 2</span></p>
-<p><strong>Note:</strong> If <span class="arithmatex">\(A \sim B\)</span>, then <span class="arithmatex">\(\{a_1\ldots a_n\)</span> L.I <span class="arithmatex">\(\iff b_1\ldots b_n\)</span> L.I; <span class="arithmatex">\(\operatorname{row}(A) = \operatorname{row}(B)\)</span>; <span class="arithmatex">\(\operatorname{col}(A) \ne \operatorname{col}(B)\}\)</span></p>
-<p><strong>Thm:</strong> If <span class="arithmatex">\(A \sim B\)</span> in RREF, and <span class="arithmatex">\(\vec{b}_1,\ldots,\vec{b}_k\)</span> are pivot rows, then <span class="arithmatex">\(\{\vec{b}_1^T,\ldots,\vec{b}_k^T\}\)</span> is a basis of <span class="arithmatex">\(\operatorname{row}(A)\)</span>.</p>
-<h3 id="lecture-notes-123">Lecture notes § 12.3<a class="headerlink" href="#lecture-notes-123" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> For <span class="arithmatex">\(A \in \mathbb{R}^{m\times n}\)</span>, <span class="arithmatex">\(\dim(\operatorname{col}(A))\)</span> is "column rank". <span class="arithmatex">\(\dim(\operatorname{row}(A))\)</span> is "row rank".</p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(\text{row rank} = \text{col rank} = \text{"rank"}\)</span>.</p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(\operatorname{rank}(A) = \operatorname{rank}(A^T)\)</span>.</p>
-<p><strong>Thm:</strong> For <span class="arithmatex">\(A \in \mathbb{R}^{m\times n}\)</span>, <span class="arithmatex">\(\operatorname{rank}(A) \le \min\{m,n\}\)</span>.</p>
-<p><strong>Def:</strong> If <span class="arithmatex">\(\operatorname{rank}(A) = \min\{m,n\}\)</span>, <span class="arithmatex">\(A\)</span> is "full rank".</p>
+<p>The column space comes from the columns of a matrix and the row space from its rows, an apparently lopsided pair — yet their dimensions always agree. That common number is the rank, and it measures how much independent information the matrix carries. This page defines the row space, relates it to the transpose, and explains why row operations preserve the row space while disturbing the column space.</p>
+<h2 id="definitions">Definitions<a class="headerlink" href="#definitions" title="Permanent link"></a></h2>
+<p>Let <span class="arithmatex">\(A \in \mathbb{R}^{m\times n}\)</span> and write its rows as vectors of length <span class="arithmatex">\(n\)</span>. The span of these <span class="arithmatex">\(m\)</span> vectors is the <strong>row space</strong> of <span class="arithmatex">\(A\)</span>, written <span class="arithmatex">\(\operatorname{row}(A)\)</span> (§ 12.1); it is a subspace of <span class="arithmatex">\(\mathbb{R}^n\)</span>.</p>
+<p>For <span class="arithmatex">\(A \in \mathbb{R}^{m\times n}\)</span>, <span class="arithmatex">\(\dim(\operatorname{col}(A))\)</span> is the <strong>column rank</strong> and <span class="arithmatex">\(\dim(\operatorname{row}(A))\)</span> the <strong>row rank</strong> (§ 12.3). If <span class="arithmatex">\(\operatorname{rank}(A)=\min\{m,n\}\)</span>, so the rank attains its largest possible value, <span class="arithmatex">\(A\)</span> is said to have <strong>full rank</strong>.</p>
+<h2 id="key-points-and-properties">Key Points and Properties<a class="headerlink" href="#key-points-and-properties" title="Permanent link"></a></h2>
+<p>Row and column spaces trade places under transposition: <span class="arithmatex">\(\operatorname{row}(A)=\operatorname{col}(A^{T})\)</span> and <span class="arithmatex">\(\operatorname{col}(A)=\operatorname{row}(A^{T})\)</span> (§ 12.1). Consequently every statement about column spaces yields a companion statement about row spaces.</p>
+<p>Row operations preserve the row space: if <span class="arithmatex">\(A\sim B\)</span> then <span class="arithmatex">\(\operatorname{row}(A)=\operatorname{row}(B)\)</span> (§ 12.1). The reason is that under each type of elementary row operation, every row of <span class="arithmatex">\(B\)</span> is a linear combination of rows of <span class="arithmatex">\(A\)</span>, and the process is reversible, so the two row sets generate the same space. Row operations do <strong>not</strong> preserve the column space, and in general <span class="arithmatex">\(\operatorname{col}(A)\neq\operatorname{col}(B)\)</span>. This is exactly why the column-space basis must be taken from the original matrix, while the row-space basis can be read directly from the RREF.</p>
+<p>Hence the recipe for a row-space basis: reduce <span class="arithmatex">\(A\)</span> to RREF <span class="arithmatex">\(B\)</span>; the nonzero rows of <span class="arithmatex">\(B\)</span>, the pivot rows, transposed, form a basis of <span class="arithmatex">\(\operatorname{row}(A)\)</span> (§ 12.1). Since row rank equals column rank, both are simply called the <strong>rank</strong> of <span class="arithmatex">\(A\)</span>, written <span class="arithmatex">\(\operatorname{rank}(A)\)</span> (§ 12.3). In particular <span class="arithmatex">\(\operatorname{rank}(A)=\operatorname{rank}(A^{T})\)</span> and <span class="arithmatex">\(\operatorname{rank}(A)\le\min\{m,n\}\)</span>.</p>
+<h2 id="examples">Examples<a class="headerlink" href="#examples" title="Permanent link"></a></h2>
+<p>Take</p>
+<div class="arithmatex">\[
+A=\begin{bmatrix}1&amp;2&amp;3\\2&amp;4&amp;7\\1&amp;2&amp;4\end{bmatrix}.
+\]</div>
+<p>After <span class="arithmatex">\(R_2\to R_2-2R_1\)</span> the second row becomes <span class="arithmatex">\((0,0,1)\)</span>, and after <span class="arithmatex">\(R_3\to R_3-R_1\)</span> the third becomes <span class="arithmatex">\((0,0,1)\)</span>; eliminating upward and clearing gives the RREF</p>
+<div class="arithmatex">\[
+B=\begin{bmatrix}1&amp;2&amp;0\\0&amp;0&amp;1\\0&amp;0&amp;0\end{bmatrix}.
+\]</div>
+<p>There are two nonzero rows, so a basis of <span class="arithmatex">\(\operatorname{row}(A)\)</span> is <span class="arithmatex">\((1,2,0)^{T}\)</span> and <span class="arithmatex">\((0,0,1)^{T}\)</span>, and <span class="arithmatex">\(\operatorname{rank}(A)=2\)</span>. For the column space the pivots lie in columns 1 and 3, so columns 1 and 3 of <span class="arithmatex">\(A\)</span> form a basis, again of dimension 2 — the equality of row and column rank verified in miniature. Since <span class="arithmatex">\(2&lt;3=\min\{3,3\}\)</span>, the matrix is not of full rank, i.e. it is singular.</p>
+<h2 id="related">Related<a class="headerlink" href="#related" title="Permanent link"></a></h2>
+<ul>
+<li><a href="nullspace-and-columnspace.html">Null Space, Column Space, and Finding Bases</a></li>
+<li><a href="rank-nullity.html">Rank-Nullity Theorem</a></li>
+<li><a href="basis-and-dimension.html">Basis and Dimension</a></li>
+</ul>
 
 
 

@@ -2979,7 +2979,40 @@
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
+        定义
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        要点与性质
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
       
     </span>
   </a>
@@ -4034,7 +4067,7 @@
   <span class="md-ellipsis">
     
   
-    内积公理、范数与 Cauchy-Schwarz 不等式
+    内积公理、范数与 Cauchy–Schwarz 不等式
   
 
     
@@ -4176,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt 正交化
+    Gram–Schmidt 正交化
   
 
     
@@ -4690,7 +4723,40 @@
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
+        定义
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        要点与性质
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
       
     </span>
   </a>
@@ -4720,12 +4786,37 @@
 对应讲义：第 12 章 §4<br />
 原始讲义：<a href="../assets/files/Lecture%20Notes/chapter%2012.pdf">第 12 章 PDF</a></p>
 </blockquote>
-<p>零度与秩的关系，以及矩阵的秩-零度定理。</p>
-<h2 id="_1">定义与定理<a class="headerlink" href="#_1" title="Permanent link"></a></h2>
-<p><strong>Def:</strong> <span class="arithmatex">\(\dim(\operatorname{null}(A))\)</span> is "nullity" of <span class="arithmatex">\(A\)</span>, denoted by <span class="arithmatex">\(n(A)\)</span>.</p>
-<p><span class="pgmark">p. 5</span></p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(n(A) + \operatorname{rank}(A) = n\)</span> when <span class="arithmatex">\(A \in \mathbb{R}^{m\times n}\)</span>.</p>
-<p><span class="pgmark">p. 6</span></p>
+<p>一个 <span class="arithmatex">\(m\times n\)</span> 矩阵的列只有 <span class="arithmatex">\(n\)</span> 个，行变换能压缩掉的只是它们的冗余。压缩得越狠（秩越小），被压到零的输入就越多（零度越大）。秩-零度定理把这种此消彼长的关系写成一个精确的等式，它是全书中最常用的一句"守恒律"。</p>
+<h2 id="_1">定义<a class="headerlink" href="#_1" title="Permanent link"></a></h2>
+<p>设 <span class="arithmatex">\(A \in \mathbb{R}^{m\times n}\)</span>。零空间 <span class="arithmatex">\(\operatorname{null}(A)\)</span> 的维数称为 <span class="arithmatex">\(A\)</span> 的<strong>零度</strong>，记作 <span class="arithmatex">\(n(A)\)</span>，即 <span class="arithmatex">\(n(A)=\dim(\operatorname{null}(A))\)</span>（§ 12.4）。秩 <span class="arithmatex">\(\operatorname{rank}(A)\)</span> 则是列空间（等价地行空间）的维数（§ 12.3）。</p>
+<h2 id="_2">要点与性质<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
+<p>核心结论：若 <span class="arithmatex">\(A \in \mathbb{R}^{m\times n}\)</span>，则</p>
+<div class="arithmatex">\[
+n(A)+\operatorname{rank}(A)=n .
+\]</div>
+<p>注意等式右边是<strong>列数</strong> <span class="arithmatex">\(n\)</span>，与行数 <span class="arithmatex">\(m\)</span> 无关（§ 12.4）。这与直觉相符：零空间落在 <span class="arithmatex">\(\mathbb{R}^n\)</span> 里，列空间虽然落在 <span class="arithmatex">\(\mathbb{R}^m\)</span> 里，其维数却仍被 <span class="arithmatex">\(n\)</span> 个列向量的"有效个数"限制。</p>
+<p>证明只需数 RREF 里的两类列。设 RREF 有 <span class="arithmatex">\(r\)</span> 个主元，则主元列恰好 <span class="arithmatex">\(r\)</span> 个，且它们构成 <span class="arithmatex">\(\operatorname{col}(A)\)</span> 的基，故 <span class="arithmatex">\(\operatorname{rank}(A)=r\)</span>。其余 <span class="arithmatex">\(n-r\)</span> 列是自由列，每个自由变量对应解空间的一个参数、一个基向量，故 <span class="arithmatex">\(n(A)=n-r\)</span>。两式相加即得结论。这也说明秩与零度都是行化简的副产品，无需另外计算。</p>
+<p>几条常用推论值得记下。若 <span class="arithmatex">\(A\)</span> 为 <span class="arithmatex">\(n\times n\)</span>，则 <span class="arithmatex">\(A\)</span> 非奇异当且仅当 <span class="arithmatex">\(n(A)=0\)</span>，即零空间只有零元，此时 <span class="arithmatex">\(\operatorname{rank}(A)=n\)</span>。若 <span class="arithmatex">\(m&lt;n\)</span>，则 <span class="arithmatex">\(n-r\ge n-m&gt;0\)</span>，齐次方程必有非零解；若 <span class="arithmatex">\(m&gt;n\)</span>，则列向量不可能张成整个 <span class="arithmatex">\(\mathbb{R}^m\)</span>。</p>
+<h2 id="_3">例子<a class="headerlink" href="#_3" title="Permanent link"></a></h2>
+<p>取</p>
+<div class="arithmatex">\[
+A=\begin{bmatrix}1&amp;2&amp;1&amp;0\\2&amp;4&amp;0&amp;2\\3&amp;6&amp;1&amp;2\end{bmatrix}\in\mathbb{R}^{3\times 4}.
+\]</div>
+<p>行化简：<span class="arithmatex">\(R_2\to R_2-2R_1\)</span> 得 <span class="arithmatex">\((0,0,-2,2)\)</span>，<span class="arithmatex">\(R_3\to R_3-3R_1\)</span> 得 <span class="arithmatex">\((0,0,-2,2)\)</span>，两者相消；再把第 2 行乘 <span class="arithmatex">\(-\frac12\)</span> 并消去第 1 行的对应项，得 RREF</p>
+<div class="arithmatex">\[
+\begin{bmatrix}1&amp;2&amp;0&amp;1\\0&amp;0&amp;1&amp;-1\\0&amp;0&amp;0&amp;0\end{bmatrix}.
+\]</div>
+<p>主元 2 个，故 <span class="arithmatex">\(\operatorname{rank}(A)=2\)</span>；列数 <span class="arithmatex">\(n=4\)</span>，故 <span class="arithmatex">\(n(A)=4-2=2\)</span>。直接验证：自由变量 <span class="arithmatex">\(x_2=s\)</span>、<span class="arithmatex">\(x_4=t\)</span> 给出</p>
+<div class="arithmatex">\[
+\mathbf{x}=s\begin{bmatrix}-2\\1\\0\\0\end{bmatrix}+t\begin{bmatrix}-1\\0\\1\\1\end{bmatrix},
+\]</div>
+<p>两个基向量线性无关，零度确为 2。由于 <span class="arithmatex">\(n=4&gt;m=3\)</span>，齐次方程必然有非零解，这里也确实如此。</p>
+<h2 id="_4">相关<a class="headerlink" href="#_4" title="Permanent link"></a></h2>
+<ul>
+<li><a href="nullspace-and-columnspace.html">零空间、列空间与基的求法</a></li>
+<li><a href="rowspace-and-rank.html">行空间与秩</a></li>
+<li><a href="../lt/kernel-and-image.html">核、像与单射满射</a></li>
+</ul>
 
 
 

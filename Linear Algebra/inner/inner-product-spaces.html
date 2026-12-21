@@ -29,7 +29,7 @@
     
     
       
-        <title>内积公理、范数与 Cauchy-Schwarz 不等式 - Linear Algebra Wiki</title>
+        <title>内积公理、范数与 Cauchy–Schwarz 不等式 - Linear Algebra Wiki</title>
       
     
     
@@ -86,7 +86,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#cauchy-schwarz" class="md-skip">
+        <a href="#cauchyschwarz" class="md-skip">
           跳转至
         </a>
       
@@ -120,7 +120,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              内积公理、范数与 Cauchy-Schwarz 不等式
+              内积公理、范数与 Cauchy–Schwarz 不等式
             
           </span>
         </div>
@@ -3985,7 +3985,7 @@
   <span class="md-ellipsis">
     
   
-    内积公理、范数与 Cauchy-Schwarz 不等式
+    内积公理、范数与 Cauchy–Schwarz 不等式
   
 
     
@@ -4003,7 +4003,7 @@
   <span class="md-ellipsis">
     
   
-    内积公理、范数与 Cauchy-Schwarz 不等式
+    内积公理、范数与 Cauchy–Schwarz 不等式
   
 
     
@@ -4032,38 +4032,43 @@
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="定义与定理">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#201" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        讲义 § 20.1
+        定义
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#202" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        讲义 § 20.2
+        要点与性质
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4204,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt 正交化
+    Gram–Schmidt 正交化
   
 
     
@@ -4718,38 +4723,43 @@
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="定义与定理">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#201" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        讲义 § 20.1
+        定义
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#202" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        讲义 § 20.2
+        要点与性质
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4770,27 +4780,49 @@
 
 
 
-<h1 id="cauchy-schwarz">内积公理、范数与 Cauchy-Schwarz 不等式<a class="headerlink" href="#cauchy-schwarz" title="Permanent link"></a></h1>
+<h1 id="cauchyschwarz">内积公理、范数与 Cauchy–Schwarz 不等式<a class="headerlink" href="#cauchyschwarz" title="Permanent link"></a></h1>
 <blockquote>
 <p>正交性与内积空间 · 内积空间与标准正交基<br />
 对应讲义：第 20 章 §1、§2<br />
 原始讲义：<a href="../assets/files/Lecture%20Notes/chapter%2020.pdf">第 20 章 PDF</a></p>
 </blockquote>
-<p>一般内积公理、诱导范数，以及正交与 Cauchy-Schwarz 不等式。</p>
-<h2 id="_1">定义与定理<a class="headerlink" href="#_1" title="Permanent link"></a></h2>
-<h3 id="201">讲义 § 20.1<a class="headerlink" href="#201" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> For <span class="arithmatex">\(x, y \in V\)</span>, <span class="arithmatex">\(\langle x, y \rangle \in \mathbb{R}\)</span> is "inner product" if
-① <span class="arithmatex">\(\langle x, x \rangle \ge 0\)</span> where "=" holds iff <span class="arithmatex">\(x = \vec{0}\)</span>.
-② <span class="arithmatex">\(\langle x, y \rangle = \langle y, x \rangle\)</span>
-③ <span class="arithmatex">\(\langle \alpha_1 x_1 + \alpha_2 x_2, y \rangle = \alpha_1 \langle x_1, y \rangle + \alpha_2 \langle x_2, y \rangle\)</span>.
-Then <span class="arithmatex">\(V\)</span> is an "inner product space".</p>
-<p><strong>Def:</strong> <span class="arithmatex">\(\forall x \in V\)</span>, its "norm" <span class="arithmatex">\(\lVert \cdot \rVert = \sqrt{\langle x, x \rangle}\)</span>.</p>
-<p><span class="pgmark">p. 2</span></p>
-<h3 id="202">讲义 § 20.2<a class="headerlink" href="#202" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> <span class="arithmatex">\(x, y \in \mathbb{R}^n\)</span>, <span class="arithmatex">\(x \perp y \iff x^{T}y = 0\)</span>; <span class="arithmatex">\(x, y \in V\)</span>, <span class="arithmatex">\(x \perp y \iff \langle x, y \rangle = 0\)</span></p>
-<p><strong>Thm:</strong> For <span class="arithmatex">\(x, y \in V\)</span> with <span class="arithmatex">\(x \perp y\)</span>, <span class="arithmatex">\(\lVert x + y \rVert^2 = \lVert x \rVert^2 + \lVert y \rVert^2\)</span>.</p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(\forall x, y \in V\)</span>, <span class="arithmatex">\(-\lVert x \rVert \cdot \lVert y \rVert \le \langle x, y \rangle \le \lVert x \rVert \cdot \lVert y \rVert\)</span>.</p>
-<p><span class="pgmark">p. 3</span></p>
+<p>点积只是 <span class="arithmatex">\(\mathbb{R}^n\)</span> 上的一个特例。把点积满足的三条性质抽出来，就得到抽象的<strong>内积</strong>；由此诱导的长度、夹角、正交等概念，在函数空间里照样成立。</p>
+<h2 id="_1">定义<a class="headerlink" href="#_1" title="Permanent link"></a></h2>
+<p>设 <span class="arithmatex">\(V\)</span> 是实向量空间。映射 <span class="arithmatex">\(\langle\cdot,\cdot\rangle:V\times V\to\mathbb{R}\)</span> 若满足</p>
+<ol>
+<li><span class="arithmatex">\(\langle x,x\rangle\ge 0\)</span>，且 <span class="arithmatex">\(\langle x,x\rangle=0\)</span> 仅当 <span class="arithmatex">\(x=\vec 0\)</span>；</li>
+<li><span class="arithmatex">\(\langle x,y\rangle=\langle y,x\rangle\)</span>（对称）；</li>
+<li><span class="arithmatex">\(\langle \alpha_1x_1+\alpha_2x_2,y\rangle=\alpha_1\langle x_1,y\rangle+\alpha_2\langle x_2,y\rangle\)</span>（对第一变量线性），</li>
+</ol>
+<p>则称它是 <span class="arithmatex">\(V\)</span> 上的<strong>内积</strong>，<span class="arithmatex">\(V\)</span> 连同这个内积称<strong>内积空间</strong>。</p>
+<p>由此定义<strong>范数</strong></p>
+<div class="arithmatex">\[\lVert x\rVert=\sqrt{\langle x,x\rangle},\]</div>
+<p>以及距离 <span class="arithmatex">\(\lVert x-y\rVert\)</span>。由对称性与线性可得对第二变量也线性，所以内积实际上是双线性的。</p>
+<p><strong><span class="arithmatex">\(\mathbb{R}^n\)</span> 上的标准内积</strong>是 <span class="arithmatex">\(\langle x,y\rangle=x^Ty\)</span>。<strong><span class="arithmatex">\(C[a,b]\)</span> 上的标准内积</strong>是</p>
+<div class="arithmatex">\[\langle f,g\rangle=\int_a^b f(x)g(x)\,dx,\]</div>
+<p>它把「函数」看成无穷维向量，积分充当求和。</p>
+<h2 id="_2">要点与性质<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
+<p><strong>正交。</strong> 在 <span class="arithmatex">\(\mathbb{R}^n\)</span> 中 <span class="arithmatex">\(x\perp y\iff x^Ty=0\)</span>；在一般内积空间中 <span class="arithmatex">\(x\perp y\iff\langle x,y\rangle=0\)</span>。正交的定义随内积而变，这是重要的区别。</p>
+<p><strong>勾股定理在内积空间仍成立。</strong> 若 <span class="arithmatex">\(x\perp y\)</span>，则</p>
+<div class="arithmatex">\[\lVert x+y\rVert^2=\lVert x\rVert^2+\lVert y\rVert^2 .\]</div>
+<p>展开 <span class="arithmatex">\(\langle x+y,x+y\rangle\)</span> 即得，交叉项 <span class="arithmatex">\(\langle x,y\rangle+\langle y,x\rangle=2\langle x,y\rangle=0\)</span>。</p>
+<p><strong>Cauchy–Schwarz 不等式。</strong> 对一切 <span class="arithmatex">\(x,y\in V\)</span>，</p>
+<div class="arithmatex">\[-\lVert x\rVert\lVert y\rVert\le\langle x,y\rangle\le\lVert x\rVert\lVert y\rVert .\]</div>
+<p>它保证 <span class="arithmatex">\(\langle x,y\rangle/(\lVert x\rVert\lVert y\rVert)\)</span> 落在 <span class="arithmatex">\([-1,1]\)</span>，于是可以定义夹角 <span class="arithmatex">\(\theta\)</span> 为其余弦值等于该比值。等号成立当且仅当 <span class="arithmatex">\(x,y\)</span> 线性相关。</p>
+<p><strong>由内积得到的范数满足三角不等式。</strong> <span class="arithmatex">\(\lVert x+y\rVert\le\lVert x\rVert+\lVert y\rVert\)</span>，这正是 Cauchy–Schwarz 的直接推论，也是「内积诱导的范数」够格称为范数的关键一步。</p>
+<h2 id="_3">例子<a class="headerlink" href="#_3" title="Permanent link"></a></h2>
+<p>在 <span class="arithmatex">\(C[0,1]\)</span> 上取 <span class="arithmatex">\(f(x)=1\)</span>、<span class="arithmatex">\(g(x)=x\)</span>。</p>
+<div class="arithmatex">\[\langle f,f\rangle=\int_0^1 1\,dx=1,\qquad \langle g,g\rangle=\int_0^1 x^2\,dx=\frac13,\qquad \langle f,g\rangle=\int_0^1 x\,dx=\frac12 .\]</div>
+<p>于是 <span class="arithmatex">\(\lVert f\rVert=1\)</span>，<span class="arithmatex">\(\lVert g\rVert=1/\sqrt3\)</span>。检验 Cauchy–Schwarz：</p>
+<div class="arithmatex">\[\frac12\le 1\cdot\frac{1}{\sqrt3}\approx 0.577,\]</div>
+<p>成立且不取等号，说明 <span class="arithmatex">\(1\)</span> 与 <span class="arithmatex">\(x\)</span> 在 <span class="arithmatex">\(L^2\)</span> 意义下不线性相关（当然）。</p>
+<p>若改用内积 <span class="arithmatex">\(\langle f,g\rangle=\int_0^1 f g\,dx\)</span> 之外的权重，例如 <span class="arithmatex">\(\int_0^1 x fg\,dx\)</span>，则「正交」的判断会变：<span class="arithmatex">\(\langle 1,x\rangle=\int_0^1 x^2\,dx=1/3\ne0\)</span>，仍是同一结论；但若取 <span class="arithmatex">\(\langle f,g\rangle=\int_{-1}^{1}fg\,dx\)</span>，则 <span class="arithmatex">\(\langle 1,x\rangle=0\)</span>，<span class="arithmatex">\(1\perp x\)</span>。同一个函数对，换内积就换了正交性。</p>
+<h2 id="_4">相关<a class="headerlink" href="#_4" title="Permanent link"></a></h2>
+<ul>
+<li><a href="dot-product-and-orthogonality.html">点积、范数与正交投影</a></li>
+<li><a href="orthonormal-sets-and-bases.html">正交集、标准正交集与标准正交基</a></li>
+<li><a href="gram-schmidt.html">Gram–Schmidt 正交化</a></li>
+</ul>
 
 
 

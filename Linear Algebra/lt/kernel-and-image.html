@@ -3491,7 +3491,40 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
+        定义
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        要点与性质
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
       
     </span>
   </a>
@@ -4034,7 +4067,7 @@
   <span class="md-ellipsis">
     
   
-    内积公理、范数与 Cauchy-Schwarz 不等式
+    内积公理、范数与 Cauchy–Schwarz 不等式
   
 
     
@@ -4176,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt 正交化
+    Gram–Schmidt 正交化
   
 
     
@@ -4690,7 +4723,40 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
+        定义
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        要点与性质
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
       
     </span>
   </a>
@@ -4720,17 +4786,26 @@
 对应讲义：第 16 章 §4<br />
 原始讲义：<a href="../assets/files/Lecture%20Notes/chapter%2016.pdf">第 16 章 PDF</a></p>
 </blockquote>
-<p>核、子空间的像、值域，以及用核判别单射。</p>
-<h2 id="_2">定义与定理<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
-<p><strong>Def:</strong> For LT <span class="arithmatex">\(L: V \to W\)</span>, the kernel of <span class="arithmatex">\(L\)</span> is <span class="arithmatex">\(\operatorname{ker}(L) = \{v \in V : L(v) = \vec{0}_W\}\)</span>.</p>
-<p><strong>Note:</strong> <span class="arithmatex">\(\vec{0}_V \in \operatorname{ker}(L)\)</span>.</p>
-<p><strong>Def:</strong> For LT <span class="arithmatex">\(L: V \to W\)</span> and subspace <span class="arithmatex">\(S \le V\)</span>, the image of <span class="arithmatex">\(S\)</span> is <span class="arithmatex">\(L(S) = \{L(v) : \forall v \in S\}\)</span>.</p>
-<p><strong>Def:</strong> If <span class="arithmatex">\(S = V\)</span>, the image <span class="arithmatex">\(L(S)\)</span> is called "range".</p>
-<p><strong>Theorem:</strong> <span class="arithmatex">\(\operatorname{ker}(L)\)</span> is a subspace of <span class="arithmatex">\(V\)</span>.</p>
-<p><span class="pgmark">p. 4</span></p>
-<p><strong>Theorem:</strong> <span class="arithmatex">\(L(S)\)</span> is a subspace of <span class="arithmatex">\(W\)</span>.</p>
-<p><strong>Def:</strong> <span class="arithmatex">\(L: V \to W\)</span> is "injective" if <span class="arithmatex">\(L(v_1) \ne L(v_2)\)</span> if <span class="arithmatex">\(v_1 \ne v_2\)</span>; is "surjective" if <span class="arithmatex">\(L(V) = W\)</span>.</p>
-<p><strong>Theorem:</strong> <span class="arithmatex">\(L: V \to W\)</span> is injective <span class="arithmatex">\(\iff \operatorname{ker}(L) = \{\vec{0}_V\}\)</span>.</p>
+<p>线性变换把 <span class="arithmatex">\(v_1,v_2\)</span> 之间的差压平还是有保留，取决于哪些向量被送到零。被送到零的向量全体构成核，直接刻画了"信息损失了多少"；而像则描述"输出了哪些"。把这两者与几何上的单射、满射接上，就得到本章最常用的一组判别工具。</p>
+<h2 id="_2">定义<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
+<p>设 <span class="arithmatex">\(L:V\to W\)</span> 是线性变换。称
+$<span class="arithmatex">\(\operatorname{ker}(L)=\{v\in V:\ L(v)=\vec{0}_W\}\)</span>$
+为 <span class="arithmatex">\(L\)</span> 的<strong>核</strong>（§ 16.4）。由于 <span class="arithmatex">\(L(\vec{0}_V)=\vec{0}_W\)</span>，核总包含零向量，因而非空。</p>
+<p>对子空间 <span class="arithmatex">\(S\le V\)</span>，称 <span class="arithmatex">\(L(S)=\{L(v):\ v\in S\}\)</span> 为 <span class="arithmatex">\(S\)</span> 在 <span class="arithmatex">\(L\)</span> 下的<strong>像</strong>；当 <span class="arithmatex">\(S=V\)</span> 时，<span class="arithmatex">\(L(V)\)</span> 特称为 <span class="arithmatex">\(L\)</span> 的<strong>值域</strong>（§ 16.4）。</p>
+<p>映射 <span class="arithmatex">\(L\)</span> 称为<strong>单射</strong>，若 <span class="arithmatex">\(v_1\ne v_2\)</span> 必有 <span class="arithmatex">\(L(v_1)\ne L(v_2)\)</span>；称为<strong>满射</strong>，若 <span class="arithmatex">\(L(V)=W\)</span>（§ 16.4）。</p>
+<h2 id="_3">要点与性质<a class="headerlink" href="#_3" title="Permanent link"></a></h2>
+<p>核是定义域的子空间，像是陪域的子空间（§ 16.4）。核的封闭性来自线性性：若 <span class="arithmatex">\(L(u)=L(v)=\vec{0}_W\)</span>，则 <span class="arithmatex">\(L(\alpha u+\beta v)=\alpha\vec{0}_W+\beta\vec{0}_W=\vec{0}_W\)</span>，故 <span class="arithmatex">\(\alpha u+\beta v\)</span> 仍在核中。像的封闭性同理：<span class="arithmatex">\(L(u),L(v)\)</span> 的组合 <span class="arithmatex">\(\alpha L(u)+\beta L(v)=L(\alpha u+\beta v)\)</span> 仍是某个像。</p>
+<p>最关键的判别是：<span class="arithmatex">\(L\)</span> 是单射当且仅当 <span class="arithmatex">\(\operatorname{ker}(L)=\{\vec{0}_V\}\)</span>（§ 16.4）。充分性的证明只需一步——若 <span class="arithmatex">\(L(v_1)=L(v_2)\)</span>，则 <span class="arithmatex">\(L(v_1-v_2)=\vec{0}_W\)</span>，于是 <span class="arithmatex">\(v_1-v_2\)</span> 落在核中，由核只含零元得 <span class="arithmatex">\(v_1=v_2\)</span>。必要性更直接：单射且 <span class="arithmatex">\(L(\vec{0}_V)=\vec{0}_W\)</span> 意味着零元是唯一被送到零的向量。</p>
+<p>这条等价把关于集合的陈述转成了"解 <span class="arithmatex">\(L(v)=\vec{0}_W\)</span> 只有平凡解"的方程问题，计算上高效得多。它也说明：核平凡时 <span class="arithmatex">\(L\)</span> 在像上存在反函数，且该反函数仍线性。满射则没有这么简单的核判据，通常需比较 <span class="arithmatex">\(\dim W\)</span> 与 <span class="arithmatex">\(\dim L(V)\)</span>。</p>
+<h2 id="_4">例子<a class="headerlink" href="#_4" title="Permanent link"></a></h2>
+<p>设 <span class="arithmatex">\(L:\mathbb{R}^3\to\mathbb{R}^3\)</span> 为向 <span class="arithmatex">\(xy\)</span> 平面的投影，<span class="arithmatex">\(L(x,y,z)=(x,y,0)\)</span>。核是竖直方向的整条 <span class="arithmatex">\(z\)</span> 轴，<span class="arithmatex">\(\operatorname{ker}(L)=\{(0,0,z)\}\)</span>，维数为 1；值域是整个 <span class="arithmatex">\(xy\)</span> 平面，维数为 2。核非平凡，故 <span class="arithmatex">\(L\)</span> 不是单射——<span class="arithmatex">\((1,2,0)\)</span> 与 <span class="arithmatex">\((1,2,7)\)</span> 有相同像。值域不是整个 <span class="arithmatex">\(\mathbb{R}^3\)</span>，故也不是满射。注意 <span class="arithmatex">\(1+2=3\)</span>，与定义域维数相等，这并非巧合。</p>
+<p>再考虑 <span class="arithmatex">\(T:\mathbb{R}^2\to\mathbb{R}^2\)</span>，<span class="arithmatex">\(T(x,y)=(x+y,\ 2x+2y)\)</span>。解 <span class="arithmatex">\(T(x,y)=(0,0)\)</span> 得 <span class="arithmatex">\(x+y=0\)</span>，即核为 <span class="arithmatex">\(\operatorname{span}\{(1,-1)\}\)</span>，非平凡，所以 <span class="arithmatex">\(T\)</span> 不是单射；事实上两列成比例，像只是一条直线 <span class="arithmatex">\(\operatorname{span}\{(1,2)\}\)</span>，维数为 1，故也不满射。</p>
+<h2 id="_5">相关<a class="headerlink" href="#_5" title="Permanent link"></a></h2>
+<ul>
+<li><a href="linear-transformations.html">线性变换的定义与性质</a></li>
+<li><a href="../spaces/nullspace-and-columnspace.html">零空间、列空间与基的求法</a></li>
+<li><a href="../spaces/rank-nullity.html">秩与零化度</a></li>
+</ul>
 
 
 

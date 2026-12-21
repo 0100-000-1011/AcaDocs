@@ -2098,38 +2098,43 @@
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="定义与定理">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#21" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        讲义 § 2.1
+        定义
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#22" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        讲义 § 2.2
+        要点与性质
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4062,7 +4067,7 @@
   <span class="md-ellipsis">
     
   
-    内积公理、范数与 Cauchy-Schwarz 不等式
+    内积公理、范数与 Cauchy–Schwarz 不等式
   
 
     
@@ -4204,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt 正交化
+    Gram–Schmidt 正交化
   
 
     
@@ -4718,38 +4723,43 @@
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="定义与定理">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#21" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        讲义 § 2.1
+        定义
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#22" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        讲义 § 2.2
+        要点与性质
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4776,23 +4786,42 @@
 对应讲义：第 2 章 §1、§2<br />
 原始讲义：<a href="../assets/files/Lecture%20Notes/chapter%202.pdf">第 2 章 PDF</a></p>
 </blockquote>
-<p>首非零元、行阶梯形与行最简形，以及用初等行变换化简增广矩阵。</p>
-<h2 id="_1">定义与定理<a class="headerlink" href="#_1" title="Permanent link"></a></h2>
-<h3 id="21">讲义 § 2.1<a class="headerlink" href="#21" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> Consider a row <span class="arithmatex">\(R_i\)</span> of matrix <span class="arithmatex">\(A\)</span>. The leftmost nonzero entry of <span class="arithmatex">\(R_i\)</span> is "leading entry". The zeros before leading entry are "leading zeros".</p>
-<p><strong>Def:</strong> Matrix <span class="arithmatex">\(A\)</span> is in "row echelon form (REF)" if it satisfies the following conditions:
-① if <span class="arithmatex">\(R_i \ne (0,\cdots,0)\)</span>, then for any <span class="arithmatex">\(R_j\)</span> with <span class="arithmatex">\(j&gt;i\)</span>, # of leading zeros of <span class="arithmatex">\(R_i\)</span> &lt; # of leading zeros of <span class="arithmatex">\(R_j\)</span>
-② if <span class="arithmatex">\(R_i = (0,\cdots,0)\)</span>, then <span class="arithmatex">\(R_j = (0,\cdots,0)\)</span> <span class="arithmatex">\(\forall j&gt;i\)</span></p>
-<p><span class="pgmark">p. 2</span></p>
-<p>Gaussian elimination method: If <span class="arithmatex">\(A\)</span> is not REF, then we first modify <span class="arithmatex">\(R_1\)</span>, then <span class="arithmatex">\(R_2\)</span>, then <span class="arithmatex">\(R_3\cdots\)</span> by ERO to convert it to REF, a.k.a. "forward elimination".</p>
-<p><strong>Note:</strong> The way of using ERO is not unique, and the resulting REF is also not unique.</p>
-<h3 id="22">讲义 § 2.2<a class="headerlink" href="#22" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> If <span class="arithmatex">\(A\)</span> is already REF, then it is "reduced REF (RREF)" if it meets the conditions:
-① leading entry of each <span class="arithmatex">\(R_i = 1\)</span> if it exists. such leading entry is "pivot"
-② each pivot is the only nonzero entry on its column</p>
-<p>Gauss-Jordan method: If <span class="arithmatex">\(A\)</span> is REF but not RREF then we first modify <span class="arithmatex">\(R_n\)</span>, then <span class="arithmatex">\(R_{n-1}\)</span>, then <span class="arithmatex">\(R_{n-2}\cdots\)</span> by ERO to convert it to RREF, a.k.a. "backward elimination".</p>
-<p><span class="pgmark">p. 3</span></p>
-<p><strong>Note:</strong> The way of using ERO is not unique, but the resulting RREF is unique.</p>
+<p>高斯消元是把任意矩阵化成"阶梯形"的标准流程，它给出了求解线性方程组的系统方法。核心思路是：用初等行变换逐步消去主元下方（以及上方）的非零元，把增广矩阵化成结构最简单的形式，然后直接读出解。本页介绍首非零元、行阶梯形（REF）、行最简形（RREF）以及前向与后向消元。</p>
+<h2 id="_1">定义<a class="headerlink" href="#_1" title="Permanent link"></a></h2>
+<p>对矩阵 <span class="arithmatex">\(A\)</span> 的某一行 <span class="arithmatex">\(R_i\)</span>，其最左边的非零元称为<strong>首非零元（leading entry）</strong>，它之前的零称为<strong>前导零</strong>。</p>
+<p>称 <span class="arithmatex">\(A\)</span> 为<strong>行阶梯形（REF）</strong>，若满足：① 若 <span class="arithmatex">\(R_i\ne(0,\dots,0)\)</span>，则对任意 <span class="arithmatex">\(j&gt;i\)</span>，<span class="arithmatex">\(R_i\)</span> 的前导零个数严格小于 <span class="arithmatex">\(R_j\)</span> 的前导零个数；② 若 <span class="arithmatex">\(R_i=(0,\dots,0)\)</span>，则其后的所有行 <span class="arithmatex">\(R_j\ (j&gt;i)\)</span> 也都是零行。</p>
+<p>在 REF 的基础上，若还满足：① 每行首非零元为 <span class="arithmatex">\(1\)</span>（该元称为<strong>主元 pivot</strong>）；② 每个主元是其所在列中唯一的非零元，则称 <span class="arithmatex">\(A\)</span> 为<strong>行最简形（RREF）</strong>。</p>
+<p><strong>高斯消元法（前向消元）</strong>：若 <span class="arithmatex">\(A\)</span> 不是 REF，则依次处理 <span class="arithmatex">\(R_1,R_2,R_3,\dots\)</span>，用 ERO 把它化成 REF。<strong>高斯-约当法（后向消元）</strong>：若 <span class="arithmatex">\(A\)</span> 已是 REF 但不是 RREF，则依次处理 <span class="arithmatex">\(R_n,R_{n-1},\dots\)</span>，把它化成 RREF。</p>
+<h2 id="_2">要点与性质<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
+<ul>
+<li>用 ERO 化简的方式<strong>不唯一</strong>，所得 REF 也<strong>不唯一</strong>：同一个矩阵可以有多个不同的行阶梯形。</li>
+<li>然而所得 RREF 是<strong>唯一</strong>的：无论用哪种 ERO 路径，最终的行最简形都相同（由讲义 §2.2 的注记）。因此 RREF 可以当作矩阵的一个"规范型"，用于判秩、求逆等。</li>
+<li>REF 与 RREF 都是上三角结构（在方阵情形），主元的位置一旦确定就被固定下来。</li>
+</ul>
+<h2 id="_3">例子<a class="headerlink" href="#_3" title="Permanent link"></a></h2>
+<p>对增广矩阵</p>
+<div class="arithmatex">\[
+\tilde{A}=\begin{bmatrix}1&amp;2&amp;1&amp;4\\2&amp;4&amp;3&amp;9\\0&amp;1&amp;1&amp;3\end{bmatrix}
+\]</div>
+<p>先做 <span class="arithmatex">\(E_2\to E_2-2E_1\)</span>：</p>
+<div class="arithmatex">\[
+\begin{bmatrix}1&amp;2&amp;1&amp;4\\0&amp;0&amp;1&amp;1\\0&amp;1&amp;1&amp;3\end{bmatrix}.
+\]</div>
+<p>交换第 2、3 行得行阶梯形</p>
+<div class="arithmatex">\[
+\begin{bmatrix}1&amp;2&amp;1&amp;4\\0&amp;1&amp;1&amp;3\\0&amp;0&amp;1&amp;1\end{bmatrix}.
+\]</div>
+<p>再做后向消元：<span class="arithmatex">\(E_2\to E_2-E_3\)</span>、<span class="arithmatex">\(E_1\to E_1-E_3\)</span>，然后 <span class="arithmatex">\(E_1\to E_1-2E_2\)</span>，得到行最简形</p>
+<div class="arithmatex">\[
+\begin{bmatrix}1&amp;0&amp;0&amp;1\\0&amp;1&amp;0&amp;2\\0&amp;0&amp;1&amp;1\end{bmatrix},
+\]</div>
+<p>故 <span class="arithmatex">\(x=(1,2,1)^T\)</span>。</p>
+<h2 id="_4">相关<a class="headerlink" href="#_4" title="Permanent link"></a></h2>
+<ul>
+<li><a href="linear-systems.html">线性方程组与矩阵表示</a></li>
+<li><a href="solution-structure.html">线性方程组的解与齐次方程</a></li>
+<li><a href="inverse-and-elementary.html">逆矩阵与初等矩阵</a></li>
+</ul>
 
 
 

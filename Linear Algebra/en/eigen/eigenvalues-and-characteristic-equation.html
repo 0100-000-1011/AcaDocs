@@ -3969,7 +3969,7 @@
   <span class="md-ellipsis">
     
   
-    Inner Product Axioms, Norms, and Cauchy-Schwarz
+    Inner Product Axioms, Norms, and Cauchy–Schwarz
   
 
     
@@ -4111,7 +4111,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt Process
+    Gram–Schmidt Process
   
 
     
@@ -4370,41 +4370,46 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Definitions and Theorems">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-221" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Lecture notes § 22.1
+        Definitions
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-222" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lecture notes § 22.2
+        Key Points and Properties
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4715,41 +4720,46 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Definitions and Theorems">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-221" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Lecture notes § 22.1
+        Definitions
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-222" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lecture notes § 22.2
+        Key Points and Properties
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4776,16 +4786,36 @@
 Lecture notes: Chapter 22 §1, §2<br />
 Original PDFs: <a href="../assets/files/Lecture%20Notes/chapter%2022.pdf">Chapter 22 PDF</a></p>
 </blockquote>
-<p>Eigenvalues, eigenvectors, the characteristic polynomial, and non-uniqueness of eigenvectors.</p>
-<h2 id="definitions-and-theorems">Definitions and Theorems<a class="headerlink" href="#definitions-and-theorems" title="Permanent link"></a></h2>
-<h3 id="lecture-notes-221">Lecture notes § 22.1<a class="headerlink" href="#lecture-notes-221" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> For <span class="arithmatex">\(A \in \mathbb{R}^{n\times n}\)</span>, <span class="arithmatex">\(\lambda \in \mathbb{R}\)</span> is an "eigenvalue" ("characteristic value") of <span class="arithmatex">\(A\)</span> if there is a nonzero <span class="arithmatex">\(x \in \mathbb{R}^n\)</span> such that <span class="arithmatex">\(Ax = \lambda x\)</span>; such a nonzero <span class="arithmatex">\(x\)</span> is an "eigenvector" ("characteristic vector") of <span class="arithmatex">\(A\)</span> associated with <span class="arithmatex">\(\lambda\)</span>.</p>
-<p><strong>Def:</strong> For <span class="arithmatex">\(A \in \mathbb{R}^{n\times n}\)</span>, <span class="arithmatex">\(\det(A - \lambda I) = 0\)</span> is the "characteristic equation" of <span class="arithmatex">\(A\)</span>; <span class="arithmatex">\(\det(A - \lambda I)\)</span> is the "characteristic polynomial" of <span class="arithmatex">\(A\)</span>, denoted by <span class="arithmatex">\(p_A(\lambda)\)</span>.</p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(\lambda\)</span> is an eigenvalue of <span class="arithmatex">\(A \iff \det(A - \lambda I) = 0\)</span>.</p>
-<p><span class="pgmark">p. 2</span></p>
-<h3 id="lecture-notes-222">Lecture notes § 22.2<a class="headerlink" href="#lecture-notes-222" title="Permanent link"></a></h3>
-<p><em>How to find eigenvalues and eigenvectors:</em> solve <span class="arithmatex">\(\det(A-\lambda I)=0\)</span> for <span class="arithmatex">\(\lambda\)</span>; for each <span class="arithmatex">\(\lambda\)</span>, solve <span class="arithmatex">\((A-\lambda I)x=0\)</span> for a nonzero <span class="arithmatex">\(x\)</span>.</p>
-<p><strong>Note:</strong> For a given <span class="arithmatex">\(\lambda\)</span>, the eigenvector <span class="arithmatex">\(x\)</span> is not unique (any nonzero scalar multiple, and any nonzero vector in <span class="arithmatex">\(\operatorname{Null}(A-\lambda I)\)</span>, works).</p>
+<p>Multiplication by <span class="arithmatex">\(A\)</span> usually changes both the length and the direction of a vector. But for certain special <span class="arithmatex">\(x\)</span> it changes only the length, leaving the direction alone. Those directions are the eigenvectors, the scaling factors are the eigenvalues, and together they describe the principal axes of a linear map.</p>
+<h2 id="definitions">Definitions<a class="headerlink" href="#definitions" title="Permanent link"></a></h2>
+<p>Let <span class="arithmatex">\(A\in\mathbb{R}^{n\times n}\)</span>. If there is a <strong>nonzero</strong> <span class="arithmatex">\(x\in\mathbb{R}^n\)</span> and a real number <span class="arithmatex">\(\lambda\)</span> with</p>
+<div class="arithmatex">\[Ax=\lambda x,\]</div>
+<p>then <span class="arithmatex">\(\lambda\)</span> is an <strong>eigenvalue</strong> of <span class="arithmatex">\(A\)</span> and <span class="arithmatex">\(x\)</span> is an <strong>eigenvector</strong> of <span class="arithmatex">\(A\)</span> associated with <span class="arithmatex">\(\lambda\)</span>.</p>
+<p>Rearrange: <span class="arithmatex">\((A-\lambda I)x=0\)</span>, so <span class="arithmatex">\(x\in\operatorname{Null}(A-\lambda I)\)</span>. A nonzero solution exists exactly when <span class="arithmatex">\(A-\lambda I\)</span> is singular, i.e.</p>
+<div class="arithmatex">\[\det(A-\lambda I)=0 .\]</div>
+<p>This is the <strong>characteristic equation</strong> of <span class="arithmatex">\(A\)</span>; the left side <span class="arithmatex">\(\det(A-\lambda I)\)</span> is the <strong>characteristic polynomial</strong> <span class="arithmatex">\(p_A(\lambda)\)</span>, a polynomial of degree <span class="arithmatex">\(n\)</span> in <span class="arithmatex">\(\lambda\)</span>.</p>
+<h2 id="key-points-and-properties">Key Points and Properties<a class="headerlink" href="#key-points-and-properties" title="Permanent link"></a></h2>
+<p><strong>Eigenvalues are the roots of the characteristic equation.</strong> <span class="arithmatex">\(\lambda\)</span> is an eigenvalue <span class="arithmatex">\(\iff\)</span> <span class="arithmatex">\(\det(A-\lambda I)=0\)</span>. The proof just reverses the two steps above: <span class="arithmatex">\(A-\lambda I\)</span> singular <span class="arithmatex">\(\iff\)</span> some nonzero <span class="arithmatex">\(x\)</span> has <span class="arithmatex">\((A-\lambda I)x=0\)</span> <span class="arithmatex">\(\iff\)</span> <span class="arithmatex">\(Ax=\lambda x\)</span>. The theorem turns "find eigenvalues" into "solve an equation".</p>
+<p><strong>A two-step recipe.</strong> First solve <span class="arithmatex">\(p_A(\lambda)=0\)</span> for all eigenvalues, multiplicities included. Then for each <span class="arithmatex">\(\lambda\)</span> solve the homogeneous system <span class="arithmatex">\((A-\lambda I)x=0\)</span> and take a nonzero solution. The second step is always a linear system, so the eigenvectors of a given <span class="arithmatex">\(\lambda\)</span> necessarily form a subspace (minus the zero vector) rather than a single vector.</p>
+<p><strong>Eigenvectors are never unique.</strong> If <span class="arithmatex">\(x\)</span> is an eigenvector then for any <span class="arithmatex">\(\alpha\ne0\)</span>, <span class="arithmatex">\(A(\alpha x)=\alpha Ax=\alpha\lambda x=\lambda(\alpha x)\)</span>, so <span class="arithmatex">\(\alpha x\)</span> is one too. More generally every nonzero vector in <span class="arithmatex">\(\operatorname{Null}(A-\lambda I)\)</span> qualifies; this subspace is the <strong>eigenspace</strong> of <span class="arithmatex">\(\lambda\)</span>. "Find the eigenvectors" therefore means "find a basis of the eigenspace".</p>
+<p><strong>Algebraic versus geometric multiplicity.</strong> If <span class="arithmatex">\(\lambda_0\)</span> is a root of <span class="arithmatex">\(p_A\)</span> of order <span class="arithmatex">\(k\)</span>, then <span class="arithmatex">\(k\)</span> is its <strong>algebraic multiplicity</strong>; <span class="arithmatex">\(\dim\operatorname{Null}(A-\lambda_0 I)\)</span> is its <strong>geometric multiplicity</strong>. Always <span class="arithmatex">\(1\le\)</span> geometric <span class="arithmatex">\(\le\)</span> algebraic multiplicity, and when the two differ, <span class="arithmatex">\(A\)</span> fails to be diagonalizable — this is the central criterion of the next topic.</p>
+<p><strong>Trace and determinant give a quick check.</strong> For <span class="arithmatex">\(2\times2\)</span> matrices <span class="arithmatex">\(A=\begin{bmatrix}a&amp;b\\ c&amp;d\end{bmatrix}\)</span>, <span class="arithmatex">\(p_A(\lambda)=\lambda^2-(a+d)\lambda+(ad-bc)\)</span>. So the two eigenvalues sum to the trace and multiply to the determinant. After computing eigenvalues, checking these two identities is cheap insurance.</p>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link"></a></h2>
+<p>Take</p>
+<div class="arithmatex">\[A=\begin{bmatrix}3&amp;1\\ 0&amp;2\end{bmatrix}.\]</div>
+<p>For an upper triangular matrix the eigenvalues are the diagonal entries: <span class="arithmatex">\(\lambda_1=3\)</span>, <span class="arithmatex">\(\lambda_2=2\)</span>. The characteristic equation confirms it: <span class="arithmatex">\(\det(A-\lambda I)=(3-\lambda)(2-\lambda)\)</span> has roots <span class="arithmatex">\(3\)</span> and <span class="arithmatex">\(2\)</span>. The trace is <span class="arithmatex">\(5=3+2\)</span> and the determinant is <span class="arithmatex">\(6=3\cdot2\)</span>, so both checks pass.</p>
+<p>For <span class="arithmatex">\(\lambda=3\)</span>: <span class="arithmatex">\(A-3I=\begin{bmatrix}0&amp;1\\ 0&amp;-1\end{bmatrix}\)</span> forces <span class="arithmatex">\(x_2=0\)</span>, giving the eigenvector <span class="arithmatex">\((1,0)^T\)</span>.</p>
+<p>For <span class="arithmatex">\(\lambda=2\)</span>: <span class="arithmatex">\(A-2I=\begin{bmatrix}1&amp;1\\ 0&amp;0\end{bmatrix}\)</span> gives <span class="arithmatex">\(x_1+x_2=0\)</span>, so an eigenvector is <span class="arithmatex">\((1,-1)^T\)</span>.</p>
+<p>The eigenspace for <span class="arithmatex">\(\lambda=3\)</span> is the <span class="arithmatex">\(x\)</span>-axis and the one for <span class="arithmatex">\(\lambda=2\)</span> is the line <span class="arithmatex">\(x_1+x_2=0\)</span>; both have geometric multiplicity <span class="arithmatex">\(1\)</span>, which sums to <span class="arithmatex">\(2\)</span>, so <span class="arithmatex">\(A\)</span> is diagonalizable.</p>
+<p>Now a counterexample:</p>
+<div class="arithmatex">\[B=\begin{bmatrix}1&amp;1\\ 0&amp;1\end{bmatrix}.\]</div>
+<p>Here <span class="arithmatex">\(p_B(\lambda)=(1-\lambda)^2\)</span>, so <span class="arithmatex">\(\lambda=1\)</span> is a double root. But <span class="arithmatex">\(B-I=\begin{bmatrix}0&amp;1\\ 0&amp;0\end{bmatrix}\)</span> has null space <span class="arithmatex">\(\operatorname{span}\{(1,0)^T\}\)</span> only, so the geometric multiplicity is <span class="arithmatex">\(1&lt;2\)</span>. Two independent eigenvectors cannot be found and <span class="arithmatex">\(B\)</span> is not diagonalizable.</p>
+<h2 id="related">Related<a class="headerlink" href="#related" title="Permanent link"></a></h2>
+<ul>
+<li><a href="eigenvalue-properties.html">Eigenvalue Properties, Trace, and Determinant</a></li>
+<li><a href="diagonalization.html">Diagonalizability and Eigenvector Bases</a></li>
+<li><a href="../lt/similarity.html">Similarity and Matrix Representation</a></li>
+</ul>
 
 
 

@@ -3969,7 +3969,7 @@
   <span class="md-ellipsis">
     
   
-    Inner Product Axioms, Norms, and Cauchy-Schwarz
+    Inner Product Axioms, Norms, and Cauchy–Schwarz
   
 
     
@@ -4111,7 +4111,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt Process
+    Gram–Schmidt Process
   
 
     
@@ -4484,10 +4484,43 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definition" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
+        Definition
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Points and Properties
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
       
     </span>
   </a>
@@ -4687,10 +4720,43 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definition" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
+        Definition
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Points and Properties
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
       
     </span>
   </a>
@@ -4720,14 +4786,42 @@
 Lecture notes: Chapter 23 §1<br />
 Original PDFs: <a href="../assets/files/Lecture%20Notes/chapter%2023.pdf">Chapter 23 PDF</a></p>
 </blockquote>
-<p>Definition of diagonalizability, the eigenvector-basis criterion, and distinct eigenvalues as a sufficient condition.</p>
-<h2 id="definitions-and-theorems">Definitions and Theorems<a class="headerlink" href="#definitions-and-theorems" title="Permanent link"></a></h2>
-<p><strong>Def:</strong> If <span class="arithmatex">\(A \in \mathbb{R}^{n\times n}\)</span> can be written as <span class="arithmatex">\(A = XDX^{-1}\)</span> where <span class="arithmatex">\(X\)</span> is nonsingular and <span class="arithmatex">\(D\)</span> is diagonal, then <span class="arithmatex">\(A\)</span> is "diagonalizable"; otherwise <span class="arithmatex">\(A\)</span> is "defective".</p>
-<p><strong>Note:</strong> ① If <span class="arithmatex">\(A = XDX^{-1}\)</span>, then <span class="arithmatex">\(A\)</span> is similar to <span class="arithmatex">\(D\)</span>. ② If <span class="arithmatex">\(A = XDX^{-1}\)</span>, then <span class="arithmatex">\(A^k = (XDX^{-1})^k = XD^kX^{-1}\)</span>. ③ If <span class="arithmatex">\(A\)</span> is diagonalizable, then <span class="arithmatex">\(A = XDX^{-1}\)</span> is not unique.</p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(A = XDX^{-1}\)</span> (with <span class="arithmatex">\(X\)</span> nonsingular, <span class="arithmatex">\(D\)</span> diagonal) <span class="arithmatex">\(\iff\)</span> <span class="arithmatex">\(A\)</span> has <span class="arithmatex">\(n\)</span> linearly independent eigenvectors.</p>
-<p><span class="pgmark">p. 2</span></p>
-<p><strong>Thm:</strong> If <span class="arithmatex">\(A\)</span> has <span class="arithmatex">\(n\)</span> distinct eigenvalues <span class="arithmatex">\(\lambda_1, \cdots, \lambda_n\)</span>, then <span class="arithmatex">\(A = XDX^{-1}\)</span>.</p>
-<p><strong>Note:</strong> The converse of the above fails: <span class="arithmatex">\(A\)</span> may be diagonalizable even if its eigenvalues are not distinct (e.g. if <span class="arithmatex">\(A-\lambda I\)</span> has enough eigenvectors).</p>
+<p>The question of diagonalization is whether we can change basis so that <span class="arithmatex">\(A\)</span> becomes diagonal. When the answer is yes, this is the best of all worlds: <span class="arithmatex">\(A\)</span> acts as an independent stretch along each coordinate axis, and powers, inverses, and exponentials become immediate.</p>
+<h2 id="definition">Definition<a class="headerlink" href="#definition" title="Permanent link"></a></h2>
+<p>If <span class="arithmatex">\(A\in\mathbb{R}^{n\times n}\)</span> can be written as</p>
+<div class="arithmatex">\[A=XDX^{-1}\]</div>
+<p>with <span class="arithmatex">\(X\)</span> nonsingular and <span class="arithmatex">\(D\)</span> diagonal, then <span class="arithmatex">\(A\)</span> is <strong>diagonalizable</strong>; otherwise <span class="arithmatex">\(A\)</span> is <strong>defective</strong>.</p>
+<p>The equation says exactly that <span class="arithmatex">\(A\)</span> is similar to a diagonal matrix. The columns of <span class="arithmatex">\(X\)</span> are eigenvectors and the diagonal entries of <span class="arithmatex">\(D\)</span> are the corresponding eigenvalues — which is where the criterion below comes from.</p>
+<h2 id="key-points-and-properties">Key Points and Properties<a class="headerlink" href="#key-points-and-properties" title="Permanent link"></a></h2>
+<p><strong>Criterion: <span class="arithmatex">\(n\)</span> linearly independent eigenvectors.</strong> <span class="arithmatex">\(A=XDX^{-1}\)</span> <span class="arithmatex">\(\iff\)</span> <span class="arithmatex">\(A\)</span> has <span class="arithmatex">\(n\)</span> linearly independent eigenvectors.</p>
+<p>Right-multiply <span class="arithmatex">\(A=XDX^{-1}\)</span> by <span class="arithmatex">\(X\)</span> to get <span class="arithmatex">\(AX=XD\)</span>. Write <span class="arithmatex">\(X=[x_1\ \cdots\ x_n]\)</span> and <span class="arithmatex">\(D=\operatorname{diag}(\lambda_1,\dots,\lambda_n)\)</span>; comparing <span class="arithmatex">\(j\)</span>-th columns gives</p>
+<div class="arithmatex">\[Ax_j=\lambda_jx_j .\]</div>
+<p>Since <span class="arithmatex">\(X\)</span> is nonsingular, <span class="arithmatex">\(x_1,\dots,x_n\)</span> are linearly independent. Conversely, given <span class="arithmatex">\(n\)</span> independent eigenvectors, use them as the columns of <span class="arithmatex">\(X\)</span>; the identity holds column by column, so <span class="arithmatex">\(AX=XD\)</span> with <span class="arithmatex">\(X\)</span> invertible, hence <span class="arithmatex">\(A=XDX^{-1}\)</span>. Both directions are just column comparison; there is nothing extra.</p>
+<p><strong>Distinct eigenvalues are sufficient.</strong> If the <span class="arithmatex">\(n\)</span> eigenvalues are pairwise distinct, the corresponding eigenvectors are linearly independent, so <span class="arithmatex">\(A\)</span> is diagonalizable. This is the cheapest test: you need not compute any eigenspace, only check whether the eigenvalues repeat.</p>
+<p><strong>The converse fails.</strong> Repeated eigenvalues do not prevent diagonalization, as long as the eigenspaces are big enough. For <span class="arithmatex">\(A=I\)</span>, <span class="arithmatex">\(p_A(\lambda)=(1-\lambda)^n\)</span>: one eigenvalue of multiplicity <span class="arithmatex">\(n\)</span>, yet <span class="arithmatex">\(I=III^{-1}\)</span> is already diagonal. The real criterion is never "eigenvalues distinct" but <strong>"enough eigenvectors"</strong>; in multiplicity language, the geometric multiplicity of every eigenvalue must equal its algebraic multiplicity.</p>
+<p><strong>Diagonalization is not unique.</strong> Eigenvectors may be rescaled or replaced by other basis vectors of the same eigenspace, and diagonal entries may be reordered as long as the columns of <span class="arithmatex">\(X\)</span> are reordered with them. Any valid pair <span class="arithmatex">\((X,D)\)</span> is a correct answer.</p>
+<p><strong>Powers become trivial.</strong> If <span class="arithmatex">\(A=XDX^{-1}\)</span>, then</p>
+<div class="arithmatex">\[A^k=(XDX^{-1})^k=XD^kX^{-1},\]</div>
+<p>with <span class="arithmatex">\(D^k=\operatorname{diag}(\lambda_1^k,\dots,\lambda_n^k)\)</span>. Computing <span class="arithmatex">\(A^k\)</span> reduces to taking the <span class="arithmatex">\(k\)</span>-th power of <span class="arithmatex">\(n\)</span> scalars. Likewise <span class="arithmatex">\(A^{-1}=XD^{-1}X^{-1}\)</span> (provided <span class="arithmatex">\(\lambda_i\ne0\)</span>), <span class="arithmatex">\(\det A=\prod\lambda_i\)</span>, and <span class="arithmatex">\(\operatorname{tr}A=\sum\lambda_i\)</span> are all visible at a glance.</p>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link"></a></h2>
+<p>Take</p>
+<div class="arithmatex">\[A=\begin{bmatrix}3&amp;1\\ 0&amp;2\end{bmatrix}.\]</div>
+<p>The previous page found eigenvalues <span class="arithmatex">\(3,2\)</span> with eigenvectors <span class="arithmatex">\((1,0)^T\)</span> and <span class="arithmatex">\((1,-1)^T\)</span>. They are distinct, so <span class="arithmatex">\(A\)</span> is diagonalizable:</p>
+<div class="arithmatex">\[X=\begin{bmatrix}1&amp;1\\ 0&amp;-1\end{bmatrix},\qquad D=\begin{bmatrix}3&amp;0\\ 0&amp;2\end{bmatrix},\qquad X^{-1}=\begin{bmatrix}1&amp;1\\ 0&amp;-1\end{bmatrix},\]</div>
+<p>where <span class="arithmatex">\(X^{-1}=X\)</span> because <span class="arithmatex">\(X^2=I\)</span>. Check <span class="arithmatex">\(XDX^{-1}\)</span>:</p>
+<div class="arithmatex">\[XD=\begin{bmatrix}3&amp;2\\ 0&amp;-2\end{bmatrix},\qquad XDX^{-1}=\begin{bmatrix}3&amp;2\\ 0&amp;-2\end{bmatrix}\begin{bmatrix}1&amp;1\\ 0&amp;-1\end{bmatrix}=\begin{bmatrix}3&amp;1\\ 0&amp;2\end{bmatrix},\]</div>
+<p>which is <span class="arithmatex">\(A\)</span>. Hence</p>
+<div class="arithmatex">\[A^5=XD^5X^{-1}=\begin{bmatrix}1&amp;1\\ 0&amp;-1\end{bmatrix}\begin{bmatrix}243&amp;0\\ 0&amp;32\end{bmatrix}\begin{bmatrix}1&amp;1\\ 0&amp;-1\end{bmatrix}=\begin{bmatrix}243&amp;211\\ 0&amp;32\end{bmatrix},\]</div>
+<p>with no need for five matrix multiplications.</p>
+<p>Now the standard non-diagonalizable example:</p>
+<div class="arithmatex">\[B=\begin{bmatrix}1&amp;1\\ 0&amp;1\end{bmatrix}.\]</div>
+<p>The only eigenvalue is <span class="arithmatex">\(\lambda=1\)</span> (algebraic multiplicity <span class="arithmatex">\(2\)</span>), while <span class="arithmatex">\(\operatorname{Null}(B-I)=\operatorname{span}\{(1,0)^T\}\)</span> is one-dimensional, so the geometric multiplicity is <span class="arithmatex">\(1\)</span>. If <span class="arithmatex">\(B\)</span> were diagonalizable, then <span class="arithmatex">\(B=XDX^{-1}\)</span> with <span class="arithmatex">\(D=I\)</span> (the only possible diagonal entries), giving <span class="arithmatex">\(B=XIX^{-1}=I\)</span>, a contradiction. So <span class="arithmatex">\(B\)</span> is defective.</p>
+<h2 id="related">Related<a class="headerlink" href="#related" title="Permanent link"></a></h2>
+<ul>
+<li><a href="eigenvalues-and-characteristic-equation.html">Eigenvalues, Eigenvectors, and the Characteristic Equation</a></li>
+<li><a href="eigenvalue-properties.html">Eigenvalue Properties, Trace, and Determinant</a></li>
+<li><a href="schur-and-spectral-theorem.html">Schur's Theorem and the Spectral Theorem</a></li>
+</ul>
 
 
 

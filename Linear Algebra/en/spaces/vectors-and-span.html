@@ -2550,52 +2550,46 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Definitions and Theorems">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-71" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Lecture notes § 7.1
+        Definitions
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-75" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lecture notes § 7.5
+        Key Points and Properties
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-76" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lecture notes § 7.6
+        Examples
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4073,7 +4067,7 @@
   <span class="md-ellipsis">
     
   
-    Inner Product Axioms, Norms, and Cauchy-Schwarz
+    Inner Product Axioms, Norms, and Cauchy–Schwarz
   
 
     
@@ -4215,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt Process
+    Gram–Schmidt Process
   
 
     
@@ -4726,52 +4720,46 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Definitions and Theorems">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-71" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Lecture notes § 7.1
+        Definitions
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-75" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lecture notes § 7.5
+        Key Points and Properties
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-76" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lecture notes § 7.6
+        Examples
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4798,32 +4786,24 @@
 Lecture notes: Chapter 7 §1, §5, §6<br />
 Original PDFs: <a href="../assets/files/Lecture%20Notes/chapter%207.pdf">Chapter 7 PDF</a></p>
 </blockquote>
-<p>Vector operations in R^n, linear combinations, span, and removing vectors from a spanning set.</p>
-<h2 id="definitions-and-theorems">Definitions and Theorems<a class="headerlink" href="#definitions-and-theorems" title="Permanent link"></a></h2>
-<h3 id="lecture-notes-71">Lecture notes § 7.1<a class="headerlink" href="#lecture-notes-71" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> <span class="arithmatex">\(\mathbb{R}^n = \left\{\begin{bmatrix}x_1\\ \vdots\\ x_n\end{bmatrix} : x_i \in \mathbb{R}\right\}\)</span> is a "Euclidean vector space".</p>
-<p><strong>Def:</strong> For <span class="arithmatex">\(u=\begin{bmatrix}u_1\\ \vdots\\ u_k\end{bmatrix}\)</span>, <span class="arithmatex">\(v=\begin{bmatrix}v_1\\ \vdots\\ v_k\end{bmatrix}\)</span>, <span class="arithmatex">\(\alpha \in \mathbb{R}\)</span>, we let
-① <span class="arithmatex">\(u=v \iff u_1=v_1, \cdots, u_k=v_k\)</span>
-② <span class="arithmatex">\(u+v=\begin{bmatrix}u_1+v_1\\ \vdots\\ u_k+v_k\end{bmatrix}\)</span>
-③ <span class="arithmatex">\(\alpha u=\begin{bmatrix}\alpha u_1\\ \vdots\\ \alpha u_k\end{bmatrix}\)</span>
-④ <span class="arithmatex">\(u-v = u+(-1)v\)</span>
-⑤ <span class="arithmatex">\(\lVert u\rVert = \sqrt{u_1^2+\cdots+u_k^2}\)</span></p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(u,v,w \in \mathbb{R}^k\)</span>, <span class="arithmatex">\(\alpha,\beta \in \mathbb{R}\)</span>, we have
-① <span class="arithmatex">\(u+v=v+u\)</span>
-② <span class="arithmatex">\((u+v)+w = u+(v+w)\)</span>
-③ <span class="arithmatex">\(\alpha(\beta u) = (\alpha\beta)u\)</span>
-④ <span class="arithmatex">\(\alpha(u+v)=\alpha u+\alpha v\)</span>
-⑤ <span class="arithmatex">\((\alpha+\beta)u = \alpha u+\beta u\)</span></p>
-<h3 id="lecture-notes-75">Lecture notes § 7.5<a class="headerlink" href="#lecture-notes-75" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> For <span class="arithmatex">\(u_1,\cdots,u_n \in \mathbb{R}^m\)</span>, <span class="arithmatex">\(c_1,\cdots,c_n \in \mathbb{R}\)</span>, <span class="arithmatex">\(c_1u_1+\cdots+c_nu_n \in \mathbb{R}^m\)</span> is a "linear combination" of <span class="arithmatex">\(u_1,\cdots,u_n\)</span></p>
-<p><strong>Def:</strong> <span class="arithmatex">\(\operatorname{span}\{u_1,\cdots,u_n\} = \{c_1u_1+\cdots+c_nu_n : \forall c_i \in \mathbb{R}\} = \{\text{all possible linear combinations}\}\)</span></p>
-<p><span class="pgmark">p. 5</span></p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(A=\begin{bmatrix}a_1 &amp; \cdots &amp; a_n\end{bmatrix} \in \mathbb{R}^{m\times n}\)</span>. Then <span class="arithmatex">\(Ax=b\)</span> is consistent <span class="arithmatex">\(\iff b \in \operatorname{span}\{a_1,\cdots,a_n\}\)</span>.</p>
-<h3 id="lecture-notes-76">Lecture notes § 7.6<a class="headerlink" href="#lecture-notes-76" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> If <span class="arithmatex">\(V=\operatorname{span}\{u_1,\cdots,u_n\}\)</span>, then <span class="arithmatex">\(\{u_1,\cdots,u_n\}\)</span> is a "spanning set" of <span class="arithmatex">\(V\)</span>.</p>
-<p><strong>Note:</strong> For <span class="arithmatex">\(V\)</span>, spanning set is nonunique in general.</p>
-<p><strong>Thm:</strong> If <span class="arithmatex">\(V=\operatorname{span}\{u_1,\cdots,u_n\}\)</span> and <span class="arithmatex">\(u_k=\sum_{j\ne k} \alpha_j u_j\)</span>, then <span class="arithmatex">\(\{u_1,\cdots,u_n\}\setminus\{u_k\}\)</span> is a spanning set of <span class="arithmatex">\(V\)</span>.</p>
-<p><span class="pgmark">p. 6</span></p>
+<p>We begin with the most concrete setting: <span class="arithmatex">\(\mathbb{R}^n\)</span>, the set of all <span class="arithmatex">\(n\)</span>-dimensional real column vectors. It is the prototype that every abstract vector space later imitates. Here we build two tools — linear combinations, which blend vectors using scalar coefficients, and the span, which collects every blend that is possible. Together they translate linear systems, matrices, and geometry into one shared language.</p>
+<h2 id="definitions">Definitions<a class="headerlink" href="#definitions" title="Permanent link"></a></h2>
+<p>The <strong>Euclidean vector space</strong> is <span class="arithmatex">\(\mathbb{R}^n=\left\{\begin{bmatrix}x_1\\ \vdots\\ x_n\end{bmatrix} : x_i \in \mathbb{R}\right\}\)</span>, where two vectors are equal exactly when all corresponding entries agree. For <span class="arithmatex">\(u,v \in \mathbb{R}^k\)</span> and <span class="arithmatex">\(\alpha \in \mathbb{R}\)</span> we define addition <span class="arithmatex">\(u+v\)</span> and scalar multiplication <span class="arithmatex">\(\alpha u\)</span> entrywise, together with the difference <span class="arithmatex">\(u-v = u+(-1)v\)</span> and the norm <span class="arithmatex">\(\lVert u\rVert = \sqrt{u_1^2+\cdots+u_k^2}\)</span>.</p>
+<p>A <strong>linear combination</strong> of <span class="arithmatex">\(u_1,\ldots,u_n \in \mathbb{R}^m\)</span> with coefficients <span class="arithmatex">\(c_1,\ldots,c_n \in \mathbb{R}\)</span> is the vector <span class="arithmatex">\(c_1u_1+\cdots+c_nu_n\)</span>. The <strong>span</strong> is the set of all such combinations,
+$<span class="arithmatex">\(\operatorname{span}\{u_1,\ldots,u_n\}=\{c_1u_1+\cdots+c_nu_n:\forall c_i \in \mathbb{R}\}.\)</span>$
+If <span class="arithmatex">\(V=\operatorname{span}\{u_1,\ldots,u_n\}\)</span>, the list <span class="arithmatex">\(\{u_1,\ldots,u_n\}\)</span> is called a <strong>spanning set</strong> of <span class="arithmatex">\(V\)</span>.</p>
+<h2 id="key-points-and-properties">Key Points and Properties<a class="headerlink" href="#key-points-and-properties" title="Permanent link"></a></h2>
+<p>Addition and scalar multiplication on <span class="arithmatex">\(\mathbb{R}^k\)</span> obey commutativity <span class="arithmatex">\(u+v=v+u\)</span>, associativity <span class="arithmatex">\((u+v)+w=u+(v+w)\)</span>, and the distributive/mixed rules <span class="arithmatex">\(\alpha(\beta u)=(\alpha\beta)u\)</span>, <span class="arithmatex">\(\alpha(u+v)=\alpha u+\alpha v\)</span>, <span class="arithmatex">\((\alpha+\beta)u=\alpha u+\beta u\)</span>. These identities are exactly the axioms A1–A8 that abstract vector spaces will later assume.</p>
+<p>Span captures solvability directly. For <span class="arithmatex">\(A=\begin{bmatrix}a_1 &amp; \cdots &amp; a_n\end{bmatrix} \in \mathbb{R}^{m\times n}\)</span>, the system <span class="arithmatex">\(Ax=b\)</span> is consistent if and only if <span class="arithmatex">\(b \in \operatorname{span}\{a_1,\ldots,a_n\}\)</span> (§ 7.5). In words, whether the right-hand side is expressible as a combination of the columns decides whether the system has a solution.</p>
+<p>Spanning sets are generally not unique. If <span class="arithmatex">\(V=\operatorname{span}\{u_1,\ldots,u_n\}\)</span> and one vector is a combination of the others, say <span class="arithmatex">\(u_k=\sum_{j\ne k}\alpha_j u_j\)</span>, then deleting <span class="arithmatex">\(u_k\)</span> leaves a set that still spans <span class="arithmatex">\(V\)</span> (§ 7.6). This reduction step is what makes "smallest spanning set" a meaningful notion.</p>
+<h2 id="examples">Examples<a class="headerlink" href="#examples" title="Permanent link"></a></h2>
+<p>In <span class="arithmatex">\(\mathbb{R}^3\)</span> take <span class="arithmatex">\(u_1=\begin{bmatrix}1\\0\\0\end{bmatrix}\)</span>, <span class="arithmatex">\(u_2=\begin{bmatrix}0\\1\\0\end{bmatrix}\)</span>, <span class="arithmatex">\(u_3=\begin{bmatrix}1\\1\\0\end{bmatrix}\)</span>. Since <span class="arithmatex">\(u_3=u_1+u_2\)</span>, the third vector is redundant, so <span class="arithmatex">\(\operatorname{span}\{u_1,u_2,u_3\}=\operatorname{span}\{u_1,u_2\}\)</span>, the <span class="arithmatex">\(xy\)</span>-plane. This space is simultaneously the solution set of <span class="arithmatex">\(z=0\)</span> and the column space of <span class="arithmatex">\(A=\begin{bmatrix}1&amp;0&amp;1\\0&amp;1&amp;1\\0&amp;0&amp;0\end{bmatrix}\)</span>. Removing the redundant vector yields the same space from a smaller spanning set.</p>
+<h2 id="related">Related<a class="headerlink" href="#related" title="Permanent link"></a></h2>
+<ul>
+<li><a href="linear-independence.html">Linear Independence and Dependence</a></li>
+<li><a href="subspaces.html">Subspace Criteria</a></li>
+<li><a href="basis-and-dimension.html">Basis and Dimension</a></li>
+</ul>
 
 
 

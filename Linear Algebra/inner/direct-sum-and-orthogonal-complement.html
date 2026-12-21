@@ -3832,7 +3832,40 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
+        定义
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        要点与性质
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
       
     </span>
   </a>
@@ -4034,7 +4067,7 @@
   <span class="md-ellipsis">
     
   
-    内积公理、范数与 Cauchy-Schwarz 不等式
+    内积公理、范数与 Cauchy–Schwarz 不等式
   
 
     
@@ -4176,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt 正交化
+    Gram–Schmidt 正交化
   
 
     
@@ -4690,7 +4723,40 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
+        定义
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        要点与性质
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
       
     </span>
   </a>
@@ -4720,12 +4786,36 @@
 对应讲义：第 19 章 §1<br />
 原始讲义：<a href="../assets/files/Lecture%20Notes/chapter%2019.pdf">第 19 章 PDF</a></p>
 </blockquote>
-<p>直和的定义、R<sup>n=V⊕V</sup>\perp，以及 (V<sup>\perp)</sup>\perp=V。</p>
-<h2 id="_2">定义与定理<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
-<p><strong>Def:</strong> For <span class="arithmatex">\(U, W \subseteq V\)</span>, if <span class="arithmatex">\(\forall x \in V\)</span>, it can be uniquely written as <span class="arithmatex">\(x = y + z\)</span>, where <span class="arithmatex">\(y \in U\)</span>, <span class="arithmatex">\(z \in W\)</span>. Then <span class="arithmatex">\(V\)</span> is "direct sum" of <span class="arithmatex">\(U\)</span> and <span class="arithmatex">\(W\)</span>, denoted by <span class="arithmatex">\(V = U \oplus W\)</span>.</p>
-<p><strong>Thm:</strong> For subspace <span class="arithmatex">\(V\)</span> of <span class="arithmatex">\(\mathbb{R}^n\)</span>, <span class="arithmatex">\(\mathbb{R}^n = V \oplus V^{\perp}\)</span>.</p>
-<p><span class="pgmark">p. 2</span></p>
-<p><strong>Thm:</strong> <span class="arithmatex">\((V^{\perp})^{\perp} = V\)</span>.</p>
+<p>有了正交补，<span class="arithmatex">\(\mathbb{R}^n\)</span> 可以被干净地劈成两半：<span class="arithmatex">\(V\)</span> 与 <span class="arithmatex">\(V^\perp\)</span>。这一页说明这种「劈法」的准确含义（直和），以及再取一次正交补会回到原空间。</p>
+<h2 id="_2">定义<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
+<p>设 <span class="arithmatex">\(U,W\)</span> 是向量空间 <span class="arithmatex">\(V\)</span> 的子空间。若每个 <span class="arithmatex">\(x\in V\)</span> 都能<strong>唯一</strong>地写成</p>
+<div class="arithmatex">\[x=y+z,\qquad y\in U,\ z\in W,\]</div>
+<p>则称 <span class="arithmatex">\(V\)</span> 是 <span class="arithmatex">\(U\)</span> 与 <span class="arithmatex">\(W\)</span> 的<strong>直和</strong>（direct sum），记</p>
+<div class="arithmatex">\[V=U\oplus W .\]</div>
+<p>关键字是「唯一」。只要求「能写成」是普通的和 <span class="arithmatex">\(V=U+W\)</span>；要求表示唯一，才排除两个子空间有非零交集的情形。事实上</p>
+<div class="arithmatex">\[V=U\oplus W \iff V=U+W \text{ 且 } U\cap W=\{0\}.\]</div>
+<h2 id="_3">要点与性质<a class="headerlink" href="#_3" title="Permanent link"></a></h2>
+<p><strong>正交补给出直和。</strong> 对 <span class="arithmatex">\(\mathbb{R}^n\)</span> 的任意子空间 <span class="arithmatex">\(V\)</span>，</p>
+<div class="arithmatex">\[\mathbb{R}^n=V\oplus V^\perp .\]</div>
+<p>证明分两步。存在性：取 <span class="arithmatex">\(V\)</span> 的一组正交基，把 <span class="arithmatex">\(x\)</span> 投影到 <span class="arithmatex">\(V\)</span> 上得 <span class="arithmatex">\(y\)</span>，则 <span class="arithmatex">\(x-y\perp V\)</span>，故 <span class="arithmatex">\(x=y+(x-y)\)</span> 且 <span class="arithmatex">\(x-y\in V^\perp\)</span>。唯一性：若 <span class="arithmatex">\(y_1+z_1=y_2+z_2\)</span>，则 <span class="arithmatex">\(y_1-y_2=z_2-z_1\in V\cap V^\perp=\{0\}\)</span>。这一步用的正是上一页的「正交子空间只交于零」。</p>
+<p><strong>二次正交补回到自身。</strong></p>
+<div class="arithmatex">\[(V^\perp)^\perp=V .\]</div>
+<p>一个方向是显然的：<span class="arithmatex">\(x\in V\)</span> 与 <span class="arithmatex">\(V^\perp\)</span> 中每个向量正交，故 <span class="arithmatex">\(x\in(V^\perp)^\perp\)</span>，即 <span class="arithmatex">\(V\subseteq(V^\perp)^\perp\)</span>。另一方向靠维数：由 <span class="arithmatex">\(\dim V+\dim V^\perp=n\)</span> 与 <span class="arithmatex">\(\dim V^\perp+\dim(V^\perp)^\perp=n\)</span>，两式相减得 <span class="arithmatex">\(\dim V=\dim(V^\perp)^\perp\)</span>。同维数 + 包含关系，得等号。</p>
+<p>注意这条对<strong>有限维</strong>子空间才成立；无穷维空间里 <span class="arithmatex">\((V^\perp)^\perp\)</span> 可能严格大于 <span class="arithmatex">\(V\)</span> 的闭包。</p>
+<p><strong>直和让坐标唯一。</strong> 一旦 <span class="arithmatex">\(\mathbb{R}^n=V\oplus V^\perp\)</span>，每个向量 <span class="arithmatex">\(x\)</span> 就有了唯一的「<span class="arithmatex">\(V\)</span> 分量 + 垂直分量」。这正是最小二乘的出发点：方程 <span class="arithmatex">\(Ax=b\)</span> 一般无解，但可以把 <span class="arithmatex">\(b\)</span> 拆成 <span class="arithmatex">\(\operatorname{col}(A)\)</span> 内的部分与垂直部分，前者可解，后者是最小残差。</p>
+<h2 id="_4">例子<a class="headerlink" href="#_4" title="Permanent link"></a></h2>
+<p>取 <span class="arithmatex">\(V=\operatorname{span}\{(1,1,0)^T\}\)</span> 于 <span class="arithmatex">\(\mathbb{R}^3\)</span>。<span class="arithmatex">\(V^\perp\)</span> 是方程 <span class="arithmatex">\(x_1+x_2=0\)</span> 的解空间，维数 <span class="arithmatex">\(2\)</span>，基可取 <span class="arithmatex">\((1,-1,0)^T\)</span>、<span class="arithmatex">\((0,0,1)^T\)</span>。</p>
+<p>取 <span class="arithmatex">\(x=(3,1,5)^T\)</span>。它在 <span class="arithmatex">\(V\)</span> 上的分量是投影</p>
+<div class="arithmatex">\[y=\frac{x\cdot (1,1,0)^T}{\lVert (1,1,0)^T\rVert^2}(1,1,0)^T=\frac{4}{2}(1,1,0)^T=(2,2,0)^T,\]</div>
+<p>垂直分量为 <span class="arithmatex">\(z=x-y=(1,-1,5)^T\)</span>。检验：<span class="arithmatex">\(z\cdot(1,1,0)^T=1-1=0\)</span>，确实落在 <span class="arithmatex">\(V^\perp\)</span>。于是</p>
+<div class="arithmatex">\[(3,1,5)^T=\underbrace{(2,2,0)^T}_{\in V}+\underbrace{(1,-1,5)^T}_{\in V^\perp},\]</div>
+<p>表示唯一。再取一次正交补：<span class="arithmatex">\(V^\perp\)</span> 的正交补由「与 <span class="arithmatex">\((1,-1,0)^T\)</span> 和 <span class="arithmatex">\((0,0,1)^T\)</span> 都正交」决定，即 <span class="arithmatex">\(x_1-x_2=0\)</span> 且 <span class="arithmatex">\(x_3=0\)</span>，解空间正是 <span class="arithmatex">\(\operatorname{span}\{(1,1,0)^T\}=V\)</span>。</p>
+<h2 id="_5">相关<a class="headerlink" href="#_5" title="Permanent link"></a></h2>
+<ul>
+<li><a href="orthogonal-subspaces.html">正交子空间与正交补</a></li>
+<li><a href="least-squares.html">最小二乘与正规方程</a></li>
+<li><a href="../spaces/basis-and-dimension.html">基与维数</a></li>
+</ul>
 
 
 

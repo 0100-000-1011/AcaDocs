@@ -3967,7 +3967,7 @@
   <span class="md-ellipsis">
     
   
-    Inner Product Axioms, Norms, and Cauchy-Schwarz
+    Inner Product Axioms, Norms, and Cauchy–Schwarz
   
 
     
@@ -4109,7 +4109,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt Process
+    Gram–Schmidt Process
   
 
     
@@ -4624,41 +4624,46 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Definitions and Theorems">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-242" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Lecture notes § 24.2
+        Definitions
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-243" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lecture notes § 24.3
+        Key Points and Properties
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4713,41 +4718,46 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Definitions and Theorems">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-242" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Lecture notes § 24.2
+        Definitions
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-243" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lecture notes § 24.3
+        Key Points and Properties
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4774,27 +4784,45 @@
 Lecture notes: Chapter 24 §2, §3<br />
 Original PDFs: <a href="../assets/files/Lecture%20Notes/chapter%2024.pdf">Chapter 24 PDF</a></p>
 </blockquote>
-<p>Positive definite, semidefinite and indefinite matrices via eigenvalue signs, and the principal-minor test.</p>
-<h2 id="definitions-and-theorems">Definitions and Theorems<a class="headerlink" href="#definitions-and-theorems" title="Permanent link"></a></h2>
-<h3 id="lecture-notes-242">Lecture notes § 24.2<a class="headerlink" href="#lecture-notes-242" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> For symmetric <span class="arithmatex">\(A \in \mathbb{R}^{n\times n}\)</span>:
-- <span class="arithmatex">\(A \succ 0\)</span>: <span class="arithmatex">\(A\)</span> is "positive definite" if <span class="arithmatex">\(x^TAx &gt; 0\ \forall x \ne \vec{0}\)</span>;
-- <span class="arithmatex">\(A \succeq 0\)</span>: <span class="arithmatex">\(A\)</span> is "positive semidefinite" if <span class="arithmatex">\(x^TAx \ge 0\ \forall x \ne \vec{0}\)</span>;
-- <span class="arithmatex">\(A \prec 0\)</span>: <span class="arithmatex">\(A\)</span> is "negative definite" if <span class="arithmatex">\(x^TAx &lt; 0\ \forall x \ne \vec{0}\)</span>;
-- <span class="arithmatex">\(A \preceq 0\)</span>: <span class="arithmatex">\(A\)</span> is "negative semidefinite" if <span class="arithmatex">\(x^TAx \le 0\ \forall x \ne \vec{0}\)</span>;
-- otherwise (<span class="arithmatex">\(x^TAx\)</span> takes both signs) <span class="arithmatex">\(A\)</span> is "indefinite".</p>
-<p><span class="pgmark">p. 2</span></p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(A \succ 0 \iff \lambda_1, \cdots, \lambda_n &gt; 0\)</span>.</p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(A \succeq 0 \iff \lambda_1, \cdots, \lambda_n \ge 0\)</span>; <span class="arithmatex">\(A \prec 0 \iff \lambda_1, \cdots, \lambda_n &lt; 0\)</span>; <span class="arithmatex">\(A \preceq 0 \iff \lambda_1, \cdots, \lambda_n \le 0\)</span>; <span class="arithmatex">\(A\)</span> indefinite <span class="arithmatex">\(\iff\)</span> some <span class="arithmatex">\(\lambda_i &gt; 0\)</span> and some <span class="arithmatex">\(\lambda_j &lt; 0\)</span>.</p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(A \succ 0 \Rightarrow \det(A) &gt; 0\)</span>.</p>
-<p><strong>Note:</strong> <span class="arithmatex">\(\det(A) &gt; 0 \not\Rightarrow A \succ 0\)</span>.</p>
-<h3 id="lecture-notes-243">Lecture notes § 24.3<a class="headerlink" href="#lecture-notes-243" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> For symmetric <span class="arithmatex">\(A \in \mathbb{R}^{n\times n}\)</span> and <span class="arithmatex">\(S \subseteq \{1, \cdots, n\}\)</span>, <span class="arithmatex">\(A_S\)</span> is the "principal submatrix" obtained by extracting the entries <span class="arithmatex">\(a_{ij}\)</span> with <span class="arithmatex">\(i, j \in S\)</span>.</p>
-<p><span class="pgmark">p. 3</span></p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(A \succ 0 \Rightarrow A_S \succ 0\)</span> for all <span class="arithmatex">\(S \subseteq \{1, \cdots, n\}\)</span>.</p>
-<p><strong>Note:</strong> Can use the above theorem to check whether <span class="arithmatex">\(A \succ 0\)</span>: if some principal submatrix <span class="arithmatex">\(A_S\)</span> is not positive definite (e.g. <span class="arithmatex">\(\det(A_S) \le 0\)</span>), then <span class="arithmatex">\(A \not\succ 0\)</span>.</p>
-<p><span class="pgmark">p. 4</span></p>
-<p>(blank / scan noise page)</p>
+<p>The sign of the quadratic form <span class="arithmatex">\(x^TAx\)</span> determines its geometry, and it decides whether many optimisation problems have a solution at all. Classifying symmetric matrices by that sign is where the chapter lands.</p>
+<h2 id="definitions">Definitions<a class="headerlink" href="#definitions" title="Permanent link"></a></h2>
+<p>Let <span class="arithmatex">\(A\in\mathbb{R}^{n\times n}\)</span> be symmetric. Classify it by the sign of <span class="arithmatex">\(x^TAx\)</span> for all <span class="arithmatex">\(x\ne\vec0\)</span>:</p>
+<ul>
+<li>if <span class="arithmatex">\(x^TAx&gt;0\)</span> always, <span class="arithmatex">\(A\)</span> is <strong>positive definite</strong>, written <span class="arithmatex">\(A\succ0\)</span>;</li>
+<li>if <span class="arithmatex">\(x^TAx\ge0\)</span> always, <span class="arithmatex">\(A\)</span> is <strong>positive semidefinite</strong>, <span class="arithmatex">\(A\succeq0\)</span>;</li>
+<li>if <span class="arithmatex">\(x^TAx&lt;0\)</span> always, <span class="arithmatex">\(A\)</span> is <strong>negative definite</strong>, <span class="arithmatex">\(A\prec0\)</span>;</li>
+<li>if <span class="arithmatex">\(x^TAx\le0\)</span> always, <span class="arithmatex">\(A\)</span> is <strong>negative semidefinite</strong>, <span class="arithmatex">\(A\preceq0\)</span>;</li>
+<li>if <span class="arithmatex">\(x^TAx\)</span> takes both signs, <span class="arithmatex">\(A\)</span> is <strong>indefinite</strong>.</li>
+</ul>
+<p>For <span class="arithmatex">\(S\subseteq\{1,\dots,n\}\)</span>, the submatrix <span class="arithmatex">\(A_S\)</span> formed from entries <span class="arithmatex">\(a_{ij}\)</span> with both <span class="arithmatex">\(i,j\in S\)</span> is the <strong>principal submatrix</strong> of <span class="arithmatex">\(A\)</span> on <span class="arithmatex">\(S\)</span>. When <span class="arithmatex">\(S=\{1,\dots,k\}\)</span> it is called a <strong>leading principal submatrix</strong>.</p>
+<h2 id="key-points-and-properties">Key Points and Properties<a class="headerlink" href="#key-points-and-properties" title="Permanent link"></a></h2>
+<p><strong>The classification is entirely governed by eigenvalue signs.</strong> By the spectral theorem <span class="arithmatex">\(A=QDQ^T\)</span>; put <span class="arithmatex">\(x=Qy\)</span> to get <span class="arithmatex">\(x^TAx=\sum_i\lambda_iy_i^2\)</span>, and <span class="arithmatex">\(y\)</span> ranges over <span class="arithmatex">\(\mathbb{R}^n\)</span> exactly when <span class="arithmatex">\(x\)</span> does. Hence</p>
+<div class="arithmatex">\[A\succ0\iff\lambda_1,\dots,\lambda_n&gt;0,\qquad A\succeq0\iff\lambda_i\ge0\ \forall i,\]</div>
+<p>with the negative cases analogous and indefiniteness equivalent to having both a positive and a negative eigenvalue. Taking <span class="arithmatex">\(y=e_i\)</span> supplies the converse half: if some <span class="arithmatex">\(\lambda_i\le0\)</span>, the corresponding eigenvector breaks positive definiteness.</p>
+<p><strong><span class="arithmatex">\(\det A&gt;0\)</span> is only necessary.</strong> If <span class="arithmatex">\(A\succ0\)</span> then <span class="arithmatex">\(\det A=\prod\lambda_i&gt;0\)</span>. The converse fails: <span class="arithmatex">\(\begin{bmatrix}-1&amp;0\\ 0&amp;-2\end{bmatrix}\)</span> has determinant <span class="arithmatex">\(2&gt;0\)</span> yet is negative definite. A positive determinant is never a valid test for positive definiteness.</p>
+<p><strong>Principal submatrices inherit positive definiteness.</strong> If <span class="arithmatex">\(A\succ0\)</span> then <span class="arithmatex">\(A_S\succ0\)</span> for every <span class="arithmatex">\(S\)</span>. The reason is immediate: given nonzero <span class="arithmatex">\(y\in\mathbb{R}^{|S|}\)</span>, extend it to <span class="arithmatex">\(x\in\mathbb{R}^n\)</span> by inserting zeros outside <span class="arithmatex">\(S\)</span>; then <span class="arithmatex">\(y^TA_Sy=x^TAx&gt;0\)</span>.</p>
+<p>The practical value lies in the contrapositive: <strong>if a single principal submatrix fails to be positive definite (for instance <span class="arithmatex">\(\det A_S\le0\)</span>), then <span class="arithmatex">\(A\)</span> is not positive definite.</strong> One small <span class="arithmatex">\(1\times1\)</span> or <span class="arithmatex">\(2\times2\)</span> determinant can rule out the whole matrix at negligible cost.</p>
+<p><strong>All leading principal minors positive is necessary and sufficient.</strong> This is Sylvester's criterion: a symmetric <span class="arithmatex">\(A\)</span> is positive definite <span class="arithmatex">\(\iff\)</span> its <span class="arithmatex">\(n\)</span> leading principal minors</p>
+<div class="arithmatex">\[\det A_{\{1\}},\ \det A_{\{1,2\}},\ \dots,\ \det A_{\{1,\dots,n\}}\]</div>
+<p>are all positive. The word "leading" cannot be dropped. A test proceeds for <span class="arithmatex">\(k=1,2,\dots,n\)</span> and stops as soon as a value <span class="arithmatex">\(\le0\)</span> appears.</p>
+<p><strong>Semidefiniteness is subtler.</strong> Positive semidefiniteness requires <strong>all</strong> principal minors to be <span class="arithmatex">\(\ge0\)</span> (not just the leading ones), equivalently all eigenvalues <span class="arithmatex">\(\ge0\)</span>. Checking only the leading minors for <span class="arithmatex">\(\ge0\)</span> does not exclude the indefinite case.</p>
+<p><strong>Relation to Cholesky.</strong> <span class="arithmatex">\(A\succ0\)</span> is equivalent to the existence of a lower triangular <span class="arithmatex">\(L\)</span> with positive diagonal such that <span class="arithmatex">\(A=LL^T\)</span>. This is the Cholesky decomposition, and it is the standard numerical test for positive definiteness: the factorisation fails the moment a negative number would need a square root.</p>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link"></a></h2>
+<p>Take</p>
+<div class="arithmatex">\[A=\begin{bmatrix}2&amp;-1&amp;0\\ -1&amp;2&amp;-1\\ 0&amp;-1&amp;2\end{bmatrix}.\]</div>
+<p>The leading minors: <span class="arithmatex">\(\det A_{\{1\}}=2&gt;0\)</span>; <span class="arithmatex">\(\det A_{\{1,2\}}=2\cdot2-1=3&gt;0\)</span>; <span class="arithmatex">\(\det A=2(4-1)-(-1)(-2)=6-2=4&gt;0\)</span>. All three positive, so <span class="arithmatex">\(A\succ0\)</span>. (This is the one-dimensional discrete Laplacian, the energy matrix of the discretised heat equation, so its definiteness carries physical meaning.)</p>
+<p>Next,</p>
+<div class="arithmatex">\[B=\begin{bmatrix}1&amp;2\\ 2&amp;1\end{bmatrix}.\]</div>
+<p>Since <span class="arithmatex">\(\det B=1-4=-3&lt;0\)</span>, the principal-minor test immediately shows <span class="arithmatex">\(B\)</span> is not positive definite; indeed its eigenvalues are <span class="arithmatex">\(3\)</span> and <span class="arithmatex">\(-1\)</span>, so <span class="arithmatex">\(B\)</span> is indefinite.</p>
+<p>Finally a determinant trap:</p>
+<div class="arithmatex">\[C=\begin{bmatrix}-1&amp;0&amp;0\\ 0&amp;-2&amp;0\\ 0&amp;0&amp;-3\end{bmatrix}.\]</div>
+<p>Here <span class="arithmatex">\(\det C=-6\)</span>, but taking <span class="arithmatex">\(S=\{1\}\)</span> gives <span class="arithmatex">\(\det C_{\{1\}}=-1\le0\)</span>, which settles the matter without any determinant computation. Work from the smallest minors upward: checking diagonal entries first usually ends the question in one step.</p>
+<h2 id="related">Related<a class="headerlink" href="#related" title="Permanent link"></a></h2>
+<ul>
+<li><a href="quadratic-forms.html">Quadratic Forms and Their Symmetric Matrices</a></li>
+<li><a href="schur-and-spectral-theorem.html">Schur's Theorem and the Spectral Theorem</a></li>
+<li><a href="../determinant/determinant-axioms.html">Axiomatic Definition of the Determinant</a></li>
+</ul>
 
 
 

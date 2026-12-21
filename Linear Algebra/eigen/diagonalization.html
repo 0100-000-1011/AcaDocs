@@ -3969,7 +3969,7 @@
   <span class="md-ellipsis">
     
   
-    内积公理、范数与 Cauchy-Schwarz 不等式
+    内积公理、范数与 Cauchy–Schwarz 不等式
   
 
     
@@ -4111,7 +4111,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt 正交化
+    Gram–Schmidt 正交化
   
 
     
@@ -4487,7 +4487,40 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
+        定义
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        要点与性质
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
       
     </span>
   </a>
@@ -4690,7 +4723,40 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
+        定义
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        要点与性质
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
       
     </span>
   </a>
@@ -4720,14 +4786,42 @@
 对应讲义：第 23 章 §1<br />
 原始讲义：<a href="../assets/files/Lecture%20Notes/chapter%2023.pdf">第 23 章 PDF</a></p>
 </blockquote>
-<p>可对角化的定义、特征向量基判别法，以及互异特征值充分条件。</p>
-<h2 id="_2">定义与定理<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
-<p><strong>Def:</strong> If <span class="arithmatex">\(A \in \mathbb{R}^{n\times n}\)</span> can be written as <span class="arithmatex">\(A = XDX^{-1}\)</span> where <span class="arithmatex">\(X\)</span> is nonsingular and <span class="arithmatex">\(D\)</span> is diagonal, then <span class="arithmatex">\(A\)</span> is "diagonalizable"; otherwise <span class="arithmatex">\(A\)</span> is "defective".</p>
-<p><strong>Note:</strong> ① If <span class="arithmatex">\(A = XDX^{-1}\)</span>, then <span class="arithmatex">\(A\)</span> is similar to <span class="arithmatex">\(D\)</span>. ② If <span class="arithmatex">\(A = XDX^{-1}\)</span>, then <span class="arithmatex">\(A^k = (XDX^{-1})^k = XD^kX^{-1}\)</span>. ③ If <span class="arithmatex">\(A\)</span> is diagonalizable, then <span class="arithmatex">\(A = XDX^{-1}\)</span> is not unique.</p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(A = XDX^{-1}\)</span> (with <span class="arithmatex">\(X\)</span> nonsingular, <span class="arithmatex">\(D\)</span> diagonal) <span class="arithmatex">\(\iff\)</span> <span class="arithmatex">\(A\)</span> has <span class="arithmatex">\(n\)</span> linearly independent eigenvectors.</p>
-<p><span class="pgmark">p. 2</span></p>
-<p><strong>Thm:</strong> If <span class="arithmatex">\(A\)</span> has <span class="arithmatex">\(n\)</span> distinct eigenvalues <span class="arithmatex">\(\lambda_1, \cdots, \lambda_n\)</span>, then <span class="arithmatex">\(A = XDX^{-1}\)</span>.</p>
-<p><strong>Note:</strong> The converse of the above fails: <span class="arithmatex">\(A\)</span> may be diagonalizable even if its eigenvalues are not distinct (e.g. if <span class="arithmatex">\(A-\lambda I\)</span> has enough eigenvectors).</p>
+<p>对角化的问题是：能不能换一组基，让 <span class="arithmatex">\(A\)</span> 变成对角矩阵？如果行，这是最好的情形——<span class="arithmatex">\(A\)</span> 的作用变成在各坐标轴上分别拉伸，幂、逆、指数全部随手可得。</p>
+<h2 id="_2">定义<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
+<p>若 <span class="arithmatex">\(A\in\mathbb{R}^{n\times n}\)</span> 可以写成</p>
+<div class="arithmatex">\[A=XDX^{-1},\]</div>
+<p>其中 <span class="arithmatex">\(X\)</span> 非奇异、<span class="arithmatex">\(D\)</span> 为对角矩阵，则称 <span class="arithmatex">\(A\)</span> <strong>可对角化</strong>；否则称 <span class="arithmatex">\(A\)</span> 为<strong>亏损矩阵</strong>（defective）。</p>
+<p>注意这个式子等价于说 <span class="arithmatex">\(A\)</span> 相似于对角矩阵。<span class="arithmatex">\(X\)</span> 的列就是特征向量，<span class="arithmatex">\(D\)</span> 的对角元就是对应的特征值——这正是下面判据的来源。</p>
+<h2 id="_3">要点与性质<a class="headerlink" href="#_3" title="Permanent link"></a></h2>
+<p><strong>判据：有 <span class="arithmatex">\(n\)</span> 个线性无关的特征向量。</strong> <span class="arithmatex">\(A=XDX^{-1}\)</span> <span class="arithmatex">\(\iff\)</span> <span class="arithmatex">\(A\)</span> 有 <span class="arithmatex">\(n\)</span> 个线性无关的特征向量。</p>
+<p>把 <span class="arithmatex">\(A=XDX^{-1}\)</span> 右乘 <span class="arithmatex">\(X\)</span> 得 <span class="arithmatex">\(AX=XD\)</span>。设 <span class="arithmatex">\(X=[x_1\ \cdots\ x_n]\)</span>、<span class="arithmatex">\(D=\operatorname{diag}(\lambda_1,\dots,\lambda_n)\)</span>，比较两边第 <span class="arithmatex">\(j\)</span> 列：</p>
+<div class="arithmatex">\[Ax_j=\lambda_jx_j .\]</div>
+<p>而 <span class="arithmatex">\(X\)</span> 非奇异意味着 <span class="arithmatex">\(x_1,\dots,x_n\)</span> 线性无关。反之若已有 <span class="arithmatex">\(n\)</span> 个线性无关的特征向量，以它们为列构造 <span class="arithmatex">\(X\)</span>，上式对每列成立，于是 <span class="arithmatex">\(AX=XD\)</span> 且 <span class="arithmatex">\(X\)</span> 可逆，得 <span class="arithmatex">\(A=XDX^{-1}\)</span>。两个方向都是逐列比较，没有额外内容。</p>
+<p><strong>互异特征值是充分条件。</strong> 若 <span class="arithmatex">\(n\)</span> 个特征值互不相同，对应的 <span class="arithmatex">\(n\)</span> 个特征向量线性无关（互异特征值定理），因此 <span class="arithmatex">\(A\)</span> 可对角化。这是最省事的判别法：不用解特征空间，只看特征值有没有重复。</p>
+<p><strong>反过来不成立。</strong> 特征值有重复时仍可能可对角化，只要特征空间足够大。例如 <span class="arithmatex">\(A=I\)</span>：<span class="arithmatex">\(p_A(\lambda)=(1-\lambda)^n\)</span>，只有一个特征值且重数为 <span class="arithmatex">\(n\)</span>，但 <span class="arithmatex">\(I=III^{-1}\)</span> 已经是对角的。判据的关键从来不是特征值互异，而是<strong>特征向量够不够</strong>；用几何重数说，就是每个 <span class="arithmatex">\(\lambda\)</span> 的几何重数必须等于代数重数。</p>
+<p><strong>对角化不唯一。</strong> 特征向量的选取可以差一个标量倍数、可以换基，<span class="arithmatex">\(D\)</span> 中特征值的排列也可以换（同时重排 <span class="arithmatex">\(X\)</span> 的列）。所以「求 <span class="arithmatex">\(X,D\)</span>」的答案本来就不唯一，只要满足等式即可。</p>
+<p><strong>好处：幂变得平凡。</strong> 若 <span class="arithmatex">\(A=XDX^{-1}\)</span>，则</p>
+<div class="arithmatex">\[A^k=(XDX^{-1})^k=XD^kX^{-1},\]</div>
+<p>而 <span class="arithmatex">\(D^k=\operatorname{diag}(\lambda_1^k,\dots,\lambda_n^k)\)</span>。于是求 <span class="arithmatex">\(A^k\)</span> 归结为求两个数的 <span class="arithmatex">\(k\)</span> 次幂。同理 <span class="arithmatex">\(A^{-1}=XD^{-1}X^{-1}\)</span>（要求 <span class="arithmatex">\(\lambda_i\ne0\)</span>），<span class="arithmatex">\(\det A=\prod\lambda_i\)</span>，<span class="arithmatex">\(\operatorname{tr}A=\sum\lambda_i\)</span> 也都一眼可见。</p>
+<h2 id="_4">例子<a class="headerlink" href="#_4" title="Permanent link"></a></h2>
+<p>取</p>
+<div class="arithmatex">\[A=\begin{bmatrix}3&amp;1\\ 0&amp;2\end{bmatrix}.\]</div>
+<p>上一页已算出特征值 <span class="arithmatex">\(3,2\)</span> 与特征向量 <span class="arithmatex">\((1,0)^T\)</span>、<span class="arithmatex">\((1,-1)^T\)</span>。互异，故可对角化：</p>
+<div class="arithmatex">\[X=\begin{bmatrix}1&amp;1\\ 0&amp;-1\end{bmatrix},\qquad D=\begin{bmatrix}3&amp;0\\ 0&amp;2\end{bmatrix},\qquad X^{-1}=\begin{bmatrix}1&amp;1\\ 0&amp;-1\end{bmatrix}\]</div>
+<p>（这里 <span class="arithmatex">\(X^{-1}=X\)</span>，因为 <span class="arithmatex">\(X^2=I\)</span>）。验算 <span class="arithmatex">\(XDX^{-1}\)</span>：</p>
+<div class="arithmatex">\[XD=\begin{bmatrix}3&amp;2\\ 0&amp;-2\end{bmatrix},\qquad XDX^{-1}=\begin{bmatrix}3&amp;2\\ 0&amp;-2\end{bmatrix}\begin{bmatrix}1&amp;1\\ 0&amp;-1\end{bmatrix}=\begin{bmatrix}3&amp;1\\ 0&amp;2\end{bmatrix},\]</div>
+<p>回到 <span class="arithmatex">\(A\)</span>。于是</p>
+<div class="arithmatex">\[A^5=XD^5X^{-1}=\begin{bmatrix}1&amp;1\\ 0&amp;-1\end{bmatrix}\begin{bmatrix}243&amp;0\\ 0&amp;32\end{bmatrix}\begin{bmatrix}1&amp;1\\ 0&amp;-1\end{bmatrix}=\begin{bmatrix}243&amp;211\\ 0&amp;32\end{bmatrix},\]</div>
+<p>不用做五次矩阵乘法。</p>
+<p>再看不可对角化的典型例子：</p>
+<div class="arithmatex">\[B=\begin{bmatrix}1&amp;1\\ 0&amp;1\end{bmatrix}.\]</div>
+<p>特征值只有 <span class="arithmatex">\(\lambda=1\)</span>（代数重数 <span class="arithmatex">\(2\)</span>），而 <span class="arithmatex">\(\operatorname{Null}(B-I)=\operatorname{span}\{(1,0)^T\}\)</span> 只有一维，几何重数 <span class="arithmatex">\(1\)</span>。若 <span class="arithmatex">\(B\)</span> 可对角化，则 <span class="arithmatex">\(B=XDX^{-1}\)</span> 且 <span class="arithmatex">\(D=I\)</span>（对角元只能是 <span class="arithmatex">\(1\)</span>），于是 <span class="arithmatex">\(B=XIX^{-1}=I\)</span>，矛盾。所以 <span class="arithmatex">\(B\)</span> 是亏损矩阵。</p>
+<h2 id="_5">相关<a class="headerlink" href="#_5" title="Permanent link"></a></h2>
+<ul>
+<li><a href="eigenvalues-and-characteristic-equation.html">特征值、特征向量与特征方程</a></li>
+<li><a href="eigenvalue-properties.html">特征值的运算性质、迹与行列式</a></li>
+<li><a href="schur-and-spectral-theorem.html">Schur 定理与谱定理</a></li>
+</ul>
 
 
 

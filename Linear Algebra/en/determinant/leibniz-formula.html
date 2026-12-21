@@ -3289,10 +3289,43 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
+        Definitions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Points and Properties
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
       
     </span>
   </a>
@@ -4034,7 +4067,7 @@
   <span class="md-ellipsis">
     
   
-    Inner Product Axioms, Norms, and Cauchy-Schwarz
+    Inner Product Axioms, Norms, and Cauchy–Schwarz
   
 
     
@@ -4176,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt Process
+    Gram–Schmidt Process
   
 
     
@@ -4687,10 +4720,43 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
+        Definitions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Points and Properties
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
       
     </span>
   </a>
@@ -4720,14 +4786,30 @@
 Lecture notes: Chapter 15<br />
 Original PDFs: <a href="../assets/files/Lecture%20Notes/chapter%2015.pdf">Chapter 15 PDF</a></p>
 </blockquote>
-<p>Signs of permutations, inversion numbers, and the Leibniz formula for determinants.</p>
-<h2 id="definitions-and-theorems">Definitions and Theorems<a class="headerlink" href="#definitions-and-theorems" title="Permanent link"></a></h2>
-<p><span class="pgmark">p. 1</span></p>
-<p><strong>Def:</strong> <span class="arithmatex">\(\vec{\sigma} = (\sigma_1, \sigma_2, \cdots, \sigma_n)\)</span> is a "permutation" of <span class="arithmatex">\((1,\cdots,n)\)</span> if <span class="arithmatex">\(\{\sigma_1, \cdots, \sigma_n\} = \{1, \cdots, n\}\)</span>.</p>
-<p><strong>Def:</strong> <span class="arithmatex">\(\tau(\vec{\sigma}) = (-1)^m\)</span>, where <span class="arithmatex">\(m\)</span> is <span class="arithmatex">\(#\)</span> of swaps it requires to get <span class="arithmatex">\(\vec{\sigma}\)</span> from <span class="arithmatex">\((1,\cdots,n)\)</span>.</p>
-<p><strong>Def:</strong> For <span class="arithmatex">\(A \in \mathbb{R}^{n\times n}\)</span> and <span class="arithmatex">\(\vec{\sigma} = (\sigma_1, \cdots, \sigma_n)\)</span>, <span class="arithmatex">\(f(\vec{\sigma}) = \tau(\vec{\sigma}) a_{\sigma_1 1} a_{\sigma_2 2} \cdots a_{\sigma_n n}\)</span></p>
-<p><strong>Theorem (Leibniz Formula):</strong> <span class="arithmatex">\(\det(A) = \sum_{\text{all }\vec{\sigma}} f(\vec{\sigma})\)</span>.</p>
-<p><span class="pgmark">p. 2</span></p>
+<p>Cofactor expansion is recursive, and expanding layer by layer is expensive. The Leibniz formula gives a flat, explicit expression instead: the determinant is a sum of <span class="arithmatex">\(n!\)</span> terms, each the product of <span class="arithmatex">\(n\)</span> entries taken from distinct rows and distinct columns, carrying a sign determined by a permutation. This is the combinatorial essence of the determinant, and it explains why permutation signs and inversion counts matter at all.</p>
+<h2 id="definitions">Definitions<a class="headerlink" href="#definitions" title="Permanent link"></a></h2>
+<ul>
+<li>A <strong>permutation</strong> <span class="arithmatex">\(\vec{\sigma}=(\sigma_1,\sigma_2,\ldots,\sigma_n)\)</span> of <span class="arithmatex">\((1,\ldots,n)\)</span> is a tuple with <span class="arithmatex">\(\{\sigma_1,\ldots,\sigma_n\}=\{1,\ldots,n\}\)</span>.</li>
+<li>Its <strong>sign</strong> is <span class="arithmatex">\(\tau(\vec{\sigma})=(-1)^m\)</span>, where <span class="arithmatex">\(m\)</span> is the number of transpositions needed to turn <span class="arithmatex">\((1,\ldots,n)\)</span> into <span class="arithmatex">\(\vec{\sigma}\)</span>; only the parity of <span class="arithmatex">\(m\)</span> matters, giving <span class="arithmatex">\(\pm1\)</span> (also written <span class="arithmatex">\(\operatorname{sgn}(\vec{\sigma})\)</span>).</li>
+<li>The associated <strong>monomial</strong> is <span class="arithmatex">\(f(\vec{\sigma})=\tau(\vec{\sigma})\,a_{\sigma_1 1}a_{\sigma_2 2}\cdots a_{\sigma_n n}\)</span>, i.e. column <span class="arithmatex">\(j\)</span> contributes the entry in row <span class="arithmatex">\(\sigma_j\)</span>.</li>
+</ul>
+<h2 id="key-points-and-properties">Key Points and Properties<a class="headerlink" href="#key-points-and-properties" title="Permanent link"></a></h2>
+<p><strong>The Leibniz formula.</strong> For any <span class="arithmatex">\(A\in\mathbb{R}^{n\times n}\)</span>,</p>
+<div class="arithmatex">\[\det(A)=\sum_{\vec{\sigma}}f(\vec{\sigma}),\]</div>
+<p>the sum running over all <span class="arithmatex">\(n!\)</span> permutations of <span class="arithmatex">\((1,\ldots,n)\)</span>. Each term takes exactly one entry from each column, and hence automatically one from each row as well, since <span class="arithmatex">\(\vec{\sigma}\)</span> is a bijection; the sign is <span class="arithmatex">\(+1\)</span> or <span class="arithmatex">\(-1\)</span> according to whether the permutation is even or odd.</p>
+<p>This explicit formula is fully consistent with everything established earlier. For a triangular <span class="arithmatex">\(A\)</span> only the identity permutation <span class="arithmatex">\(\vec{\sigma}=(1,2,\ldots,n)\)</span> contributes, giving the product of the diagonal entries — axiom 1. Verifying <span class="arithmatex">\(\det(AB)=\det(A)\det(B)\)</span> amounts to using that permutations compose and that signs multiply. The formula also shows <span class="arithmatex">\(\det(A)=\det(A^T)\)</span> directly: transposing swaps "row permutations" for "column permutations" without changing signs. For <span class="arithmatex">\(n=2\)</span> it reduces to <span class="arithmatex">\(\det(A)=a_{11}a_{22}-a_{12}a_{21}\)</span>, and for <span class="arithmatex">\(n=3\)</span> to the sum of six monomials, i.e. the familiar diagonal-rule expansion.</p>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link"></a></h2>
+<p>Take <span class="arithmatex">\(A=\begin{bmatrix} 1 &amp; 2 &amp; 3 \\ 4 &amp; 5 &amp; 6 \\ 7 &amp; 8 &amp; 10 \end{bmatrix}\)</span> and verify with the Leibniz formula that <span class="arithmatex">\(\det(A)=-3\)</span>.</p>
+<p>The signs: the identity permutation has <span class="arithmatex">\(\tau=+1\)</span>; among the others <span class="arithmatex">\((2,1,3)\)</span>, <span class="arithmatex">\((1,3,2)\)</span>, <span class="arithmatex">\((3,2,1)\)</span> are odd while <span class="arithmatex">\((2,3,1)\)</span>, <span class="arithmatex">\((3,1,2)\)</span> are even. Term by term,</p>
+<div class="arithmatex">\[\det(A)=1\cdot5\cdot10-1\cdot6\cdot8-2\cdot4\cdot10+2\cdot6\cdot7+3\cdot4\cdot8-3\cdot5\cdot7 .\]</div>
+<p>That is <span class="arithmatex">\(50-48-80+84+96-105=-3\)</span>, matching the value from cofactor expansion.</p>
+<p>A remark on why the signs behave: reading a permutation as a rearrangement of columns, each transposition flips the sign, so only the parity survives. That is the whole content of "the determinant is alternating in the columns", which in turn is why a repeated column forces the determinant to vanish.</p>
+<h2 id="related">Related<a class="headerlink" href="#related" title="Permanent link"></a></h2>
+<ul>
+<li><a href="determinant-axioms.html">Axiomatic Definition of the Determinant</a></li>
+<li><a href="cofactor-expansion.html">Cofactors, Cofactor Expansion along a Row</a></li>
+<li><a href="determinant-properties-adjugate.html">Determinant Properties and the Adjugate</a></li>
+</ul>
 
 
 

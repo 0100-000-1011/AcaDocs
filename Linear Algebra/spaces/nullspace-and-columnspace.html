@@ -2923,60 +2923,43 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="定义与定理">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#111" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        讲义 § 11.1
+        定义
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#112" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        讲义 § 11.2
+        要点与性质
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#113" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
-        讲义 § 11.3
+        例子
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#114" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
     <span class="md-ellipsis">
       
-        讲义 § 11.4
+        相关
       
     </span>
   </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
@@ -4084,7 +4067,7 @@
   <span class="md-ellipsis">
     
   
-    内积公理、范数与 Cauchy-Schwarz 不等式
+    内积公理、范数与 Cauchy–Schwarz 不等式
   
 
     
@@ -4226,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt 正交化
+    Gram–Schmidt 正交化
   
 
     
@@ -4740,60 +4723,43 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="定义与定理">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#111" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        讲义 § 11.1
+        定义
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#112" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        讲义 § 11.2
+        要点与性质
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#113" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
-        讲义 § 11.3
+        例子
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#114" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
     <span class="md-ellipsis">
       
-        讲义 § 11.4
+        相关
       
     </span>
   </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
@@ -4820,26 +4786,34 @@
 对应讲义：第 11 章 §1、§2、§3、§4<br />
 原始讲义：<a href="../assets/files/Lecture%20Notes/chapter%2011.pdf">第 11 章 PDF</a></p>
 </blockquote>
-<p>零空间与列空间的子空间性质，以及用 RREF 求两者的基。</p>
-<h2 id="_2">定义与定理<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
-<h3 id="111">讲义 § 11.1<a class="headerlink" href="#111" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> For <span class="arithmatex">\(A \in \mathbb{R}^{m\times n}\)</span>, <span class="arithmatex">\(\{x \in \mathbb{R}^n : Ax=0\}\)</span> is "null space" of <span class="arithmatex">\(A\)</span>, denoted by <span class="arithmatex">\(\operatorname{null}(A)\)</span>.</p>
-<p><strong>Note:</strong> <span class="arithmatex">\(\operatorname{null}(A)\)</span> is just sol set of <span class="arithmatex">\(Ax=0\)</span>.</p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(\operatorname{null}(A)\)</span> is a subspace of <span class="arithmatex">\(\mathbb{R}^n\)</span>.</p>
-<p><strong>Thm:</strong> For <span class="arithmatex">\(A \in \mathbb{R}^{n\times n}\)</span>, <span class="arithmatex">\(A\)</span> is nonsingular <span class="arithmatex">\(\iff \operatorname{null}(A) = \{0\}\)</span>.</p>
-<h3 id="112">讲义 § 11.2<a class="headerlink" href="#112" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> For <span class="arithmatex">\(A=[a_1 \ldots a_n] \in \mathbb{R}^{m\times n}\)</span>, <span class="arithmatex">\(\operatorname{span}\{a_1\ldots a_n\}\)</span> is "column space" of <span class="arithmatex">\(A\)</span>, denoted by <span class="arithmatex">\(\operatorname{col}(A)\)</span>.</p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(\operatorname{col}(A)\)</span> is a subspace of <span class="arithmatex">\(\mathbb{R}^m\)</span>.</p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(Ax = b\)</span> is consistent <span class="arithmatex">\(\iff b \in \operatorname{col}(A)\)</span>.</p>
-<p><span class="pgmark">p. 2</span></p>
-<h3 id="113">讲义 § 11.3<a class="headerlink" href="#113" title="Permanent link"></a></h3>
-<p><strong>Thm:</strong> If <span class="arithmatex">\(x = \sum_i x_i v_i\)</span> is parametric vector form sol to <span class="arithmatex">\(Ax=0\)</span>, then <span class="arithmatex">\(\{v_i\}\)</span> is basis of <span class="arithmatex">\(\operatorname{null}(A)\)</span>.</p>
-<h3 id="114">讲义 § 11.4<a class="headerlink" href="#114" title="Permanent link"></a></h3>
-<p><span class="pgmark">p. 3</span></p>
-<p><strong>Thm:</strong> If <span class="arithmatex">\(A\)</span> is RREF with <span class="arithmatex">\(k\)</span> pivots, then its pivot columns <span class="arithmatex">\(\{g_1\ldots g_k\}\)</span> form a basis of <span class="arithmatex">\(\operatorname{col}(A)\)</span>.</p>
-<p><strong>Thm:</strong> If <span class="arithmatex">\(A = [a_1\ldots a_n] \sim B = [b_1\ldots b_n]\)</span>, then <span class="arithmatex">\(a_{\ell_1},\ldots,a_{\ell_k}\)</span> are L.I <span class="arithmatex">\(\iff b_{\ell_1},\ldots,b_{\ell_k}\)</span> are L.I, where <span class="arithmatex">\(\{\ell_1,\ldots,\ell_k\} \subseteq \{1,\ldots,n\}\)</span>.</p>
-<p><span class="pgmark">p. 4</span></p>
-<p><strong>Note:</strong> Thus, we first convert <span class="arithmatex">\(A\)</span> to <span class="arithmatex">\(B\)</span> in RREF, then if <span class="arithmatex">\(\{b_{\ell_1}\ldots b_{\ell_k}\}\)</span> are pivot columns of <span class="arithmatex">\(B\)</span>, <span class="arithmatex">\(\{a_{\ell_1}\ldots a_{\ell_k}\}\)</span> are basis of <span class="arithmatex">\(\operatorname{col}(A)\)</span>.</p>
+<p>矩阵把向量搬来搬去，值得追问两个问题：哪些向量被搬到零，以及所有可能的输出是什么。前者是零空间，后者是列空间。两者都是子空间，而且都能从同一个 RREF 里读出基，只是读法相反：零空间看自由变量，列空间看主元列。</p>
+<h2 id="_2">定义<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
+<p>设 <span class="arithmatex">\(A \in \mathbb{R}^{m\times n}\)</span>。集合 <span class="arithmatex">\(\{\mathbf{x} \in \mathbb{R}^n : A\mathbf{x}=\emptyset\}\)</span> 称为 <span class="arithmatex">\(A\)</span> 的<strong>零空间</strong>，记作 <span class="arithmatex">\(\operatorname{null}(A)\)</span>（§ 11.1）。它就是齐次方程 <span class="arithmatex">\(A\mathbf{x}=\emptyset\)</span> 的解集，其中 <span class="arithmatex">\(\emptyset\)</span> 为零元，不是空集，因此它至少含 <span class="arithmatex">\(\mathbf{x}=\emptyset\)</span>。</p>
+<p>若 <span class="arithmatex">\(A=[\mathbf{a}_1\ \cdots\ \mathbf{a}_n]\)</span>，则 <span class="arithmatex">\(\operatorname{span}\{\mathbf{a}_1,\ldots,\mathbf{a}_n\}\)</span> 称为 <span class="arithmatex">\(A\)</span> 的<strong>列空间</strong>，记作 <span class="arithmatex">\(\operatorname{col}(A)\)</span>（§ 11.2）。</p>
+<h2 id="_3">要点与性质<a class="headerlink" href="#_3" title="Permanent link"></a></h2>
+<p>两者都是子空间：<span class="arithmatex">\(\operatorname{null}(A)\subseteq\mathbb{R}^n\)</span>，<span class="arithmatex">\(\operatorname{col}(A)\subseteq\mathbb{R}^m\)</span>（§ 11.1、§ 11.2）。零空间的封闭性来自 <span class="arithmatex">\(A(\mathbf{x}+\mathbf{y})=A\mathbf{x}+A\mathbf{y}=\emptyset\)</span> 与 <span class="arithmatex">\(A(\alpha\mathbf{x})=\alpha A\mathbf{x}=\emptyset\)</span>；列空间作为一批向量的生成空间，其子空间身份是已知事实。</p>
+<p>列空间刻画了方程的可解性：<span class="arithmatex">\(A\mathbf{x}=\mathbf{b}\)</span> 有解当且仅当 <span class="arithmatex">\(\mathbf{b}\in\operatorname{col}(A)\)</span>（§ 11.2）。对可逆矩阵有更锐利的说法：<span class="arithmatex">\(A\)</span> 非奇异当且仅当 <span class="arithmatex">\(\operatorname{null}(A)=\{\emptyset\}\)</span>（§ 11.1），即零空间退化为零元时 <span class="arithmatex">\(A\)</span> 才可逆。</p>
+<p>求基的做法分两步。先把 <span class="arithmatex">\(A\)</span> 化为 RREF <span class="arithmatex">\(B\)</span>，把 <span class="arithmatex">\(B\)</span> 的主元列记为第 <span class="arithmatex">\(\ell_1,\ldots,\ell_k\)</span> 列。对列空间，<span class="arithmatex">\(\{A\)</span> 的第 <span class="arithmatex">\(\ell_1,\ldots,\ell_k\)</span> 列<span class="arithmatex">\(\}\)</span> 就是 <span class="arithmatex">\(\operatorname{col}(A)\)</span> 的一组基（§ 11.4）——注意取的是原矩阵的列，因为行变换会改变列空间。这一步合法的依据是：行等价保持同一批列号的线性无关性（§ 11.4）。对零空间，则把 <span class="arithmatex">\(A\mathbf{x}=\emptyset\)</span> 的解写成参数向量形式 <span class="arithmatex">\(\mathbf{x}=\sum_i x_i\mathbf{v}_i\)</span>，其中 <span class="arithmatex">\(\{\mathbf{v}_i\}\)</span> 自动是 <span class="arithmatex">\(\operatorname{null}(A)\)</span> 的基（§ 11.3）。</p>
+<h2 id="_4">例子<a class="headerlink" href="#_4" title="Permanent link"></a></h2>
+<p>取</p>
+<div class="arithmatex">\[
+A=\begin{bmatrix}1&amp;2&amp;0&amp;1\\0&amp;0&amp;1&amp;3\\1&amp;2&amp;1&amp;4\end{bmatrix}.
+\]</div>
+<p><span class="arithmatex">\(R_3\to R_3-R_1\)</span> 后与第 2 行相消，得 RREF</p>
+<div class="arithmatex">\[
+B=\begin{bmatrix}1&amp;2&amp;0&amp;1\\0&amp;0&amp;1&amp;3\\0&amp;0&amp;0&amp;0\end{bmatrix}.
+\]</div>
+<p>主元在第 1、3 列，故 <span class="arithmatex">\(\operatorname{col}(A)\)</span> 的基是 <span class="arithmatex">\(\begin{bmatrix}1\\0\\1\end{bmatrix}\)</span> 与 <span class="arithmatex">\(\begin{bmatrix}0\\1\\1\end{bmatrix}\)</span>，维数 2。零空间中 <span class="arithmatex">\(x_2,x_4\)</span> 自由，令 <span class="arithmatex">\(x_2=s\)</span>、<span class="arithmatex">\(x_4=t\)</span>，则 <span class="arithmatex">\(x_1=-2s-t\)</span>、<span class="arithmatex">\(x_3=-3t\)</span>，即</p>
+<div class="arithmatex">\[
+\mathbf{x}=s\begin{bmatrix}-2\\1\\0\\0\end{bmatrix}+t\begin{bmatrix}-1\\0\\-3\\1\end{bmatrix},
+\]</div>
+<p>这两个向量构成 <span class="arithmatex">\(\operatorname{null}(A)\)</span> 的基，维数 2。</p>
+<h2 id="_5">相关<a class="headerlink" href="#_5" title="Permanent link"></a></h2>
+<ul>
+<li><a href="rowspace-and-rank.html">行空间与秩</a></li>
+<li><a href="rank-nullity.html">秩-零度定理</a></li>
+<li><a href="subspaces.html">子空间的判定</a></li>
+</ul>
 
 
 

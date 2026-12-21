@@ -29,7 +29,7 @@
     
     
       
-        <title>Gram-Schmidt Process - Linear Algebra Wiki (EN)</title>
+        <title>Gram–Schmidt Process - Linear Algebra Wiki (EN)</title>
       
     
     
@@ -86,7 +86,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#gram-schmidt-process" class="md-skip">
+        <a href="#gramschmidt-process" class="md-skip">
           Skip to content
         </a>
       
@@ -120,7 +120,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Gram-Schmidt Process
+              Gram–Schmidt Process
             
           </span>
         </div>
@@ -3974,7 +3974,7 @@
   <span class="md-ellipsis">
     
   
-    Inner Product Axioms, Norms, and Cauchy-Schwarz
+    Inner Product Axioms, Norms, and Cauchy–Schwarz
   
 
     
@@ -4127,7 +4127,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt Process
+    Gram–Schmidt Process
   
 
     
@@ -4145,7 +4145,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt Process
+    Gram–Schmidt Process
   
 
     
@@ -4171,10 +4171,43 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definition" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
+        Definition
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Points and Properties
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
       
     </span>
   </a>
@@ -4687,10 +4720,43 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definition" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
+        Definition
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Points and Properties
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
       
     </span>
   </a>
@@ -4714,34 +4780,46 @@
 
 
 
-<h1 id="gram-schmidt-process">Gram-Schmidt Process<a class="headerlink" href="#gram-schmidt-process" title="Permanent link"></a></h1>
+<h1 id="gramschmidt-process">Gram–Schmidt Process<a class="headerlink" href="#gramschmidt-process" title="Permanent link"></a></h1>
 <blockquote>
 <p>Orthogonality and Inner Product Spaces · Gram-Schmidt and QR Decomposition<br />
 Lecture notes: Chapter 21 §1<br />
 Original PDFs: <a href="../assets/files/Lecture%20Notes/chapter%2021.pdf">Chapter 21 PDF</a></p>
 </blockquote>
-<p>Constructing an orthonormal basis from any basis by successively subtracting projections.</p>
-<h2 id="definitions-and-theorems">Definitions and Theorems<a class="headerlink" href="#definitions-and-theorems" title="Permanent link"></a></h2>
-<p>Case 1: Consider a general basis, <span class="arithmatex">\(U = \{u_1\}\)</span>
-Let <span class="arithmatex">\(v_1 = u_1/\lVert u_1 \rVert\)</span>. <span class="arithmatex">\(\bar{U} = \{v_1\}\)</span> is orthonormal.</p>
-<p>Case 2: <span class="arithmatex">\(U = \{u_1, u_2\}\)</span>. <span class="arithmatex">\(v_1 = u_1/\lVert u_1 \rVert\)</span>, <span class="arithmatex">\(v_2 = u_2/\lVert u_2 \rVert\)</span>, <span class="arithmatex">\(\{v_1, v_2\}\)</span> <span class="arithmatex">\(\times\)</span>
-<span class="arithmatex">\(u_2 = \beta_2 + r_2\)</span>, <span class="arithmatex">\(v_1 = u_1/\lVert u_1 \rVert\)</span>, <span class="arithmatex">\(v_2 = r_2/\lVert r_2 \rVert\)</span> <span class="arithmatex">\(\checkmark\)</span>
-By projection theorem, <span class="arithmatex">\(\beta_2 = \langle u_2, v_1 \rangle/\lVert v_1 \rVert v_1 = \langle u_2, v_1 \rangle v_1\)</span>
-<span class="arithmatex">\(\to r_2 = u_2 - \langle u_2, v_1 \rangle v_1\)</span>
-<span class="arithmatex">\(\to \{v_1, v_2\} = \{u_1/\lVert u_1 \rVert, r_2/\lVert r_2 \rVert\}\)</span></p>
-<p>Case 3: <span class="arithmatex">\(U = \{u_1, u_2, u_3\}\)</span>
-By the method in Case 2, <span class="arithmatex">\(\{u_1, u_2, u_3\} \to \{v_1, v_2\}\)</span>
-<span class="arithmatex">\(u_3 = \beta_3 + r_3 \to \{v_1, v_2, r_3/\lVert r_3 \rVert\}\)</span>
-<span class="arithmatex">\(\beta_3 = \beta_{31} + \beta_{32} = \langle u_3, v_1 \rangle v_1 + \langle u_3, v_2 \rangle v_2\)</span>
-<span class="arithmatex">\(\to r_3 = u_3 - \langle u_3, v_1 \rangle v_1 - \langle u_3, v_2 \rangle v_2\)</span></p>
-<p>Case n: Gram-Schmidt Process <span class="arithmatex">\(\{u_1 \ldots u_n\}\)</span>
-<span class="arithmatex">\(v_1 = u_1/\lVert u_1 \rVert\)</span>
-For <span class="arithmatex">\(i = 2 \ldots n\)</span>
-<span class="arithmatex">\(\beta_i = \langle u_i, v_{i-1} \rangle v_{i-1} + \ldots + \langle u_i, v_1 \rangle v_1\)</span>
-<span class="arithmatex">\(r_i = u_i - \beta_i\)</span>
-<span class="arithmatex">\(v_i = r_i/\lVert r_i \rVert\)</span>
-End.</p>
-<p><span class="pgmark">p. 2</span></p>
+<p>Orthonormal bases are convenient, but the basis you are handed is rarely orthonormal. The Gram–Schmidt process takes an arbitrary basis and returns an orthonormal one, while preserving the span at every step.</p>
+<h2 id="definition">Definition<a class="headerlink" href="#definition" title="Permanent link"></a></h2>
+<p>Let <span class="arithmatex">\(\{u_1,\dots,u_n\}\)</span> be a basis of an inner product space <span class="arithmatex">\(V\)</span>. Construct recursively:</p>
+<div class="arithmatex">\[v_1=\frac{u_1}{\lVert u_1\rVert},\]</div>
+<p>and for <span class="arithmatex">\(i=2,\dots,n\)</span>,</p>
+<div class="arithmatex">\[r_i=u_i-\sum_{j=1}^{i-1}\langle u_i,v_j\rangle\,v_j,\qquad v_i=\frac{r_i}{\lVert r_i\rVert}.\]</div>
+<p>The result <span class="arithmatex">\(\{v_1,\dots,v_n\}\)</span> is orthonormal. The division is legitimate because <span class="arithmatex">\(\lVert r_i\rVert\ne0\)</span>: the vector <span class="arithmatex">\(u_i\)</span> does not lie in the span of <span class="arithmatex">\(u_1,\dots,u_{i-1}\)</span>, which is exactly what "the original set is a basis" guarantees.</p>
+<h2 id="key-points-and-properties">Key Points and Properties<a class="headerlink" href="#key-points-and-properties" title="Permanent link"></a></h2>
+<p><strong>The span is preserved step by step.</strong> The invariant is</p>
+<div class="arithmatex">\[\operatorname{span}(u_1,\dots,u_i)=\operatorname{span}(v_1,\dots,v_i),\quad i=1,\dots,n.\]</div>
+<p>The induction is transparent: <span class="arithmatex">\(r_i\)</span> differs from <span class="arithmatex">\(u_i\)</span> by a vector lying in <span class="arithmatex">\(\operatorname{span}(v_1,\dots,v_{i-1})\)</span>, so swapping <span class="arithmatex">\(u_i\)</span> for <span class="arithmatex">\(r_i\)</span> leaves the span unchanged; and <span class="arithmatex">\(v_i\)</span> differs from <span class="arithmatex">\(r_i\)</span> by a nonzero scalar, which also changes nothing.</p>
+<p><strong>Why every previous direction must be subtracted.</strong> Subtracting only <span class="arithmatex">\(\langle u_2,v_1\rangle v_1\)</span> already makes <span class="arithmatex">\(r_2\)</span> orthogonal to <span class="arithmatex">\(v_1\)</span>. But when processing <span class="arithmatex">\(u_3\)</span> you must remove the components along both <span class="arithmatex">\(v_1\)</span> and <span class="arithmatex">\(v_2\)</span>, otherwise <span class="arithmatex">\(r_3\)</span> will not be orthogonal to <span class="arithmatex">\(v_2\)</span>. The sum in the recursion is precisely "project out all earlier directions at once".</p>
+<p><strong>Relation to the projection theorem.</strong> The sum <span class="arithmatex">\(\sum_{j&lt;i}\langle u_i,v_j\rangle v_j\)</span> is the orthogonal projection of <span class="arithmatex">\(u_i\)</span> onto <span class="arithmatex">\(W_{i-1}=\operatorname{span}(v_1,\dots,v_{i-1})\)</span>: since <span class="arithmatex">\(\{v_j\}\)</span> is an orthonormal basis of <span class="arithmatex">\(W_{i-1}\)</span>, the projection formula collapses to that sum. So <span class="arithmatex">\(r_i\)</span> is the residual and <span class="arithmatex">\(r_i\perp W_{i-1}\)</span>. Each Gram–Schmidt step performs one projection, just cheaply.</p>
+<p><strong>Numerically it leaves something to be desired.</strong> In floating point the classical form loses orthogonality — the new vector ends up with a nonzero inner product against earlier ones. Practical codes use Modified Gram–Schmidt (re-projecting after each subtraction) or Householder transformations, which are more stable. Theoretically, though, it delivers a clean constructive proof that <strong>every finite-dimensional inner product space has an orthonormal basis</strong>.</p>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link"></a></h2>
+<p>In <span class="arithmatex">\(\mathbb{R}^3\)</span> take <span class="arithmatex">\(u_1=(1,1,0)^T\)</span>, <span class="arithmatex">\(u_2=(1,0,1)^T\)</span>, <span class="arithmatex">\(u_3=(0,1,1)^T\)</span>. The determinant is <span class="arithmatex">\(-2\ne0\)</span>, so this is indeed a basis.</p>
+<p>Step one: <span class="arithmatex">\(\lVert u_1\rVert=\sqrt2\)</span>, so <span class="arithmatex">\(v_1=\frac{1}{\sqrt2}(1,1,0)^T\)</span>.</p>
+<p>Step two: <span class="arithmatex">\(\langle u_2,v_1\rangle=\frac{1}{\sqrt2}(1+0+0)=\frac{1}{\sqrt2}\)</span>, hence</p>
+<div class="arithmatex">\[r_2=(1,0,1)^T-\frac{1}{\sqrt2}\cdot\frac{1}{\sqrt2}(1,1,0)^T=(1,0,1)^T-\tfrac12(1,1,0)^T=\left(\tfrac12,-\tfrac12,1\right)^T .\]</div>
+<p>With <span class="arithmatex">\(\lVert r_2\rVert=\sqrt{\tfrac14+\tfrac14+1}=\sqrt{\tfrac32}\)</span>,</p>
+<div class="arithmatex">\[v_2=\sqrt{\tfrac23}\left(\tfrac12,-\tfrac12,1\right)^T=\frac{1}{\sqrt6}(1,-1,2)^T .\]</div>
+<p>Step three: <span class="arithmatex">\(\langle u_3,v_1\rangle=\frac{1}{\sqrt2}(0+1+0)=\frac{1}{\sqrt2}\)</span> and <span class="arithmatex">\(\langle u_3,v_2\rangle=\frac{1}{\sqrt6}(0-1+2)=\frac{1}{\sqrt6}\)</span>, so</p>
+<div class="arithmatex">\[r_3=(0,1,1)^T-\frac{1}{\sqrt2}\cdot\frac{1}{\sqrt2}(1,1,0)^T-\frac{1}{\sqrt6}\cdot\frac{1}{\sqrt6}(1,-1,2)^T .\]</div>
+<p>The first subtraction is <span class="arithmatex">\(\tfrac12(1,1,0)^T\)</span> and the second is <span class="arithmatex">\(\tfrac16(1,-1,2)^T\)</span>:</p>
+<div class="arithmatex">\[r_3=\left(0-\tfrac12-\tfrac16,\ 1-\tfrac12+\tfrac16,\ 1-0-\tfrac13\right)^T=\left(-\tfrac23,\ \tfrac23,\ \tfrac23\right)^T .\]</div>
+<p>Since <span class="arithmatex">\(\lVert r_3\rVert=\sqrt{\tfrac49\cdot3}=\sqrt{\tfrac43}=\tfrac{2}{\sqrt3}\)</span>,</p>
+<div class="arithmatex">\[v_3=\frac{\sqrt3}{2}\cdot\frac23(-1,1,1)^T=\frac{1}{\sqrt3}(-1,1,1)^T .\]</div>
+<p>All three vectors have unit length and pairwise zero inner product, so the construction checks out — and as a by-product the matrix with these three as columns is orthogonal.</p>
+<h2 id="related">Related<a class="headerlink" href="#related" title="Permanent link"></a></h2>
+<ul>
+<li><a href="orthonormal-sets-and-bases.html">Orthogonal Sets, Orthonormal Sets, and Bases</a></li>
+<li><a href="qr-decomposition.html">QR and Narrow QR Decomposition</a></li>
+<li><a href="inner-product-spaces.html">Inner Product Axioms, Norms, and Cauchy–Schwarz</a></li>
+</ul>
 
 
 

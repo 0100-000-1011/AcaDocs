@@ -3602,10 +3602,43 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
+        Definitions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Points and Properties
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
       
     </span>
   </a>
@@ -4034,7 +4067,7 @@
   <span class="md-ellipsis">
     
   
-    Inner Product Axioms, Norms, and Cauchy-Schwarz
+    Inner Product Axioms, Norms, and Cauchy–Schwarz
   
 
     
@@ -4176,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt Process
+    Gram–Schmidt Process
   
 
     
@@ -4687,10 +4720,43 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
+        Definitions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Points and Properties
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
       
     </span>
   </a>
@@ -4720,11 +4786,34 @@
 Lecture notes: Chapter 17 §3<br />
 Original PDFs: <a href="../assets/files/Lecture%20Notes/chapter%2017.pdf">Chapter 17 PDF</a></p>
 </blockquote>
-<p>Change-of-basis matrices and the similarity relation B=SAS^{-1}.</p>
-<h2 id="definitions-and-theorems">Definitions and Theorems<a class="headerlink" href="#definitions-and-theorems" title="Permanent link"></a></h2>
-<p><strong>Theorem:</strong> For <span class="arithmatex">\(\tilde{L}(v) = v\)</span>, <span class="arithmatex">\([v]_Q = S[v]_P\)</span>; For <span class="arithmatex">\(L: V \to V\)</span>, <span class="arithmatex">\([L(v)]_P = A[v]_P\)</span>, <span class="arithmatex">\([L(v)]_Q = B[v]_Q\)</span>. Then <span class="arithmatex">\(B = S A S^{-1}\)</span>.</p>
-<p><strong>Def:</strong> If <span class="arithmatex">\(\exists\)</span> nonsingular <span class="arithmatex">\(S\)</span> s.t. <span class="arithmatex">\(B = S A S^{-1}\)</span>, then <span class="arithmatex">\(A\)</span>, <span class="arithmatex">\(B\)</span> are "similar".</p>
-<p><span class="pgmark">p. 4</span></p>
+<p>Describe the same linear transformation in another basis and its matrix changes. These seemingly different matrices describe one and the same object, so they ought to share everything intrinsic to the map: rank, determinant, trace, eigenvalues. Grouping them into a single class gives the notion of similar matrices, and the invertible matrix connecting them is essentially a ledger of coordinate conversion.</p>
+<h2 id="definitions">Definitions<a class="headerlink" href="#definitions" title="Permanent link"></a></h2>
+<p>Let <span class="arithmatex">\(L:V\to V\)</span> and let <span class="arithmatex">\(V\)</span> have two bases <span class="arithmatex">\(P=\{\gamma_1,\ldots,\gamma_n\}\)</span> and <span class="arithmatex">\(Q=\{\delta_1,\ldots,\delta_n\}\)</span>. Suppose <span class="arithmatex">\([L(v)]_P=A[v]_P\)</span> in the basis <span class="arithmatex">\(P\)</span> and <span class="arithmatex">\([L(v)]_Q=B[v]_Q\)</span> in the basis <span class="arithmatex">\(Q\)</span>, and let <span class="arithmatex">\(S\)</span> convert <span class="arithmatex">\(P\)</span>-coordinates to <span class="arithmatex">\(Q\)</span>-coordinates, so that for every <span class="arithmatex">\(v\)</span>
+$<span class="arithmatex">\([v]_Q=S\,[v]_P.\)</span>$
+Then the two matrices satisfy (§ 17.3)
+$<span class="arithmatex">\(B=S\,A\,S^{-1}.\)</span>$
+If some invertible <span class="arithmatex">\(S\)</span> makes <span class="arithmatex">\(B=SAS^{-1}\)</span>, the matrices <span class="arithmatex">\(A\)</span> and <span class="arithmatex">\(B\)</span> are called <strong>similar</strong>, written <span class="arithmatex">\(A\sim B\)</span> (§ 17.3).</p>
+<p>The form <span class="arithmatex">\(B=SAS^{-1}\)</span> above uses <span class="arithmatex">\(S\)</span> mapping <span class="arithmatex">\(P\)</span>-coordinates to <span class="arithmatex">\(Q\)</span>-coordinates. Some texts reverse the direction, taking <span class="arithmatex">\(S\)</span> to map <span class="arithmatex">\(Q\)</span>-coordinates to <span class="arithmatex">\(P\)</span>-coordinates, in which case the conclusion reads <span class="arithmatex">\(B=S^{-1}AS\)</span>. The two conventions differ by an inverse and say the same thing; this page consistently uses <span class="arithmatex">\(B=SAS^{-1}\)</span> with "<span class="arithmatex">\(S\)</span>: <span class="arithmatex">\(P\)</span>-coordinates <span class="arithmatex">\(\to\)</span> <span class="arithmatex">\(Q\)</span>-coordinates."</p>
+<h2 id="key-points-and-properties">Key Points and Properties<a class="headerlink" href="#key-points-and-properties" title="Permanent link"></a></h2>
+<p>The derivation is three lines, but the direction in each must be watched. From <span class="arithmatex">\([v]_Q=S[v]_P\)</span> we also get <span class="arithmatex">\([L(v)]_Q=S[L(v)]_P\)</span> — the same <span class="arithmatex">\(S\)</span>, since conversion depends only on the vector, not on whether it is <span class="arithmatex">\(v\)</span> or <span class="arithmatex">\(L(v)\)</span>. Substituting into the relation in <span class="arithmatex">\(Q\)</span>,
+$<span class="arithmatex">\(B\,S\,[v]_P=[L(v)]_Q=S\,[L(v)]_P=S\,A\,[v]_P.\)</span>$
+This holds for every <span class="arithmatex">\([v]_P\)</span>, so <span class="arithmatex">\(BS=SA\)</span>. Since <span class="arithmatex">\(S\)</span> is invertible (both lists are independent, and a conversion matrix between bases must be invertible), right-multiplying by <span class="arithmatex">\(S^{-1}\)</span> gives <span class="arithmatex">\(B=SAS^{-1}\)</span>.</p>
+<p>Similarity is an equivalence relation: reflexive (<span class="arithmatex">\(S=I\)</span>), symmetric (<span class="arithmatex">\(B=SAS^{-1}\)</span> yields <span class="arithmatex">\(A=S^{-1}BS\)</span>), and transitive (<span class="arithmatex">\(B=S_1AS_1^{-1}\)</span> and <span class="arithmatex">\(C=S_2BS_2^{-1}\)</span> yield <span class="arithmatex">\(C=(S_2S_1)A(S_2S_1)^{-1}\)</span>). This is what makes classification up to similarity legitimate.</p>
+<p>The most useful consequence is invariance. From <span class="arithmatex">\(B=SAS^{-1}\)</span> and multiplicativity of the determinant,
+$<span class="arithmatex">\(\det B=\det S\cdot\det A\cdot\det S^{-1}=\det A.\)</span>$
+Likewise <span class="arithmatex">\(B^k=SA^kS^{-1}\)</span>, so trace, rank, and characteristic polynomial all agree — the last because <span class="arithmatex">\(\det(\lambda I-B)=\det(S(\lambda I-A)S^{-1})=\det(\lambda I-A)\)</span>. This is the quantitative form of "the basis changed but the map did not." Conversely, differing determinants or traces are enough to prove two matrices are not similar.</p>
+<h2 id="examples">Examples<a class="headerlink" href="#examples" title="Permanent link"></a></h2>
+<p>Take <span class="arithmatex">\(A=\begin{bmatrix}2&amp;1\\1&amp;-1\end{bmatrix}\)</span>, the matrix of <span class="arithmatex">\(L(x,y)=(2x+y,\ x-y)\)</span>. Let <span class="arithmatex">\(P\)</span> be the standard basis and <span class="arithmatex">\(Q=\left\{v_1=\begin{bmatrix}1\\1\end{bmatrix},\ v_2=\begin{bmatrix}1\\-1\end{bmatrix}\right\}\)</span>. The conversion matrix satisfies <span class="arithmatex">\([v]_Q=S[v]_P\)</span>; since <span class="arithmatex">\([v]_P\)</span> is just <span class="arithmatex">\(v\)</span> and the coefficients in <span class="arithmatex">\(Q\)</span> come from solving a system, we obtain
+$<span class="arithmatex">\(S=\begin{bmatrix}0.5&amp;0.5\\0.5&amp;-0.5\end{bmatrix},\qquad S^{-1}=\begin{bmatrix}1&amp;1\\1&amp;-1\end{bmatrix}.\)</span>$
+A direct computation gives
+$<span class="arithmatex">\(SAS^{-1}=\begin{bmatrix}0.5&amp;0.5\\0.5&amp;-0.5\end{bmatrix}\begin{bmatrix}2&amp;1\\1&amp;-1\end{bmatrix}\begin{bmatrix}1&amp;1\\1&amp;-1\end{bmatrix}=\begin{bmatrix}1.5&amp;1.5\\1.5&amp;-0.5\end{bmatrix}=B.\)</span>$
+Both matrices have determinant <span class="arithmatex">\(-3\)</span> and trace <span class="arithmatex">\(1\)</span>, in agreement with invariance. By contrast <span class="arithmatex">\(\begin{bmatrix}1&amp;0\\0&amp;-3\end{bmatrix}\)</span> is not similar to <span class="arithmatex">\(A\)</span>, since its trace is <span class="arithmatex">\(-2\ne 1\)</span>.</p>
+<h2 id="related">Related<a class="headerlink" href="#related" title="Permanent link"></a></h2>
+<ul>
+<li><a href="matrix-representation.html">Matrix Representation of Linear Transformations</a></li>
+<li><a href="../spaces/coordinates-and-transition.html">Coordinate Vectors and Transition Matrices</a></li>
+<li><a href="../eigen/eigenvalues-and-characteristic-equation.html">Eigenvalues and the Characteristic Equation</a></li>
+</ul>
 
 
 

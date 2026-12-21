@@ -3150,38 +3150,43 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="定义与定理">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#131" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        讲义 § 13.1
+        定义
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#132" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        讲义 § 13.2
+        要点与性质
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4062,7 +4067,7 @@
   <span class="md-ellipsis">
     
   
-    内积公理、范数与 Cauchy-Schwarz 不等式
+    内积公理、范数与 Cauchy–Schwarz 不等式
   
 
     
@@ -4204,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt 正交化
+    Gram–Schmidt 正交化
   
 
     
@@ -4718,38 +4723,43 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        定义与定理
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="定义与定理">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#131" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        讲义 § 13.1
+        定义
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#132" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        讲义 § 13.2
+        要点与性质
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例子
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        相关
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4776,14 +4786,27 @@
 对应讲义：第 13 章 §1、§2<br />
 原始讲义：<a href="../assets/files/Lecture%20Notes/chapter%2013.pdf">第 13 章 PDF</a></p>
 </blockquote>
-<p>行列式的基本定义，以及三角阵取对角元之积、乘法性两条公理。</p>
-<h2 id="_2">定义与定理<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
-<h3 id="131">讲义 § 13.1<a class="headerlink" href="#131" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> For <span class="arithmatex">\(A \in \mathbb{R}^{n\times n}\)</span>, the "determinant" <span class="arithmatex">\(\det(A) = 0\)</span> if <span class="arithmatex">\(A\)</span> is singular, and <span class="arithmatex">\(\det(A) \ne 0\)</span> if <span class="arithmatex">\(A\)</span> is nonsingular.</p>
-<h3 id="132">讲义 § 13.2<a class="headerlink" href="#132" title="Permanent link"></a></h3>
-<p><strong>Axiom #1:</strong> If <span class="arithmatex">\(A\)</span> is upper/lower triangular, then <span class="arithmatex">\(\det(A) = a_{11} a_{22} \cdots a_{nn}\)</span>.</p>
-<p><span class="pgmark">p. 2</span></p>
-<p><strong>Axiom #2:</strong> For <span class="arithmatex">\(A, B \in \mathbb{R}^{n\times n}\)</span>, <span class="arithmatex">\(\det(AB) = \det(A)\cdot\det(B)\)</span>.</p>
+<p>行列式是给每个方阵 <span class="arithmatex">\(A\in\mathbb{R}^{n\times n}\)</span> 赋予一个实数 <span class="arithmatex">\(\det(A)\)</span> 的运算，它用单个数字记录了矩阵所代表的线性变换对"体积"的缩放比例。本节不急于写出 <span class="arithmatex">\(\det(A)\)</span> 的展开式，而是先给出两条基本公理，并由此推出所有后续结论。公理化的好处在于：许多性质（如换行变号、倍加不变）可以直接从公理导出，而不必依赖某个特定公式。</p>
+<h2 id="_2">定义<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
+<p>设 <span class="arithmatex">\(A\in\mathbb{R}^{n\times n}\)</span>。行列式记为 <span class="arithmatex">\(\det(A)\)</span>，它是一个实数，并满足下面两条公理：</p>
+<ul>
+<li><strong>公理 1（三角阵）</strong>：若 <span class="arithmatex">\(A\)</span> 是上三角或下三角矩阵，则 <span class="arithmatex">\(\det(A)=a_{11}a_{22}\cdots a_{nn}\)</span>，即对角线元素之积。</li>
+<li><strong>公理 2（乘法性）</strong>：对任意 <span class="arithmatex">\(A,B\in\mathbb{R}^{n\times n}\)</span>，有 <span class="arithmatex">\(\det(AB)=\det(A)\det(B)\)</span>。</li>
+</ul>
+<p>与之配套的定性刻画是：<span class="arithmatex">\(A\)</span> 奇异时 <span class="arithmatex">\(\det(A)=0\)</span>，<span class="arithmatex">\(A\)</span> 非奇异时 <span class="arithmatex">\(\det(A)\ne 0\)</span>。特别地，单位阵满足 <span class="arithmatex">\(\det(I)=1\)</span>。</p>
+<h2 id="_3">要点与性质<a class="headerlink" href="#_3" title="Permanent link"></a></h2>
+<p>由公理立即得到几条常用结论。第一，<span class="arithmatex">\(\det(A)=0\)</span> 与"<span class="arithmatex">\(A\)</span> 不可逆"互为充要条件，这把行列式与可逆性、方程组的解结构联系起来。第二，在公理 2 中令 <span class="arithmatex">\(B=A^{-1}\)</span> 可得 <span class="arithmatex">\(\det(A^{-1})=1/\det(A)\)</span>，说明非奇异矩阵的行列式非零。第三，若 <span class="arithmatex">\(A\)</span> 有一行为零行，则由公理 1 经初等变换可推出 <span class="arithmatex">\(\det(A)=0\)</span>；类似地交换 <span class="arithmatex">\(A\)</span> 的两行会使行列式变号。这些性质的完整列表见 <a href="determinant-properties-adjugate.html">行列式的性质与伴随矩阵</a>。</p>
+<p>需要强调的是，两条公理唯一确定了 <span class="arithmatex">\(\det\)</span> 这个函数。任何其他的计算方式——无论是按行展开还是 Leibniz 公式——都只是满足公理的等效算法，后文将分别讨论。</p>
+<h2 id="_4">例子<a class="headerlink" href="#_4" title="Permanent link"></a></h2>
+<p>取 <span class="arithmatex">\(A=\begin{bmatrix} 2 &amp; 5 \\ 3 &amp; 4 \end{bmatrix}\)</span>。它不是三角阵，但可用初等行变换化为上三角：<span class="arithmatex">\(R_2\to R_2-\tfrac{3}{2}R_1\)</span> 得 <span class="arithmatex">\(\begin{bmatrix} 2 &amp; 5 \\ 0 &amp; 4-\tfrac{15}{2} \end{bmatrix}\)</span>。倍加变换不改变行列式，故由公理 1：</p>
+<div class="arithmatex">\[\det(A)=2\cdot\left(4-\tfrac{15}{2}\right)=2\cdot\left(-\tfrac{7}{2}\right)=-7.\]</div>
+<p>验证乘法性：令 <span class="arithmatex">\(B=\begin{bmatrix} 1 &amp; 0 \\ 0 &amp; 2 \end{bmatrix}\)</span>，则 <span class="arithmatex">\(\det(B)=2\)</span>，且 <span class="arithmatex">\(AB=\begin{bmatrix} 2 &amp; 10 \\ 3 &amp; 8 \end{bmatrix}\)</span>，其行列式为 <span class="arithmatex">\(16-30=-14=\det(A)\det(B)\)</span>。</p>
+<h2 id="_5">相关<a class="headerlink" href="#_5" title="Permanent link"></a></h2>
+<ul>
+<li><a href="cofactor-expansion.html">余子式、代数余子式与按行展开</a></li>
+<li><a href="determinant-properties-adjugate.html">行列式的性质与伴随矩阵</a></li>
+<li><a href="leibniz-formula.html">排列、逆序数与 Leibniz 公式</a></li>
+</ul>
 
 
 

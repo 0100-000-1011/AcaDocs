@@ -3974,7 +3974,7 @@
   <span class="md-ellipsis">
     
   
-    Inner Product Axioms, Norms, and Cauchy-Schwarz
+    Inner Product Axioms, Norms, and Cauchy–Schwarz
   
 
     
@@ -4118,7 +4118,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt Process
+    Gram–Schmidt Process
   
 
     
@@ -4199,41 +4199,46 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Definitions and Theorems">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-212-qr-decomposition" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Lecture notes § 21.2 QR Decomposition
+        Definitions
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-213-narrow-qr-decomposition" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lecture notes § 21.3 Narrow QR Decomposition
+        Key Points and Properties
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4715,41 +4720,46 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Definitions and Theorems">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-212-qr-decomposition" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Lecture notes § 21.2 QR Decomposition
+        Definitions
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-213-narrow-qr-decomposition" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lecture notes § 21.3 Narrow QR Decomposition
+        Key Points and Properties
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4776,16 +4786,42 @@
 Lecture notes: Chapter 21 §2, §3<br />
 Original PDFs: <a href="../assets/files/Lecture%20Notes/chapter%2021.pdf">Chapter 21 PDF</a></p>
 </blockquote>
-<p>QR decomposition for square matrices and narrow QR decomposition for fat matrices.</p>
-<h2 id="definitions-and-theorems">Definitions and Theorems<a class="headerlink" href="#definitions-and-theorems" title="Permanent link"></a></h2>
-<h3 id="lecture-notes-212-qr-decomposition">Lecture notes § 21.2 QR Decomposition<a class="headerlink" href="#lecture-notes-212-qr-decomposition" title="Permanent link"></a></h3>
-<p><span class="pgmark">p. 3</span></p>
-<p><strong>Def:</strong> For <span class="arithmatex">\(A \in \mathbb{R}^{n \times n}\)</span>, <span class="arithmatex">\(A = QR\)</span> is called (upper <span class="arithmatex">\(\Delta : R\)</span>) "QR decomposition" where <span class="arithmatex">\(Q \in \mathbb{R}^{n \times n}\)</span> is orthogonal matrix while <span class="arithmatex">\(R \in \mathbb{R}^{n \times n}\)</span> is upper <span class="arithmatex">\(\Delta\)</span>.</p>
-<h3 id="lecture-notes-213-narrow-qr-decomposition">Lecture notes § 21.3 Narrow QR Decomposition<a class="headerlink" href="#lecture-notes-213-narrow-qr-decomposition" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> Fat matrix <span class="arithmatex">\(\tilde{Q} \in \mathbb{R}^{m \times n}\)</span> (<span class="arithmatex">\(m &gt; n\)</span>), <span class="arithmatex">\(\tilde{Q} = [\tilde{q}_1 \ldots \tilde{q}_n]\)</span> is "semi-orthogonal matrix" if <span class="arithmatex">\(\{\tilde{q}_1 \ldots \tilde{q}_n\}\)</span> is an orthonormal set.</p>
-<p><strong>Def:</strong> For <span class="arithmatex">\(A \in \mathbb{R}^{m \times n}\)</span> (<span class="arithmatex">\(m &gt; n\)</span>), <span class="arithmatex">\(A = QR\)</span> is "narrow QR decomposition" if <span class="arithmatex">\(Q \in \mathbb{R}^{m \times n}\)</span> is semi-orthogonal and <span class="arithmatex">\(R \in \mathbb{R}^{n \times n}\)</span> is upper <span class="arithmatex">\(\Delta\)</span>.</p>
-<p><span class="pgmark">p. 4</span></p>
-<p>[no labeled statements]</p>
+<p>The matrix version of Gram–Schmidt is the QR decomposition. It splits <span class="arithmatex">\(A\)</span> into an "orthogonal" factor and an "upper triangular" factor, and each of them is useful in its own right.</p>
+<h2 id="definitions">Definitions<a class="headerlink" href="#definitions" title="Permanent link"></a></h2>
+<p>If <span class="arithmatex">\(A\in\mathbb{R}^{n\times n}\)</span> can be written as</p>
+<div class="arithmatex">\[A=QR,\]</div>
+<p>with <span class="arithmatex">\(Q\in\mathbb{R}^{n\times n}\)</span> orthogonal and <span class="arithmatex">\(R\in\mathbb{R}^{n\times n}\)</span> upper triangular, this is a <strong>QR decomposition</strong> of <span class="arithmatex">\(A\)</span>.</p>
+<p>For a rectangular ("fat") matrix <span class="arithmatex">\(A\in\mathbb{R}^{m\times n}\)</span> with <span class="arithmatex">\(m&gt;n\)</span>, a <strong>narrow QR decomposition</strong> is</p>
+<div class="arithmatex">\[A=QR,\qquad Q\in\mathbb{R}^{m\times n},\ R\in\mathbb{R}^{n\times n},\]</div>
+<p>where the columns of <span class="arithmatex">\(Q\)</span> form an orthonormal set and <span class="arithmatex">\(R\)</span> is upper triangular. Such a <span class="arithmatex">\(Q\)</span> is called <strong>semi-orthogonal</strong>: <span class="arithmatex">\(Q^TQ=I_n\)</span>, but <span class="arithmatex">\(QQ^T\ne I_m\)</span> since its rank is <span class="arithmatex">\(n&lt;m\)</span>.</p>
+<h2 id="key-points-and-properties">Key Points and Properties<a class="headerlink" href="#key-points-and-properties" title="Permanent link"></a></h2>
+<p><strong>Read QR off Gram–Schmidt.</strong> Write the columns of <span class="arithmatex">\(A\)</span> as <span class="arithmatex">\(a_1,\dots,a_n\)</span> and run Gram–Schmidt to get orthonormal columns <span class="arithmatex">\(q_1,\dots,q_n\)</span>. Then invert the residual formula:</p>
+<div class="arithmatex">\[a_i=\sum_{j&lt;i}\langle a_i,q_j\rangle q_j+r_i=\sum_{j&lt;i}\langle a_i,q_j\rangle q_j+\lVert r_i\rVert q_i .\]</div>
+<p>So <span class="arithmatex">\(a_i\)</span> is a combination of <span class="arithmatex">\(q_1,\dots,q_i\)</span> only — precisely the upper triangular pattern "<span class="arithmatex">\(Q\)</span> times <span class="arithmatex">\(R\)</span>":</p>
+<div class="arithmatex">\[R_{ji}=\langle a_i,q_j\rangle\ (j&lt;i),\qquad R_{ii}=\lVert r_i\rVert,\qquad R_{ji}=0\ (j&gt;i).\]</div>
+<p>QR and Gram–Schmidt are two ways of saying the same thing, with the diagonal of <span class="arithmatex">\(R\)</span> holding the residual lengths. Consequently <strong>a QR decomposition exists whenever the columns of <span class="arithmatex">\(A\)</span> are linearly independent</strong>; if zero diagonal entries are allowed, every matrix has one (with <span class="arithmatex">\(Q\)</span> only required to have orthonormal columns).</p>
+<p><strong>Uniqueness needs a sign convention.</strong> If the diagonal of <span class="arithmatex">\(R\)</span> is required to be positive, the decomposition is unique. Otherwise flipping the sign of one column of <span class="arithmatex">\(Q\)</span> and the corresponding row of <span class="arithmatex">\(R\)</span> leaves the product unchanged.</p>
+<p><strong>Relation to the normal equations.</strong> Substitute <span class="arithmatex">\(A=QR\)</span> into <span class="arithmatex">\(A^TA\hat x=A^Tb\)</span>:</p>
+<div class="arithmatex">\[R^TQ^TQR\hat x=R^TQ^Tb\ \Longrightarrow\ R^T R\hat x=R^TQ^Tb\ \Longrightarrow\ R\hat x=Q^Tb .\]</div>
+<p>Since <span class="arithmatex">\(R\)</span> is upper triangular, back substitution finishes the job. QR turns least squares into a triangular solve and never forms <span class="arithmatex">\(A^TA\)</span> — which would square the condition number, a numerical sin. That is why QR has displaced the normal equations in practice.</p>
+<p><strong>Narrow QR and least squares.</strong> In the rectangular case <span class="arithmatex">\(Q\)</span> has only <span class="arithmatex">\(n\)</span> columns and <span class="arithmatex">\(QQ^T\)</span> is the projection onto <span class="arithmatex">\(\operatorname{Col}(A)\)</span>. Hence</p>
+<div class="arithmatex">\[\hat x=R^{-1}Q^Tb,\qquad p=QQ^Tb,\qquad b-p=(I-QQ^T)b .\]</div>
+<p>The residual is orthogonal to <span class="arithmatex">\(\operatorname{Col}(A)\)</span>, which is the least-squares orthogonality condition expressed in the language of QR.</p>
+<p><strong>Column pivoting.</strong> If the columns of <span class="arithmatex">\(A\)</span> are nearly dependent, diagonal entries of <span class="arithmatex">\(R\)</span> can be tiny and the algorithm unstable. Real implementations permute columns first, computing <span class="arithmatex">\(AP=QR\)</span>, so that the diagonal decreases in absolute value.</p>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link"></a></h2>
+<p>Take</p>
+<div class="arithmatex">\[A=\begin{bmatrix}1&amp;1\\ 1&amp;0\\ 0&amp;1\end{bmatrix}.\]</div>
+<p>Its columns are exactly the <span class="arithmatex">\(u_1,u_2\)</span> of the Gram–Schmidt example on the previous page, so</p>
+<div class="arithmatex">\[q_1=\frac{1}{\sqrt2}(1,1,0)^T,\qquad q_2=\frac{1}{\sqrt6}(1,-1,2)^T .\]</div>
+<p>The entries of <span class="arithmatex">\(R\)</span>: <span class="arithmatex">\(R_{11}=\lVert a_1\rVert=\sqrt2\)</span>, <span class="arithmatex">\(R_{12}=\langle a_2,q_1\rangle=\frac{1}{\sqrt2}\)</span>, <span class="arithmatex">\(R_{22}=\lVert r_2\rVert=\sqrt{\tfrac32}\)</span>. Therefore</p>
+<div class="arithmatex">\[A=\begin{bmatrix}\frac{1}{\sqrt2}&amp;\frac{1}{\sqrt6}\\ \frac{1}{\sqrt2}&amp;-\frac{1}{\sqrt6}\\ 0&amp;\frac{2}{\sqrt6}\end{bmatrix}\begin{bmatrix}\sqrt2&amp;\frac{1}{\sqrt2}\\ 0&amp;\sqrt{\frac32}\end{bmatrix}.\]</div>
+<p>Check the <span class="arithmatex">\((2,1)\)</span> entry: <span class="arithmatex">\(\frac{1}{\sqrt2}\cdot\sqrt2+(-\frac{1}{\sqrt6})\cdot0=1\)</span>, correct. Check <span class="arithmatex">\((1,2)\)</span>: <span class="arithmatex">\(\frac{1}{\sqrt2}\cdot\frac{1}{\sqrt2}+\frac{1}{\sqrt6}\cdot\sqrt{\frac32}=\frac12+\frac12=1\)</span>, correct. Here <span class="arithmatex">\(A\)</span> is <span class="arithmatex">\(3\times2\)</span>, <span class="arithmatex">\(Q\)</span> is <span class="arithmatex">\(3\times2\)</span> semi-orthogonal and <span class="arithmatex">\(R\)</span> is <span class="arithmatex">\(2\times2\)</span> upper triangular — a narrow QR decomposition.</p>
+<h2 id="related">Related<a class="headerlink" href="#related" title="Permanent link"></a></h2>
+<ul>
+<li><a href="gram-schmidt.html">Gram–Schmidt Process</a></li>
+<li><a href="orthogonal-matrices.html">Orthogonal Matrices</a></li>
+<li><a href="least-squares.html">Least Squares and Normal Equations</a></li>
+</ul>
 
 
 

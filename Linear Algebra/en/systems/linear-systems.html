@@ -2067,52 +2067,46 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Definitions and Theorems">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-11" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Lecture notes § 1.1
+        Definitions
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-12" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lecture notes § 1.2
+        Key Points and Properties
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-13" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lecture notes § 1.3
+        Examples
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4073,7 +4067,7 @@
   <span class="md-ellipsis">
     
   
-    Inner Product Axioms, Norms, and Cauchy-Schwarz
+    Inner Product Axioms, Norms, and Cauchy–Schwarz
   
 
     
@@ -4215,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt Process
+    Gram–Schmidt Process
   
 
     
@@ -4726,52 +4720,46 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Definitions and Theorems">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-11" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Lecture notes § 1.1
+        Definitions
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-12" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lecture notes § 1.2
+        Key Points and Properties
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-13" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lecture notes § 1.3
+        Examples
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4798,48 +4786,44 @@
 Lecture notes: Chapter 1 §1, §2, §3<br />
 Original PDFs: <a href="../assets/files/Lecture%20Notes/chapter%201.pdf">Chapter 1 PDF</a></p>
 </blockquote>
-<p>Terminology for linear systems, equivalent systems, coefficient and augmented matrices, and the matrix-vector product.</p>
-<h2 id="definitions-and-theorems">Definitions and Theorems<a class="headerlink" href="#definitions-and-theorems" title="Permanent link"></a></h2>
-<h3 id="lecture-notes-11">Lecture notes § 1.1<a class="headerlink" href="#lecture-notes-11" title="Permanent link"></a></h3>
-<p><strong>Def:</strong></p>
+<p>A linear system is the most basic object in linear algebra: several linear equations to be satisfied by the same unknowns at once. Once the coefficients are collected into a matrix, solving the system becomes the study of a single matrix equation, and this framing drives the later notions of rank, determinant, inverse, and subspaces. This page introduces the vocabulary, the matrix notation, and the idea of "equivalent" systems that runs through the whole course.</p>
+<h2 id="definitions">Definitions<a class="headerlink" href="#definitions" title="Permanent link"></a></h2>
+<p>A <strong>linear system</strong> with <span class="arithmatex">\(m\)</span> equations and <span class="arithmatex">\(n\)</span> unknowns has the form</p>
 <div class="arithmatex">\[
 \begin{cases}
-a_{11}x_1 + a_{12}x_2 + \cdots + a_{1n}x_n = b_1 \\
-a_{21}x_1 + a_{22}x_2 + \cdots + a_{2n}x_n = b_2 \\
-\vdots \\
-a_{m1}x_1 + a_{m2}x_2 + \cdots + a_{mn}x_n = b_m
+a_{11}x_1+\cdots+a_{1n}x_n=b_1\\
+\quad\vdots\\
+a_{m1}x_1+\cdots+a_{mn}x_n=b_m
 \end{cases}
 \]</div>
-<p>is "m<span class="arithmatex">\(\times\)</span>n" linear system</p>
-<p><strong>Def:</strong> m<span class="arithmatex">\(\times\)</span>n linear system is overdetermined if <span class="arithmatex">\(m&gt;n\)</span>; underdetermined if <span class="arithmatex">\(m&lt;n\)</span></p>
-<p><strong>Def:</strong> The set of all possible <span class="arithmatex">\((x_1,\cdots,x_n)\)</span> that satisfy the m<span class="arithmatex">\(\times\)</span>n linear system is "solution set"</p>
-<p><span class="pgmark">p. 2</span></p>
-<h3 id="lecture-notes-12">Lecture notes § 1.2<a class="headerlink" href="#lecture-notes-12" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> Two linear systems are "equivalent" if they have the same solution set</p>
-<p><strong>Note:</strong> equivalent linear systems may not have the same "m<span class="arithmatex">\(\times\)</span>n" value</p>
-<p><span class="pgmark">p. 3</span></p>
-<p><strong>Thm:</strong> These operations preserve "equivalence":</p>
-<ol>
-<li>
-<p><span class="arithmatex">\(E_i \leftrightarrow E_j\)</span>: interchange ith eq and jth eq</p>
-</li>
-<li>
-<p><span class="arithmatex">\(E_i \to \alpha E_i\)</span> (<span class="arithmatex">\(\alpha\ne 0\)</span>): multiply ith eq. by <span class="arithmatex">\(\alpha\)</span></p>
-</li>
-<li>
-<p><span class="arithmatex">\(E_i \to E_i + \beta E_j\)</span>: add a multiple of jth eq to ith eq</p>
-</li>
-</ol>
-<p><strong>Note:</strong> Combinations of these operations still preserve equivalence</p>
-<h3 id="lecture-notes-13">Lecture notes § 1.3<a class="headerlink" href="#lecture-notes-13" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> <span class="arithmatex">\(A = \begin{bmatrix}a_{11} &amp; a_{12} &amp; \cdots &amp; a_{1n} \\ a_{21} &amp; a_{22} &amp; \cdots &amp; a_{2n} \\ \vdots \\ a_{m1} &amp; a_{m2} &amp; \cdots &amp; a_{mn}\end{bmatrix}\)</span> is "m<span class="arithmatex">\(\times\)</span>n matrix"
-<span class="arithmatex">\(b = \begin{bmatrix}b_1 \\ \vdots \\ b_m\end{bmatrix}\)</span> is "m<span class="arithmatex">\(\times\)</span>1" vector</p>
-<p><strong>Def:</strong> <span class="arithmatex">\(A\)</span> is tall if <span class="arithmatex">\(m&gt;n\)</span>; fat if <span class="arithmatex">\(m&lt;n\)</span>; square if <span class="arithmatex">\(m=n\)</span></p>
-<p><strong>Def:</strong> <span class="arithmatex">\(Ab = \begin{bmatrix}a_{11}b_1 + a_{12}b_2 + \cdots + a_{1n}b_n \\ \vdots \\ a_{m1}b_1 + a_{m2}b_2 + \cdots + a_{mn}b_n\end{bmatrix}\)</span></p>
-<p><span class="pgmark">p. 4</span></p>
-<p><strong>Def:</strong> For <span class="arithmatex">\(Ax=b\)</span>, <span class="arithmatex">\(\tilde{A} = \left[A\mid b\right]\)</span> is "augmented matrix"</p>
-<p><strong>Def:</strong> If we can convert <span class="arithmatex">\(A\)</span> to <span class="arithmatex">\(B\)</span> by ERO, then <span class="arithmatex">\(A\)</span> and <span class="arithmatex">\(B\)</span> are "row equivalent", written <span class="arithmatex">\(A \sim B\)</span></p>
-<p><strong>Thm:</strong> Let <span class="arithmatex">\(\tilde{A} = \left[A\mid b\right]\)</span> and <span class="arithmatex">\(\tilde{A}' = \left[A'\mid b'\right]\)</span>. Then <span class="arithmatex">\(\tilde{A} \sim \tilde{A}' \Rightarrow Ax=b\)</span> is equivalent to <span class="arithmatex">\(A'x=b'\)</span></p>
+<p>and is called an <span class="arithmatex">\(m\times n\)</span> system; the set of all vectors <span class="arithmatex">\((x_1,\dots,x_n)\)</span> that satisfy it is its <strong>solution set</strong>. A system is <strong>overdetermined</strong> when <span class="arithmatex">\(m&gt;n\)</span> and <strong>underdetermined</strong> when <span class="arithmatex">\(m&lt;n\)</span>.</p>
+<p>Collecting the coefficients and constants into arrays lets us write the system as <span class="arithmatex">\(Ax=b\)</span>, with <strong>coefficient matrix</strong> <span class="arithmatex">\(A\in\mathbb{R}^{m\times n}\)</span> and right-hand side <span class="arithmatex">\(b\in\mathbb{R}^{m\times 1}\)</span>. The stacked array <span class="arithmatex">\(\tilde{A}=[A\mid b]\)</span> is the <strong>augmented matrix</strong>. Two matrices are <strong>row equivalent</strong>, written <span class="arithmatex">\(A\sim B\)</span>, when one can be turned into the other by elementary row operations (EROs).</p>
+<h2 id="key-points-and-properties">Key Points and Properties<a class="headerlink" href="#key-points-and-properties" title="Permanent link"></a></h2>
+<ul>
+<li><strong>Equivalent systems</strong>: two linear systems are <em>equivalent</em> when they have exactly the same solution set. Equivalent systems need not share the same <span class="arithmatex">\(m\times n\)</span> size.</li>
+<li><strong>Three equivalence-preserving operations</strong>: (i) interchange equations <span class="arithmatex">\(i\)</span> and <span class="arithmatex">\(j\)</span> (<span class="arithmatex">\(E_i\leftrightarrow E_j\)</span>); (ii) multiply equation <span class="arithmatex">\(i\)</span> by a nonzero <span class="arithmatex">\(\alpha\)</span> (<span class="arithmatex">\(E_i\to\alpha E_i\)</span>); (iii) add <span class="arithmatex">\(\beta\)</span> times equation <span class="arithmatex">\(j\)</span> to equation <span class="arithmatex">\(i\)</span> (<span class="arithmatex">\(E_i\to E_i+\beta E_j\)</span>). Any combination of these still preserves equivalence.</li>
+<li><strong>Equivalence through the augmented matrix</strong>: let <span class="arithmatex">\(\tilde{A}=[A\mid b]\)</span> and <span class="arithmatex">\(\tilde{A}'=[A'\mid b']\)</span>. By the lecture result, <span class="arithmatex">\(\tilde{A}\sim\tilde{A}'\)</span> implies <span class="arithmatex">\(Ax=b\)</span> is equivalent to <span class="arithmatex">\(A'x=b'\)</span>, so all analysis can be carried out on <span class="arithmatex">\(\tilde{A}\)</span>.</li>
+</ul>
+<h2 id="examples">Examples<a class="headerlink" href="#examples" title="Permanent link"></a></h2>
+<p>Consider</p>
+<div class="arithmatex">\[
+\begin{cases}
+x_1+2x_2=3\\
+2x_1+5x_2=8
+\end{cases}
+\]</div>
+<p>with coefficient and augmented matrices</p>
+<div class="arithmatex">\[
+A=\begin{bmatrix}1&amp;2\\2&amp;5\end{bmatrix},\qquad
+\tilde{A}=\begin{bmatrix}1&amp;2&amp;3\\2&amp;5&amp;8\end{bmatrix}.
+\]</div>
+<p>Applying <span class="arithmatex">\(E_2\to E_2-2E_1\)</span> gives <span class="arithmatex">\(\begin{bmatrix}1&amp;2&amp;3\\0&amp;1&amp;2\end{bmatrix}\)</span>, so <span class="arithmatex">\(x_2=2\)</span> and back-substitution yields <span class="arithmatex">\(x_1=3-2\cdot 2=-1\)</span>. The unique solution is <span class="arithmatex">\((-1,2)^T\)</span>. Only equivalence-preserving operations were used, so the simplified system has the same solution set.</p>
+<h2 id="related">Related<a class="headerlink" href="#related" title="Permanent link"></a></h2>
+<ul>
+<li><a href="gaussian-elimination.html">Gaussian Elimination, REF and RREF</a></li>
+<li><a href="solution-structure.html">Solution Sets and Homogeneous Systems</a></li>
+<li><a href="matrix-operations.html">Matrix Addition, Scalar Multiplication, and Multiplication</a></li>
+</ul>
 
 
 

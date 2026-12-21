@@ -3773,41 +3773,46 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Definitions and Theorems">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-181-dot-product" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Lecture notes § 18.1 Dot Product
+        Definitions
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-182-orthogonal-vectors" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lecture notes § 18.2 Orthogonal Vectors
+        Key Points and Properties
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4062,7 +4067,7 @@
   <span class="md-ellipsis">
     
   
-    Inner Product Axioms, Norms, and Cauchy-Schwarz
+    Inner Product Axioms, Norms, and Cauchy–Schwarz
   
 
     
@@ -4204,7 +4209,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt Process
+    Gram–Schmidt Process
   
 
     
@@ -4715,41 +4720,46 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definitions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Definitions and Theorems">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-181-dot-product" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Lecture notes § 18.1 Dot Product
+        Definitions
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#lecture-notes-182-orthogonal-vectors" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lecture notes § 18.2 Orthogonal Vectors
+        Key Points and Properties
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
+      
+    </span>
+  </a>
   
 </li>
       
@@ -4776,23 +4786,39 @@
 Lecture notes: Chapter 18 §1, §2<br />
 Original PDFs: <a href="../assets/files/Lecture%20Notes/chapter%2018.pdf">Chapter 18 PDF</a></p>
 </blockquote>
-<p>Dot product, Euclidean length and distance, orthogonal vectors, and projection onto a direction.</p>
-<h2 id="definitions-and-theorems">Definitions and Theorems<a class="headerlink" href="#definitions-and-theorems" title="Permanent link"></a></h2>
-<h3 id="lecture-notes-181-dot-product">Lecture notes § 18.1 Dot Product<a class="headerlink" href="#lecture-notes-181-dot-product" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> For <span class="arithmatex">\(x = \begin{bmatrix}x_1 \\ \vdots \\ x_n\end{bmatrix}\)</span>, <span class="arithmatex">\(y = \begin{bmatrix}y_1 \\ \vdots \\ y_n\end{bmatrix}\)</span>, the dot product <span class="arithmatex">\(x \cdot y = x^{T}y = x_1 y_1 + \cdots + x_n y_n\)</span></p>
-<p><strong>Remark:</strong> <span class="arithmatex">\(x \cdot y = y \cdot x\)</span></p>
-<p><strong>Def:</strong> For <span class="arithmatex">\(x \in \mathbb{R}^n\)</span>, its "Euclidean length" <span class="arithmatex">\(\lVert x \rVert = \sqrt{x \cdot x} = \sqrt{x_1^2 + \cdots + x_n^2}\)</span></p>
-<p><strong>Def:</strong> For <span class="arithmatex">\(x, y \in \mathbb{R}^n\)</span>, their "Euclidean distance" <span class="arithmatex">\(\lVert x - y \rVert = \sqrt{(x - y) \cdot (x - y)} = \sqrt{(x_1 - y_1)^2 + \cdots + (x_n - y_n)^2}\)</span></p>
-<p><strong>Theorem:</strong> If <span class="arithmatex">\(x, y \in \mathbb{R}^n\)</span> form an angle <span class="arithmatex">\(\theta\)</span>, then <span class="arithmatex">\(x \cdot y = \lVert x \rVert \lVert y \rVert \cos \theta\)</span></p>
-<p><span class="pgmark">p. 2</span></p>
-<p><strong>Theorem (Cauchy-Schwartz inequality):</strong> <span class="arithmatex">\(|x \cdot y| \le \lVert x \rVert \lVert y \rVert\)</span>
-i.e. <span class="arithmatex">\(|x \cdot y|^2 \le \lVert x \rVert^2 \lVert y \rVert^2\)</span>, so <span class="arithmatex">\((x_1 y_1 + \cdots + x_n y_n)^2 \le (x_1^2 + \cdots + x_n^2)(y_1^2 + \cdots + y_n^2)\)</span></p>
-<h3 id="lecture-notes-182-orthogonal-vectors">Lecture notes § 18.2 Orthogonal Vectors<a class="headerlink" href="#lecture-notes-182-orthogonal-vectors" title="Permanent link"></a></h3>
-<p><strong>Def:</strong> For <span class="arithmatex">\(x, y \in \mathbb{R}^n\)</span>, they are orthogonal (so <span class="arithmatex">\(x \perp y\)</span>) then <span class="arithmatex">\(\theta = 90^\circ\)</span>, so <span class="arithmatex">\(x \cdot y = \lVert x \rVert \lVert y \rVert \cos \theta = 0\)</span></p>
-<p><strong>Theorem (Pythagorean Law):</strong> If <span class="arithmatex">\(x \perp y\)</span>, <span class="arithmatex">\(\lVert x - y \rVert^2 = \lVert x \rVert^2 + \lVert y \rVert^2\)</span></p>
-<p><strong>Def:</strong> For <span class="arithmatex">\(x, y \in \mathbb{R}^n\)</span>, <span class="arithmatex">\(w_p \in \mathbb{R}^n\)</span> is the projection of <span class="arithmatex">\(x\)</span> onto <span class="arithmatex">\(y\)</span> if ① <span class="arithmatex">\(w_p\)</span> and <span class="arithmatex">\(y\)</span> are aligned ② <span class="arithmatex">\(\lVert w_p - x \rVert\)</span> is minimized</p>
-<p><strong>Theorem:</strong> <span class="arithmatex">\(w_p = \frac{x \cdot y}{\lVert y \rVert^2} y\)</span></p>
-<p><span class="pgmark">p. 3</span></p>
+<p>The single most useful operation on <span class="arithmatex">\(\mathbb{R}^n\)</span> is the dot product. It produces length, distance, and angle all at once, importing geometric intuition — perpendicularity, projection, closest point — into linear algebra.</p>
+<h2 id="definitions">Definitions<a class="headerlink" href="#definitions" title="Permanent link"></a></h2>
+<p>For <span class="arithmatex">\(x=(x_1,\dots,x_n)^T\)</span> and <span class="arithmatex">\(y=(y_1,\dots,y_n)^T\)</span>, the dot product is</p>
+<div class="arithmatex">\[x\cdot y = x^Ty = x_1y_1+\cdots+x_ny_n.\]</div>
+<p>It is plainly symmetric: <span class="arithmatex">\(x\cdot y = y\cdot x\)</span>. Two derived quantities follow:</p>
+<ul>
+<li><strong>Euclidean length</strong> <span class="arithmatex">\(\lVert x\rVert=\sqrt{x\cdot x}=\sqrt{x_1^2+\cdots+x_n^2}\)</span>;</li>
+<li><strong>Euclidean distance</strong> <span class="arithmatex">\(\lVert x-y\rVert=\sqrt{(x-y)\cdot(x-y)}\)</span>.</li>
+</ul>
+<p>The length scales as <span class="arithmatex">\(\lVert \alpha x\rVert = \vert\alpha\vert\,\lVert x\rVert\)</span>, and <span class="arithmatex">\(\lVert x\rVert=0\)</span> only when <span class="arithmatex">\(x=0\)</span>.</p>
+<h2 id="key-points-and-properties">Key Points and Properties<a class="headerlink" href="#key-points-and-properties" title="Permanent link"></a></h2>
+<p><strong>Dot product and angle.</strong> If the angle between <span class="arithmatex">\(x\)</span> and <span class="arithmatex">\(y\)</span> is <span class="arithmatex">\(\theta\)</span>, then</p>
+<div class="arithmatex">\[x\cdot y = \lVert x\rVert\lVert y\rVert\cos\theta .\]</div>
+<p>This is the geometric content of the dot product: the sign tells you whether the vectors meet at an acute, right, or obtuse angle, while the magnitude carries the length information.</p>
+<p><strong>Cauchy–Schwarz inequality.</strong> For all <span class="arithmatex">\(x,y\in\mathbb{R}^n\)</span>,</p>
+<div class="arithmatex">\[\vert x\cdot y\vert \le \lVert x\rVert\lVert y\rVert ,\]</div>
+<p>equivalently <span class="arithmatex">\((x\cdot y)^2\le \lVert x\rVert^2\lVert y\rVert^2\)</span>. It keeps <span class="arithmatex">\(\vert\cos\theta\vert\)</span> below <span class="arithmatex">\(1\)</span>, so the angle is always well defined, and it is the tool behind the triangle inequality and behind the general theory of norms induced by inner products.</p>
+<p><strong>Orthogonality.</strong> If <span class="arithmatex">\(x\cdot y=0\)</span>, that is <span class="arithmatex">\(\theta=90^\circ\)</span>, the vectors are <strong>orthogonal</strong>, written <span class="arithmatex">\(x\perp y\)</span>. This yields the <strong>Pythagorean law</strong>: when <span class="arithmatex">\(x\perp y\)</span>,</p>
+<div class="arithmatex">\[\lVert x-y\rVert^2=\lVert x\rVert^2+\lVert y\rVert^2 .\]</div>
+<p>Note that <span class="arithmatex">\(x\perp y\)</span> is equivalent to <span class="arithmatex">\(\lVert x+y\rVert=\lVert x-y\rVert\)</span>: the diagonals of the parallelogram have equal length exactly in the rectangular case.</p>
+<p><strong>Projection onto <span class="arithmatex">\(y\)</span>.</strong> Among all vectors along <span class="arithmatex">\(y\)</span>, the one closest to <span class="arithmatex">\(x\)</span> is the <strong>projection</strong> <span class="arithmatex">\(w_p\)</span> of <span class="arithmatex">\(x\)</span> onto <span class="arithmatex">\(y\)</span>: it must be aligned with <span class="arithmatex">\(y\)</span> and minimise <span class="arithmatex">\(\lVert w_p-x\rVert\)</span>. Its formula is</p>
+<div class="arithmatex">\[w_p=\frac{x\cdot y}{\lVert y\rVert^2}\,y .\]</div>
+<p>To see why, write <span class="arithmatex">\(w_p=ty\)</span> and minimise <span class="arithmatex">\(\lVert ty-x\rVert^2 = t^2\lVert y\rVert^2-2t(x\cdot y)+\lVert x\rVert^2\)</span>. This is a quadratic in <span class="arithmatex">\(t\)</span> with its vertex at <span class="arithmatex">\(t=\dfrac{x\cdot y}{\lVert y\rVert^2}\)</span>. The residual <span class="arithmatex">\(x-w_p\)</span> is orthogonal to <span class="arithmatex">\(y\)</span>, which is the geometric reason the point is closest.</p>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link"></a></h2>
+<p>Take <span class="arithmatex">\(x=(3,4)^T\)</span> and <span class="arithmatex">\(y=(1,0)^T\)</span>. Then <span class="arithmatex">\(\lVert x\rVert=5\)</span> and <span class="arithmatex">\(x\cdot y=3\)</span>, so</p>
+<div class="arithmatex">\[w_p=\frac{3}{1}(1,0)^T=(3,0)^T,\]</div>
+<p>and the residual <span class="arithmatex">\(x-w_p=(0,4)^T\)</span> is orthogonal to <span class="arithmatex">\(y\)</span>, as expected. Now take <span class="arithmatex">\(y=(1,1)^T\)</span>: <span class="arithmatex">\(\lVert y\rVert^2=2\)</span> and <span class="arithmatex">\(x\cdot y=7\)</span>, hence <span class="arithmatex">\(w_p=\frac72(1,1)^T=(3.5,3.5)^T\)</span>, whose residual <span class="arithmatex">\((-0.5,0.5)^T\)</span> has dot product zero with <span class="arithmatex">\(y\)</span>.</p>
+<h2 id="related">Related<a class="headerlink" href="#related" title="Permanent link"></a></h2>
+<ul>
+<li><a href="orthogonal-subspaces.html">Orthogonal Subspaces and Orthogonal Complements</a></li>
+<li><a href="least-squares.html">Least Squares and Normal Equations</a></li>
+<li><a href="inner-product-spaces.html">Inner Product Axioms, Norms, and Cauchy–Schwarz</a></li>
+</ul>
 
 
 

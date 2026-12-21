@@ -3969,7 +3969,7 @@
   <span class="md-ellipsis">
     
   
-    Inner Product Axioms, Norms, and Cauchy-Schwarz
+    Inner Product Axioms, Norms, and Cauchy–Schwarz
   
 
     
@@ -4111,7 +4111,7 @@
   <span class="md-ellipsis">
     
   
-    Gram-Schmidt Process
+    Gram–Schmidt Process
   
 
     
@@ -4598,10 +4598,43 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definition" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
+        Definition
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Points and Properties
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
       
     </span>
   </a>
@@ -4687,10 +4720,43 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#definitions-and-theorems" class="md-nav__link">
+  <a href="#definition" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Definitions and Theorems
+        Definition
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-points-and-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Points and Properties
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
       
     </span>
   </a>
@@ -4720,10 +4786,42 @@
 Lecture notes: Chapter 24 §1<br />
 Original PDFs: <a href="../assets/files/Lecture%20Notes/chapter%2024.pdf">Chapter 24 PDF</a></p>
 </blockquote>
-<p>Quadratic forms and their symmetric matrix representation.</p>
-<h2 id="definitions-and-theorems">Definitions and Theorems<a class="headerlink" href="#definitions-and-theorems" title="Permanent link"></a></h2>
-<p><strong>Def:</strong> For <span class="arithmatex">\(x_1, \cdots, x_n \in \mathbb{R}\)</span>, <span class="arithmatex">\(f(x_1, \cdots, x_n) = \sum_{i=1}^{n}\sum_{j=1}^{n} c_{ij}x_ix_j\)</span> (with <span class="arithmatex">\(c_{ij} \in \mathbb{R}\)</span>) is a "quadratic form".</p>
-<p><strong>Thm:</strong> <span class="arithmatex">\(f(x_1, \cdots, x_n) = \sum_{i=1}^{n}\sum_{j=1}^{n} c_{ij}x_ix_j\)</span> can be rewritten as <span class="arithmatex">\(f(x) = x^T A x\)</span>, where <span class="arithmatex">\(x = \begin{bmatrix}x_1\\ \vdots\\ x_n\end{bmatrix}\)</span> and <span class="arithmatex">\(A\)</span> is symmetric; take <span class="arithmatex">\(a_{ij} = a_{ji} = \frac{1}{2}(c_{ij} + c_{ji})\)</span>.</p>
+<p>A quadratic form is a polynomial with only degree-two terms. It appears throughout optimisation, geometry (classifying conics), and statistics (quadratic loss). There is really only one core fact: every quadratic form can be written as <span class="arithmatex">\(x^TAx\)</span>, and <span class="arithmatex">\(A\)</span> can always be taken symmetric.</p>
+<h2 id="definition">Definition<a class="headerlink" href="#definition" title="Permanent link"></a></h2>
+<p>For <span class="arithmatex">\(x_1,\dots,x_n\in\mathbb{R}\)</span>, a function of the shape</p>
+<div class="arithmatex">\[f(x_1,\dots,x_n)=\sum_{i=1}^{n}\sum_{j=1}^{n}c_{ij}x_ix_j,\qquad c_{ij}\in\mathbb{R}\]</div>
+<p>is a <strong>quadratic form</strong>. Every term is a constant times some <span class="arithmatex">\(x_ix_j\)</span>; there are no linear terms and no constant term.</p>
+<p>Any quadratic form can be written in matrix form</p>
+<div class="arithmatex">\[f(x)=x^TAx,\qquad x=\begin{bmatrix}x_1\\ \vdots\\ x_n\end{bmatrix},\]</div>
+<p>simply by taking</p>
+<div class="arithmatex">\[a_{ij}=a_{ji}=\frac{1}{2}(c_{ij}+c_{ji}).\]</div>
+<p>This <span class="arithmatex">\(A\)</span> is <strong>symmetric</strong> and is called the (symmetric) matrix of the quadratic form.</p>
+<h2 id="key-points-and-properties">Key Points and Properties<a class="headerlink" href="#key-points-and-properties" title="Permanent link"></a></h2>
+<p><strong>Why symmetry can be imposed.</strong> The value of <span class="arithmatex">\(x^TAx\)</span> depends only on the symmetric part of <span class="arithmatex">\(A\)</span>. Split <span class="arithmatex">\(A=\frac{A+A^T}{2}+\frac{A-A^T}{2}\)</span>; for any <span class="arithmatex">\(x\)</span>,</p>
+<div class="arithmatex">\[x^T\frac{A-A^T}{2}x=\frac{1}{2}\big(x^TAx-x^TA^Tx\big)=\frac{1}{2}\big(x^TAx-x^TAx\big)=0,\]</div>
+<p>because <span class="arithmatex">\(x^TAx\)</span> is a scalar and equals its own transpose. The antisymmetric part contributes nothing to the value. This is where the definition's <span class="arithmatex">\(\frac12(c_{ij}+c_{ji})\)</span> comes from: averaging <span class="arithmatex">\(c_{ij}\)</span> with <span class="arithmatex">\(c_{ji}\)</span> makes their combined contribution to <span class="arithmatex">\(x_ix_j\)</span> come out to the original sum.</p>
+<p><strong>Cross-term coefficients are halved.</strong> This is the most common slip. Take <span class="arithmatex">\(f=2x_1x_2\)</span>, which in the definition corresponds to <span class="arithmatex">\(c_{12}=c_{21}=1\)</span>. Then</p>
+<div class="arithmatex">\[a_{12}=a_{21}=\frac12(1+1)=1,\qquad A=\begin{bmatrix}0&amp;1\\ 1&amp;0\end{bmatrix},\]</div>
+<p>not <span class="arithmatex">\(\begin{bmatrix}0&amp;2\\ 2&amp;0\end{bmatrix}\)</span>. The reason is that expanding <span class="arithmatex">\(x^TAx\)</span> produces <span class="arithmatex">\(a_{12}x_1x_2\)</span> and <span class="arithmatex">\(a_{21}x_2x_1\)</span> separately, totalling <span class="arithmatex">\(2a_{12}x_1x_2\)</span>, so the coefficient gets counted twice. The reliable check is always to expand <span class="arithmatex">\(x^TAx\)</span> term by term rather than recite a formula.</p>
+<p><strong>Symmetry unlocks the spectral theorem, and that is the whole point.</strong> Since <span class="arithmatex">\(A\)</span> is symmetric, there are orthogonal <span class="arithmatex">\(Q\)</span> and diagonal <span class="arithmatex">\(D\)</span> with <span class="arithmatex">\(A=QDQ^T\)</span>. Substituting <span class="arithmatex">\(x=Qy\)</span> — an orthogonal change of variable, so lengths are untouched — gives</p>
+<div class="arithmatex">\[f=x^TAx=y^TQ^TAQy=y^TDy=\lambda_1y_1^2+\cdots+\lambda_ny_n^2 .\]</div>
+<p>So every quadratic form becomes a sum of squares, with no cross terms, after a single rotation. This is precisely how conics and quadrics are classified: look at the signs of the <span class="arithmatex">\(\lambda_i\)</span>.</p>
+<p><strong>Normal form and inertia.</strong> The <span class="arithmatex">\(\lambda_i\)</span> above are the eigenvalues of <span class="arithmatex">\(A\)</span>, so the number of positive terms equals the number of positive eigenvalues and likewise for negative ones. Among nonzero terms these counts are invariant under orthogonal changes of variable; they are the <strong>inertia indices</strong> of the form (Sylvester's law of inertia).</p>
+<p><strong>Eigenvalues sandwich the values.</strong> From <span class="arithmatex">\(f(x)=\sum\lambda_iy_i^2\)</span> and <span class="arithmatex">\(\lVert y\rVert=\lVert x\rVert\)</span>,</p>
+<div class="arithmatex">\[\lambda_{\min}\lVert x\rVert^2\le f(x)\le\lambda_{\max}\lVert x\rVert^2 .\]</div>
+<p>This is the Rayleigh quotient bound, and it is the quantitative version of definiteness.</p>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link"></a></h2>
+<p>Take <span class="arithmatex">\(f(x_1,x_2)=3x_1^2+4x_1x_2+x_2^2\)</span>. Here <span class="arithmatex">\(c_{11}=3\)</span>, <span class="arithmatex">\(c_{22}=1\)</span>, <span class="arithmatex">\(c_{12}=c_{21}=2\)</span>, so</p>
+<div class="arithmatex">\[A=\begin{bmatrix}3&amp;2\\ 2&amp;1\end{bmatrix}.\]</div>
+<p>Check: <span class="arithmatex">\(x^TAx=3x_1^2+2x_1x_2+2x_2x_1+x_2^2=3x_1^2+4x_1x_2+x_2^2\)</span>, correct.</p>
+<p>The eigenvalues: <span class="arithmatex">\(p_A(\lambda)=(3-\lambda)(1-\lambda)-4=\lambda^2-4\lambda-1\)</span>, with roots <span class="arithmatex">\(\lambda=2\pm\sqrt5\)</span> — one positive, one negative, so the form is <strong>indefinite</strong>. For the positive root, <span class="arithmatex">\(2x_1-(1+\sqrt5)x_2=0\)</span> gives the eigenvector <span class="arithmatex">\((1+\sqrt5,\,2)^T\)</span>. Along that direction <span class="arithmatex">\(f\)</span> increases and along the other eigen-direction it decreases, so the origin is a saddle.</p>
+<p>A second, hand-computable example: <span class="arithmatex">\(g(x_1,x_2)=x_1^2+2x_1x_2+x_2^2\)</span>. Its matrix is <span class="arithmatex">\(A=\begin{bmatrix}1&amp;1\\ 1&amp;1\end{bmatrix}\)</span> with eigenvalues <span class="arithmatex">\(2\)</span> and <span class="arithmatex">\(0\)</span>, so <span class="arithmatex">\(g=2y_1^2\)</span> — it is simply another way of writing <span class="arithmatex">\((x_1+x_2)^2\)</span>. Indeed <span class="arithmatex">\(x^TAx=x_1^2+2x_1x_2+x_2^2\)</span>. This shows a quadratic form can be <strong>degenerate</strong> (a zero eigenvalue), in which case its graph is a parabolic cylinder rather than an ellipse or a hyperbola.</p>
+<h2 id="related">Related<a class="headerlink" href="#related" title="Permanent link"></a></h2>
+<ul>
+<li><a href="schur-and-spectral-theorem.html">Schur's Theorem and the Spectral Theorem</a></li>
+<li><a href="positive-definite-matrices.html">Positive Definite Matrices and Principal Minors</a></li>
+<li><a href="../inner/inner-product-spaces.html">Inner Product Axioms, Norms, and Cauchy–Schwarz</a></li>
+</ul>
 
 
 
