@@ -1,7 +1,7 @@
 @echo off
 title Website Index
 rem Website index launcher (Windows) - lives in the Website root.
-rem Starts the local index controller (8734) and opens index.html in browser.
+rem Starts the local index controller (8734) and opens the index page in browser.
 rem All paths are relative to this script's own directory.
 cd /d "%~dp0"
 

@@ -1,1 +1,6795 @@
-<!doctype html><html><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=../concept-qa.html"><link rel="canonical" href="../concept-qa.html"><title>Redirect</title></head><body><a href="../concept-qa.html">Continue</a></body></html>
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="MAT1011 Honors Calculus I 知识库（OI-wiki 主题式编排）">
+      
+      
+        <meta name="author" content="MAT1011">
+      
+      
+        <link rel="canonical" href="https://0100-000-1011.github.io/AcaDocs/Calculus/appendix/concept-qa/">
+      
+      
+        <link rel="prev" href="../example-index/">
+      
+      
+        <link rel="next" href="../practice/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>概念问答 - MAT1011 Wiki</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Fira+Sans:300,300i,400,400i,700,700i%7CFira+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Fira Sans";--md-code-font:"Fira Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/oi-theme.css">
+    
+      <link rel="stylesheet" href="../../assets/lang-switch.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="white" data-md-color-accent="red">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#mat1011-where-the-theorems-come-from-lecture-ppts" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../.." title="MAT1011 Wiki" class="md-header__button md-logo" aria-label="MAT1011 Wiki" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.91V17h2V9M5 13.18v4L12 21l7-3.82v-4L12 17z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            MAT1011 Wiki
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              概念问答
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="white" data-md-color-accent="red"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="blue"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../.." class="md-tabs__link">
+          
+  
+  
+  首页
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../limits/" class="md-tabs__link">
+          
+  
+  
+  极限与连续
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../derivative/" class="md-tabs__link">
+          
+  
+  
+  导数与微分
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../integration/" class="md-tabs__link">
+          
+  
+  
+  积分学基础
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../transcendental/" class="md-tabs__link">
+          
+  
+  
+  超越函数
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../lhopital-taylor/" class="md-tabs__link">
+          
+  
+  
+  洛必达、无穷小与泰勒
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../integral-tech/" class="md-tabs__link">
+          
+  
+  
+  积分技术
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../improper/" class="md-tabs__link">
+          
+  
+  
+  反常积分
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../ode/" class="md-tabs__link">
+          
+  
+  
+  常微分方程
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="MAT1011 Wiki" class="md-nav__button md-logo" aria-label="MAT1011 Wiki" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.91V17h2V9M5 13.18v4L12 21l7-3.82v-4L12 17z"/></svg>
+
+    </a>
+    MAT1011 Wiki
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    首页
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    简介
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../map/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    知识地图
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../symbols/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数学符号表
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_1_4" id="__nav_1_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    附录
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_1_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_1_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    附录
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    附录总览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_4_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_1_4_2" id="__nav_1_4_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    索引与速查
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_1_4_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_1_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    索引与速查
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../qa-index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    答疑实录总索引
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../qa-language/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    术语与表达
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lecture-toc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    讲义目录
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../theorem-index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    定理索引
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../example-index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    例题与习题补编
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    概念问答
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    概念问答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#q1-lim_xto-0cos-2x-4cos-x-3x4-without-lhopital-only-vertsin-xvert-le-vert-xvert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q1. \(\lim_{x\to 0}\,[\cos 2x - 4\cos x + 3]/x^{4}\) without L'Hôpital (only \(\vert\sin x\vert \le \vert x\vert\))
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q2-f-continuous-on-01-differentiable-on-01-f00-f11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q2. f continuous on [0,1], differentiable on (0,1), f(0)=0, f(1)=1
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cheat-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cheat sheet
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q3-if-lim-f-infty-does-f-have-a-limit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q3. If lim f \(= \infty,\) does f have a limit?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Q3. If lim f \(= \infty,\) does f have a limit?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q3-add-on-can-you-write-lim_x0-1x-directly" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        \(Q3\) add-on: can you write lim_{x→0+} 1/x = ∞ directly?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q4-local-extremum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q4. 讲义里怎么证明一个点是 local extremum？可以用二阶导吗？
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Q4. 讲义里怎么证明一个点是 local extremum？可以用二阶导吗？">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#question-8fx-x3mid-x-1mid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        回到 Question 8（\(f(x) = x^{3}\mid x - 1\mid\)）——三条路径各只能管一个点
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q5-fx-0-fx" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q5. \(f'(x) = 0\) 能否直接说 f(x) 是常函数？
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q6-lim" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q6. "由数列极限与连续性"的依据：连续函数与 lim 可交换
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q7-longrightarrow-prop-129" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q7. 导数振荡 \(\Longrightarrow\) 原函数一定振荡吗？（Prop 1.2.9 逆命题失败的原因）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q7-add-on-prop-129" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q7 add-on. Prop 1.2.9 逆命题的反例清单（除"导数变号振荡"外还有哪些）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q7-add-on-2-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q7 add-on 2. 触零型例子 ② 的原函数是多少，怎么知道它（严格）单调
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q7-add-on-3-f" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q7 add-on 3. 零点堆积会不会是"\(f'\) 在无穷多点不连续"造成的（而不是振荡）？
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q8galpha-ge-0-g-l12-p3334f-ge-0-longrightarrow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q8：\(g''(\alpha) \ge 0\) 怎么推出 \(g'\) 单调增？（L12 p33–34，\(f'' \ge 0 \Longrightarrow\) 凸 的证明）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q9fx-0-c-x-fx-fc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q9：\(f'(x) &gt; 0\) 时，怎么证存在 \(c &gt; x\) 使 \(f(x) &lt; f(c)\)？
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../practice/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    练习与估计
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_4_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_1_4_3" id="__nav_1_4_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    作业解答存档
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_1_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_4_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    作业解答存档
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_4_3_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_1_4_3_1" id="__nav_1_4_3_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW4
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_1_4_3_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_4_3_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    HW4
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hw4-q2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Q2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hw4-q7/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Q7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hw4-q8/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Q8
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hw4-q11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Q11
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hw4-thomas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Thomas 原题答案
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_4_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_1_4_3_2" id="__nav_1_4_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW5
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_1_4_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_4_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    HW5
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hw5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    全解
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hw5-q2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Q2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hw6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hw7/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hw8/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW8
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hw9/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW9
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hw10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW10
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hw11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW11
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hw12/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW12
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_4_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_1_4_4" id="__nav_1_4_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    讲义对照
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_1_4_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_4_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    讲义对照
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../map-hw4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW4 讲义对照
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../map-hw5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW5 讲义对照
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../map-hw7/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW7 讲义对照
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../map-hw8/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW8 讲义对照
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../map-hw9/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW9 讲义对照
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../map-hw11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HW11 讲义对照
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_4_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_1_4_5" id="__nav_1_4_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    原始 PDF 与课程资料
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_1_4_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_4_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    原始 PDF 与课程资料
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../course-info/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    课程信息与原始 PDF
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../homework-pdfs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    作业原题 PDF
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tutorials/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    习题课资料
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    极限与连续
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    极限与连续
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../limits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    主题概览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    极限的直观与定义
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    极限的直观与定义
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../limits/three-failures/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    极限的直观与三类不存在
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../limits/epsilon-delta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    极限的 ε–δ 定义
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    极限的运算与存在性
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    极限的运算与存在性
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../limits/limit-laws/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    极限运算法则与夹逼定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../limits/one-sided/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    单侧极限
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../limits/important-limit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    重要极限 sinθ/θ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4" id="__nav_2_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    连续性
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    连续性
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../limits/continuity-def/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    连续的定义与间断点
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../limits/continuity-props/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    连续函数的运算与复合
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../limits/ivt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    介值定理 IVT
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../limits/infinity-asymptote/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    无穷极限与渐近线
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../limits/sequence-limit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数列极限与确界定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../limits/qa-limits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    本主题答疑精选
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    导数与微分
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    导数与微分
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../derivative/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    主题概览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    导数与求导法则
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    导数与求导法则
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../derivative/derivative-def/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    导数的定义
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../derivative/derivative-rules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    求导法则
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../derivative/derivative-mvt-ex/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    导数极限与中值定理证明题
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    微分、线性近似与无穷小
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    微分、线性近似与无穷小
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../derivative/linearization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    线性化与微分
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../derivative/bigO-littleo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    大 O 与小 o
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    中值定理
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    中值定理
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../derivative/extremum-fermat/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    极值与 Fermat 定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../derivative/mvt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rolle、Lagrange 与 Cauchy 中值定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    导数的应用
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    导数的应用
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../derivative/monotonicity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    单调性与一阶/二阶判别
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../derivative/convexity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    凸性、凹凸与拐点
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../derivative/curve-sketching/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    函数作图
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../derivative/newton/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Newton 法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../derivative/antiderivative/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    原函数与不定积分
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../derivative/qa-derivative/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    本主题答疑精选
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    积分学基础
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    积分学基础
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    主题概览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    定积分的定义与可积性
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    定积分的定义与可积性
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integration/riemann-sum/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    面积、分割与 Riemann 和
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integration/integrability/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    可积与不可积、Darboux 和
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integration/uniform-continuity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    一致连续与 Heine–Cantor 定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    定积分的性质与微积分基本定理
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    定积分的性质与微积分基本定理
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integration/integral-props/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    定积分的性质与不等式
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integration/ftc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    微积分基本定理 FTC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_4" id="__nav_4_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    积分方法
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    积分方法
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integration/substitution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    换元积分法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integration/by-parts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    分部积分法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_5" id="__nav_4_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    定积分的应用
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    定积分的应用
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integration/area-volume/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    面积与体积
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integration/arc-surface-physics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    弧长、旋转面与物理应用
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integration/qa-integration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    本主题答疑精选
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    超越函数
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    超越函数
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../transcendental/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    主题概览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    反函数与对数指数
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    反函数与对数指数
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../transcendental/inverse-function/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    反函数及其导数
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../transcendental/logarithm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    对数函数 ln
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../transcendental/exponential/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    指数函数与一般幂
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    反三角与双曲
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    反三角与双曲
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../transcendental/inverse-trig/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    反三角函数
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../transcendental/hyperbolic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    双曲函数
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    洛必达、无穷小与泰勒
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    洛必达、无穷小与泰勒
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lhopital-taylor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    主题概览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lhopital-taylor/lhopital/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    洛必达法则与不定式
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lhopital-taylor/orders/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    无穷小与阶（大 O / 小 o）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_4" id="__nav_6_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    泰勒公式
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    泰勒公式
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lhopital-taylor/taylor-peano/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    泰勒公式与 Peano 余项
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lhopital-taylor/taylor-lagrange/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    泰勒公式与 Lagrange 余项
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lhopital-taylor/taylor-applications/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    泰勒的应用：极限与近似
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lhopital-taylor/qa-lhopital-taylor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    本主题答疑精选
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    积分技术
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    积分技术
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integral-tech/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    主题概览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_2" id="__nav_7_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    基础与三角代换
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    基础与三角代换
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integral-tech/basic-formulas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    基本积分公式表与 Wallis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integral-tech/trig-sub/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    三角代换
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_3" id="__nav_7_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    有理函数与部分分式
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    有理函数与部分分式
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integral-tech/partial-fractions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    有理函数与部分分式
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integral-tech/partial-fractions-proof/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    部分分式定理的证明
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_4" id="__nav_7_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    其他技巧
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    其他技巧
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integral-tech/trig-rational/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    三角函数有理化
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integral-tech/second-mvt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第二中值公式与无理函数
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integral-tech/qa-integral-tech/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    本主题答疑精选
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    反常积分
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    反常积分
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../improper/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    主题概览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_8_2" id="__nav_8_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    定义与准则
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    定义与准则
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../improper/improper-def/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    反常积分的定义与 Cauchy 准则
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../improper/unbounded-integrand/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    无界被积函数：瑕积分
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../improper/improper-props/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    反常积分的性质
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../improper/comparison-tests/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    比较判别与 p 积分
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../improper/mct/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    单调收敛定理与应用
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../improper/dirichlet-abel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dirichlet 与 Abel 判别法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_8_6" id="__nav_8_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    无穷级数
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    无穷级数
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../improper/series-basics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    级数的定义与正项级数判别
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../improper/series-tests/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    级数判别法：Leibniz、重排、Dirichlet/Abel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_8_7" id="__nav_8_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fourier 变换与 δ 分布
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Fourier 变换与 δ 分布
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../improper/fourier-transform/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fourier 变换与形式反演
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../improper/delta-distribution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dirac δ 分布与筛选性质
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../improper/qa-improper/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    本主题答疑精选
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    常微分方程
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    常微分方程
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ode/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    主题概览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ode/ode-basics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    基本概念、方向场与 Euler 法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ode/ode-linear-separable/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    一阶线性方程与可分离方程
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ode/ode-applications/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    人口、衰变、冷却与正交轨线
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_9_5" id="__nav_9_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    理论与相图
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_9_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    理论与相图
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ode/ode-theory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    存在唯一性、反例与最速降线
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ode/ode-phase-plane/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    自治方程、稳定性与相平面
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ode/qa-ode/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    本主题答疑精选
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#q1-lim_xto-0cos-2x-4cos-x-3x4-without-lhopital-only-vertsin-xvert-le-vert-xvert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q1. \(\lim_{x\to 0}\,[\cos 2x - 4\cos x + 3]/x^{4}\) without L'Hôpital (only \(\vert\sin x\vert \le \vert x\vert\))
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q2-f-continuous-on-01-differentiable-on-01-f00-f11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q2. f continuous on [0,1], differentiable on (0,1), f(0)=0, f(1)=1
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cheat-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cheat sheet
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q3-if-lim-f-infty-does-f-have-a-limit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q3. If lim f \(= \infty,\) does f have a limit?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Q3. If lim f \(= \infty,\) does f have a limit?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q3-add-on-can-you-write-lim_x0-1x-directly" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        \(Q3\) add-on: can you write lim_{x→0+} 1/x = ∞ directly?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q4-local-extremum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q4. 讲义里怎么证明一个点是 local extremum？可以用二阶导吗？
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Q4. 讲义里怎么证明一个点是 local extremum？可以用二阶导吗？">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#question-8fx-x3mid-x-1mid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        回到 Question 8（\(f(x) = x^{3}\mid x - 1\mid\)）——三条路径各只能管一个点
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q5-fx-0-fx" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q5. \(f'(x) = 0\) 能否直接说 f(x) 是常函数？
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q6-lim" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q6. "由数列极限与连续性"的依据：连续函数与 lim 可交换
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q7-longrightarrow-prop-129" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q7. 导数振荡 \(\Longrightarrow\) 原函数一定振荡吗？（Prop 1.2.9 逆命题失败的原因）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q7-add-on-prop-129" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q7 add-on. Prop 1.2.9 逆命题的反例清单（除"导数变号振荡"外还有哪些）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q7-add-on-2-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q7 add-on 2. 触零型例子 ② 的原函数是多少，怎么知道它（严格）单调
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q7-add-on-3-f" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q7 add-on 3. 零点堆积会不会是"\(f'\) 在无穷多点不连续"造成的（而不是振荡）？
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q8galpha-ge-0-g-l12-p3334f-ge-0-longrightarrow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q8：\(g''(\alpha) \ge 0\) 怎么推出 \(g'\) 单调增？（L12 p33–34，\(f'' \ge 0 \Longrightarrow\) 凸 的证明）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#q9fx-0-c-x-fx-fc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q9：\(f'(x) &gt; 0\) 时，怎么证存在 \(c &gt; x\) 使 \(f(x) &lt; f(c)\)？
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="mat1011-where-the-theorems-come-from-lecture-ppts">MAT1011 — Where the theorems come from (Lecture PPTs)<a class="headerlink" href="#mat1011-where-the-theorems-come-from-lecture-ppts" title="Permanent link"></a></h1>
+<p>Course: MAT1011 (Ch.1 Limits and Differentiation / Ch.2 Derivatives), lecturer <strong>Xing-Bin PAN</strong>.
+Reference text: <strong>Thomas' Calculus</strong> (each section lists corresponding Thomas sections).
+Locations below = <code>Lecture X.pdf</code>, slide number printed on the slide (= PDF page number).</p>
+<hr />
+<h2 id="q1-lim_xto-0cos-2x-4cos-x-3x4-without-lhopital-only-vertsin-xvert-le-vert-xvert">Q1. <span class="arithmatex">\(\lim_{x\to 0}\,[\cos 2x - 4\cos x + 3]/x^{4}\)</span> without L'Hôpital (only <span class="arithmatex">\(\vert\sin x\vert \le \vert x\vert\)</span>)<a class="headerlink" href="#q1-lim_xto-0cos-2x-4cos-x-3x4-without-lhopital-only-vertsin-xvert-le-vert-xvert" title="Permanent link"></a></h2>
+<p>All ingredients are in <strong>Lecture 3 (Limits and continuity)</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>What you need</th>
+<th>Where</th>
+<th>Slide</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="arithmatex">\(-\vert\theta\vert\le\sin\theta\le\vert\theta\vert\)</span> and <span class="arithmatex">\(-\vert\theta\vert\le 1-\cos\theta\le\vert\theta\vert\)</span> (the <span class="arithmatex">\(\vert\sin x\vert\le\vert x\vert\)</span> bound)</td>
+<td>Lecture3</td>
+<td><strong>p27 — Lemma 1.1.5</strong></td>
+</tr>
+<tr>
+<td>Sandwich (Squeeze) Theorem</td>
+<td>Lecture3</td>
+<td><strong>p13 — Theorem 1.1.4</strong> (figure p14; used again p19, p31)</td>
+</tr>
+<tr>
+<td>lim <span class="arithmatex">\(\theta\to 0 \sin\theta/\theta =\)</span> 1, proved by sandwiching with cos <span class="arithmatex">\(\theta\)</span> and 1</td>
+<td>Lecture3</td>
+<td><strong>p48 — Theorem 1.1.7</strong>; proof p50–p53 (area-comparison: <span class="arithmatex">\(\sin\theta &lt; \theta &lt; \tan\theta \Rightarrow \cos\theta &lt; \sin\theta/\theta &lt;\)</span> 1)</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(\lim \theta\to 0 (\cos \theta - 1)/\theta^{2} = -1/2 via \cos \theta = 1 - 2\sin^{2}(\theta/2)\)</span> — the exact 1 <span class="arithmatex">\(-\)</span> cos x ~ <span class="arithmatex">\(x^{2}/2\)</span> step</td>
+<td>Lecture3</td>
+<td><strong>p55 — Exercise 1.1.18</strong></td>
+</tr>
+<tr>
+<td>lim <span class="arithmatex">\(\theta\to 0\)</span> sin <span class="arithmatex">\(\theta =\)</span> 0 / cos <span class="arithmatex">\(\theta =\)</span> 1 (for continuity of cos x)</td>
+<td>Lecture3</td>
+<td>p30 — Exercise 1.1.15, proof <span class="arithmatex">\(p31\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>Note: <strong>L'Hôpital is nowhere in the slides</strong> — search over all 19 lectures returns zero hits, so the <span class="arithmatex">\(\mid \sin x\mid \le \mid x\mid\)</span> sandwich route is the intended one.
+Your factorization <code>cos2x − 4cos x + 3 = 2(1 − cos x)²</code> is pure algebra: it turns the limit into <code>2·[(1−cos x)/x²]² = 2·(1/2)² = 1/2</code>.</p>
+<hr />
+<h2 id="q2-f-continuous-on-01-differentiable-on-01-f00-f11">Q2. f continuous on [0,1], differentiable on (0,1), f(0)=0, f(1)=1<a class="headerlink" href="#q2-f-continuous-on-01-differentiable-on-01-f00-f11" title="Permanent link"></a></h2>
+<p>Everything lives in <strong>Lecture 11 (Ch.2, §2.4 Extreme values, §2.5 The mean value theorem)</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Theorem used</th>
+<th>Where</th>
+<th>Slide</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Extreme Value Theorem (Weierstrass) — needed to get an interior extremum</td>
+<td>Lecture11</td>
+<td><strong>p11 — Theorem 1.2.4</strong></td>
+</tr>
+<tr>
+<td>Fermat's Lemma / First Derivative Theorem for interior local extrema</td>
+<td>Lecture11</td>
+<td><strong>p26 — Theorem 1.2.5</strong> ("also called Fermat theorem")</td>
+</tr>
+<tr>
+<td>Rolle's Theorem</td>
+<td>Lecture11</td>
+<td><strong>p42 — Theorem 1.2.6</strong> (figure p43, remarks p44, proof p46)</td>
+</tr>
+<tr>
+<td>Lagrange Mean Value Theorem</td>
+<td>Lecture11</td>
+<td><strong>p54 — Theorem 1.2.7</strong> (proof from Rolle p55)</td>
+</tr>
+<tr>
+<td>Corollary: <span class="arithmatex">\(f' \equiv\)</span> 0 <span class="arithmatex">\(\Rightarrow\)</span> f constant</td>
+<td>Lecture11</td>
+<td>p56 — Corollary 1.2.8</td>
+</tr>
+<tr>
+<td>IVT (used in the worked examples, e.g. <span class="arithmatex">\(x^{100} =\)</span> x + 1)</td>
+<td>Lecture5</td>
+<td>p26–p27 (figure), proof <span class="arithmatex">\(p36\)</span></td>
+</tr>
+<tr>
+<td>MVT applied downstream (monotonicity, convexity)</td>
+<td>Lecture12</td>
+<td>p5 (Ex 1.2.34), p45–p49</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Gap: Darboux's Theorem (the intermediate value property of derivatives) is NOT in the lecture slides.</strong>
+The only "Darboux" hit in the whole folder is <em>upper/lower Darboux integrals</em> in <strong>Lecture16 p25–p27</strong> — a different concept from calculus integrals (Riemann sums), unrelated to derivatives.
+Also absent: <strong>Cauchy's Mean Value Theorem</strong> (Lecture17 <span class="arithmatex">\(p13\)</span> "Cauchy inequality" is the Cauchy–Schwarz integral inequality, unrelated) and <strong>Taylor's Theorem</strong>.</p>
+<p>Consequence for part (a): since the slides don't give Darboux, the intended in-course route must avoid needing intermediate values of <span class="arithmatex">\(f'.\)</span> Slide-based substitutes:
+- Lecture11 <strong>p59 — Exercise 1.2.33</strong>: if <span class="arithmatex">\(\lim_{x\to a+} f'(x)\)</span> exists then <span class="arithmatex">\(f'_{+}(a)\)</span> equals that limit — this is the "derivative limit" tool allowed in this course.
+- So either show <span class="arithmatex">\(f'\)</span> has the required values by this limit/Fermat argument, or state Darboux explicitly as an outside theorem. If the assignment is graded against the slides, safest is to cite Exercise 1.2.33 instead of Darboux.</p>
+<hr />
+<h2 id="cheat-sheet">Cheat sheet<a class="headerlink" href="#cheat-sheet" title="Permanent link"></a></h2>
+<ul>
+<li><span class="arithmatex">\(Q1\)</span> (trig limit, no L'Hôpital): <strong>Lecture3 p27, p13/p14, p48/p50–53, <span class="arithmatex">\(p55\)</span></strong></li>
+<li>Q2 (a): <strong>Lecture11 <span class="arithmatex">\(p11\)</span> (EVT) <span class="arithmatex">\(+ p26\)</span> (Fermat) <span class="arithmatex">\(+ p54\)</span> (Lagrange MVT)</strong> <span class="arithmatex">\(\to\)</span> plus IVT (Lecture5 p26) as needed</li>
+<li>Q2 (b): <strong>Lecture11 <span class="arithmatex">\(p42\)</span> (Rolle)</strong> with F(x) = (1 <span class="arithmatex">\(-\)</span> x)f(x)</li>
+<li>Not covered anywhere: L'Hôpital, Darboux's theorem, Cauchy MVT, Taylor</li>
+</ul>
+<hr />
+<h2 id="q3-if-lim-f-infty-does-f-have-a-limit">Q3. If lim f <span class="arithmatex">\(= \infty,\)</span> does f have a limit?<a class="headerlink" href="#q3-if-lim-f-infty-does-f-have-a-limit" title="Permanent link"></a></h2>
+<p><strong>Short answer (course convention): NO — the limit does not exist.</strong> "lim f <span class="arithmatex">\(= \infty "\)</span> is a legal <em>notation</em>, but it describes divergence, not the existence of a limit. "The limit exists" in this course always means: there is a <strong>real number</strong> L.</p>
+<table>
+<thead>
+<tr>
+<th>Evidence</th>
+<th>Where</th>
+<th>Slide</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Intuitive case study g(x) = 1/x: values grow arbitrarily large, "do not stay close to any fixed real number L" <span class="arithmatex">\(\Rightarrow\)</span> "<strong>has no limit</strong> <span class="arithmatex">\(as x\to 0"\)</span></td>
+<td>Lecture1</td>
+<td><strong>p36</strong> (§1.1, case (b); figures p34–35)</td>
+</tr>
+<tr>
+<td>Same function made a formal exercise: "<strong>prove the functions have no limit as <span class="arithmatex">\(x\to 0\)</span></strong>", case (b) is exactly g(x)=1/x — proof by contradiction with <span class="arithmatex">\(\varepsilon = 1\)</span> forces <span class="arithmatex">\(\vert g(x)-L\vert &lt; 1,\)</span> contradiction</td>
+<td>Lecture2</td>
+<td><strong><span class="arithmatex">\(p39\)</span> (statement), p43–p45 (proof)</strong></td>
+</tr>
+<tr>
+<td>Separate <em>definition</em> of infinite limits: <span class="arithmatex">\(\lim_{x\to c} f(x) = \infty\)</span> if <span class="arithmatex">\(\forall B &gt; 0 \exists \delta &gt; 0\)</span> s.t. <span class="arithmatex">\(0 &lt; \vert x-c\vert &lt; \delta \Rightarrow f(x)&gt;B\)</span>; likewise <span class="arithmatex">\(- \infty,\)</span> one-sided, and <span class="arithmatex">\(\lim_{x\to \infty} f = \infty\)</span></td>
+<td>Lecture6</td>
+<td><strong>p6–p8</strong> (§1.6, Thomas §2.6)</td>
+</tr>
+<tr>
+<td>Definition of <span class="arithmatex">\(\lim_{x\to \infty} f(x) = L\)</span> only for a real <span class="arithmatex">\(L\)</span> (<span class="arithmatex">\(\varepsilon\)</span>-<span class="arithmatex">\(M\)</span> language); Limit Laws carry over</td>
+<td>Lecture6</td>
+<td>p3–p5</td>
+</tr>
+<tr>
+<td>Sequences: "the sequence <strong>diverges to infinity</strong>" and we <em>write</em> lim <span class="arithmatex">\(a_{n} = \infty;\)</span> convergence requires a real L, otherwise "diverges"</td>
+<td>Lecture7</td>
+<td>p3 (Def 1.1.12), p13–p14</td>
+</tr>
+<tr>
+<td>Decisive analogue on derivatives: for <span class="arithmatex">\(f(x) = \vert x\vert, f'_{+}(0) = \infty\)</span> and <span class="arithmatex">\(f'_{-}(0) = -\infty,\)</span> conclusion "<strong>So <span class="arithmatex">\(f'(0)\)</span> does not exist</strong>"</td>
+<td>Lecture8</td>
+<td><strong>p24</strong> (Ex 1.2.3(b))</td>
+</tr>
+</tbody>
+</table>
+<p>So the course's taxonomy is:</p>
+<ul>
+<li><code>lim f = L</code> with L <span class="arithmatex">\(\in \mathbb{R} \to\)</span> <strong>limit exists</strong> (converges)</li>
+<li><code>lim f = ∞</code> or <code>−∞</code> <span class="arithmatex">\(\to\)</span> <strong>limit does not exist</strong>, f diverges / is unbounded (notation allowed: Lecture6 p6–p8, Lecture7 p13)</li>
+<li>oscillation (e.g. sin(1/x)) <span class="arithmatex">\(\to\)</span> limit does not exist</li>
+<li>one-sided limits differ (e.g. U(x)) <span class="arithmatex">\(\to\)</span> limit does not exist</li>
+</ul>
+<p>Exam-safe phrasing: "lim f <span class="arithmatex">\(= \infty\)</span> <strong>does not mean the limit exists</strong>; it means f diverges to <span class="arithmatex">\(+\infty .\)</span> The limit fails to exist because there is no real number L that f approaches."</p>
+<h3 id="q3-add-on-can-you-write-lim_x0-1x-directly"><span class="arithmatex">\(Q3\)</span> add-on: can you write <code>lim_{x→0+} 1/x = ∞</code> directly?<a class="headerlink" href="#q3-add-on-can-you-write-lim_x0-1x-directly" title="Permanent link"></a></h3>
+<p><strong>Yes</strong> — this exact one-sided infinite limit is covered by the slides:</p>
+<ul>
+<li>Definition of one-sided infinite limits is given explicitly: Lecture6 <strong>p8</strong> ("Similarly we define one-sided infinite limits <span class="arithmatex">\(\lim_{x\to c+}\)</span> f(x) <span class="arithmatex">\(= \infty,\)</span> and <span class="arithmatex">\(\lim_{x\to \infty}\)</span> f(x) <span class="arithmatex">\(= \infty,\)</span> etc."), built on the definition on <strong>p6–p7</strong> <span class="arithmatex">\((\forall B &gt; 0 \exists \delta &gt; 0 ...)\)</span>.</li>
+<li>A nearly identical worked example: Lecture6 <strong>p9–p10</strong>, Example 1.1.30(a) "Show that <span class="arithmatex">\(\lim_{x\to 0+} 1/\sqrt{x} = \infty\)</span>", proved by: for any <span class="arithmatex">\(N&gt;0\)</span> take <span class="arithmatex">\(\delta = 1/N^{3}\)</span>; if <span class="arithmatex">\(0&lt;x&lt;\delta\)</span> then <span class="arithmatex">\(1/\sqrt[3]{x} &gt; N\)</span>.</li>
+<li>So for 1/x the same one line works: given <span class="arithmatex">\(B&gt;0\)</span> take <span class="arithmatex">\(\delta = 1/B\)</span>; if <span class="arithmatex">\(0 &lt; x &lt; \delta\)</span> then <span class="arithmatex">\(1/x &gt; B\)</span>. Hence <span class="arithmatex">\(\lim_{x\to 0+} 1/x = \infty\)</span>.</li>
+</ul>
+<p>Two caveats:
+1. Writing "= <span class="arithmatex">\(\infty "\)</span> is asserting divergence, <strong>not</strong> that the limit exists (see <span class="arithmatex">\(Q3\)</span> main answer; cf. Lecture8 p24).
+2. The <strong>two-sided</strong> <span class="arithmatex">\(\lim_{x\to 0}\)</span> 1/x still does <strong>not</strong> exist — Lecture2 <strong>p39</strong> (Example 1.1.5(b) "prove the functions have no limit as x<span class="arithmatex">\(\to\)</span>0") and its proof <strong>p43–p45</strong>.</p>
+<hr />
+<h2 id="q4-local-extremum">Q4. 讲义里怎么证明一个点是 local extremum？可以用二阶导吗？<a class="headerlink" href="#q4-local-extremum" title="Permanent link"></a></h2>
+<p><strong>可以，讲义里有一整套，共四条路径（按"该用哪条"排序）：</strong></p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>工具</th>
+<th>位置</th>
+<th>用法 / 限制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>定义</strong>（局部极值定义）</td>
+<td>L11 <strong>p16</strong></td>
+<td>找开区间 I 使 <span class="arithmatex">\(f(x) \le f(c)\)</span>（或 <span class="arithmatex">\(\ge\)</span>）对 <span class="arithmatex">\(\forall x \in D\cap I\)</span> 成立。最根本，但最难写；用在二阶导与一阶符号都不好使的场合</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>一阶导数判定</strong> Prop 1.2.9</td>
+<td>L12 <strong>p7–p8</strong>（图 p15）</td>
+<td><span class="arithmatex">\(f'\)</span> 由 <span class="arithmatex">\(-\)</span> 变 <span class="arithmatex">\(+ \Rightarrow\)</span> 局部最小；由 + 变 <span class="arithmatex">\(- \Rightarrow\)</span> 局部最大；<strong>不变号 <span class="arithmatex">\(\Rightarrow\)</span> 没有极值</strong>。只要求 c 附近（c 点本身可除外）可导，所以<strong>拐角点也能用</strong>；还能直接判"非极值"</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>二阶导数判定</strong> Thm 1.2.10</td>
+<td>L12 <strong>p9–p10</strong></td>
+<td>需 <span class="arithmatex">\(f''\)</span> 在含 c 的<strong>开区间上连续</strong>且 <strong><span class="arithmatex">\(f'(c) = 0\)</span></strong>：<span class="arithmatex">\(f''(c)&lt;0 \Rightarrow\)</span> 局部最大；<span class="arithmatex">\(f''(c)&gt;0 \Rightarrow\)</span> 局部最小；<strong><span class="arithmatex">\(f''(c) = 0 \Rightarrow\)</span> 判定失效</strong>，退回 #1 或 #2</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>必要条件的定位工具</strong></td>
+<td>L11 p26（费马 Thm 1.2.5）+ p31（critical point 定义）</td>
+<td>内点极值必是临界点（<span class="arithmatex">\(f' = 0\)</span> 或 <span class="arithmatex">\(f'\)</span> 不存在）；但临界点未必是极值点（例 <span class="arithmatex">\(f = x^{3}\)</span> 在 0，L11 p32）</td>
+</tr>
+</tbody>
+</table>
+<p><strong>关键限制（考试最容易踩的坑）：</strong></p>
+<ul>
+<li><strong>二阶导判定只处理 <span class="arithmatex">\(f'(c) = 0\)</span> 的驻点</strong>。若 c 处 <span class="arithmatex">\(f'\)</span> 不存在（角点、尖点、垂直切线），Thm 1.2.10 <strong>完全不适用</strong>，只能用一阶符号或定义。</li>
+<li><strong><span class="arithmatex">\(f''(c) = 0\)</span> 时判定失败</strong>（原文："the test fails. The function f may have a local maximum, a local minimum, or neither."）。典型：<span class="arithmatex">\(x^{3}\)</span>（非极值）、<span class="arithmatex">\(x^{4}\)</span>（极小）、<span class="arithmatex">\(- x^{4}\)</span>（极大）在 0。</li>
+<li>三个反例对照（L11 p32–34）：<span class="arithmatex">\(f = x^{3}\)</span> 在 0 是驻点但非极值；<span class="arithmatex">\(f = \mid x\mid\)</span> 在 0 有极小但 <span class="arithmatex">\(f'\)</span> 不存在；边界点极值不受费马定理约束。</li>
+<li>讲义也示范了<strong>绕过 Thm 1.2.10</strong> 的做法：L13 <strong>p27–p28</strong>（Jordan 不等式 <span class="arithmatex">\(\sin x &gt; 2x/\pi\)</span>）先用 <span class="arithmatex">\(f'' &lt; 0\)</span> 推出 <span class="arithmatex">\(f'\)</span> 严格递减，再用 <span class="arithmatex">\(f'\)</span> 的符号 —— 本质是走一阶路径。</li>
+</ul>
+<p><strong>例题示范（照抄格式即可）：</strong> L13 <strong>p17</strong> 的曲线作图例（<span class="arithmatex">\(f(x) = (x+1)^{2}/(1+x^{2})\)</span>）就是标准写法："The critical points: x <span class="arithmatex">\(= \pm 1.\)</span> <strong><span class="arithmatex">\(f''(-1) = 1 &gt; 0\)</span></strong>, x <span class="arithmatex">\(= -1\)</span> is a local minimal point. <strong><span class="arithmatex">\(f''(1) = -1 &lt; 0\)</span></strong>, x = 1 is a local maximum point."</p>
+<h3 id="question-8fx-x3mid-x-1mid">回到 Question 8（<span class="arithmatex">\(f(x) = x^{3}\mid x - 1\mid\)</span>）——三条路径各只能管一个点<a class="headerlink" href="#question-8fx-x3mid-x-1mid" title="Permanent link"></a></h3>
+<table>
+<thead>
+<tr>
+<th>点</th>
+<th>能用二阶导吗</th>
+<th>正确做法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="arithmatex">\(x = 3/4\)</span></td>
+<td><strong>能</strong>。<span class="arithmatex">\(x &lt; 1\)</span> 时 <span class="arithmatex">\(f = x^{3} - x^{4}\)</span>，<span class="arithmatex">\(f'' = 6x - 12x^{2}\)</span>，<span class="arithmatex">\(f'(3/4) = 0\)</span> 且 <span class="arithmatex">\(f''(3/4) = 9/2 - 27/4 =\)</span> <strong><span class="arithmatex">\(- 9/4 &lt; 0\)</span></strong> <span class="arithmatex">\(\Rightarrow\)</span> 局部最大（值 27/256）</td>
+<td>Thm 1.2.10（L12 p9）</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(x = 1\)</span></td>
+<td><strong>不能</strong>。f 在 1 处不可导，Thm 1.2.10 的前提 <span class="arithmatex">\(f'(c) = 0\)</span> 不满足</td>
+<td>定义（L11 p16）或一阶符号（L12 p7）：左侧 <span class="arithmatex">\(f'&lt;0\)</span>，右侧 <span class="arithmatex">\(f'&gt;0 \Rightarrow\)</span> 局部最小</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(x = 0\)</span></td>
+<td><strong>用不了</strong>。<span class="arithmatex">\(f'(0) = 0\)</span> 但 <span class="arithmatex">\(f''(0) = 0\)</span>，<strong>判定失效</strong></td>
+<td>一阶符号：<span class="arithmatex">\(f' = x^{2}(3 - 4x)\)</span> 不变号 <span class="arithmatex">\(\Rightarrow\)</span> <strong>不是极值点</strong>（Prop 1.2.9&copy;）</td>
+</tr>
+</tbody>
+</table>
+<p>所以标准答案的写法就是：<strong>先用费马/定义筛出临界点 {0, &frac34;, 1}，能求二阶导的驻点用 Thm 1.2.10，不能用的一律退回一阶导数符号表。</strong></p>
+<hr />
+<h2 id="q5-fx-0-fx">Q5. <span class="arithmatex">\(f'(x) = 0\)</span> 能否直接说 f(x) 是常函数？<a class="headerlink" href="#q5-fx-0-fx" title="Permanent link"></a></h2>
+<p><strong>可以，讲义里就是一条推论：Corollary 1.2.8（L11 p56）。</strong></p>
+<blockquote>
+<p>If <span class="arithmatex">\(f'(x) =\)</span> 0 at each point x of an open interval (a, b), then f(x) = C for all x <span class="arithmatex">\(\in\)</span> (a, b), where C is a constant.</p>
+</blockquote>
+<p>证明（L11 p56，用 MVT）：反设不然，则存在 <span class="arithmatex">\(a &lt; a_{1} &lt; b_{1} &lt; b\)</span> 使 <span class="arithmatex">\(f(a_{1}) \ne f(b_{1})\)</span>；对 <span class="arithmatex">\([a_{1}, b_{1}]\)</span> 用 MVT 得 <span class="arithmatex">\(c \in (a_{1}, b_{1})\)</span> 使 <span class="arithmatex">\(f'(c) = (f(b_{1}) - f(a_{1}))/(b_{1} - a_{1}) \ne 0\)</span>，矛盾。∎</p>
+<p>所以答题时直接写"由 Cor 1.2.8 得 f 为常函数"即可，<strong>不必额外声明 f 连续</strong>——在开区间上可导蕴含连续（Thm 1.2.2，L8 p19），MVT 所需的连续性自动成立。</p>
+<p><strong>但三个前提不能漏：</strong></p>
+<table>
+<thead>
+<tr>
+<th>前提</th>
+<th>说明</th>
+<th>反例 / 依据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. 定义域必须是<strong>一个区间</strong>（连通）</td>
+<td>在区间上 <span class="arithmatex">\(f'\equiv 0 \Rightarrow\)</span> 该区间上 f 为常数；若定义域是若干不相交区间的并，则<strong>每一段各自为常数，各段常数可以不同</strong></td>
+<td>L14 <strong>p7</strong> 明写："If the domain of f is not connected, then the constant C may be different in each component of the domain."，例：<span class="arithmatex">\(f(x) = x\)</span> 在 <span class="arithmatex">\(D = (-2, -1)\cup (1, 2)\)</span> 上。经典反例：f(x)=0 (x&lt;0)、f(x)=1 (x&gt;0)，在 <span class="arithmatex">\(\mathbb{R}\setminus \{0\}\)</span> 上 <span class="arithmatex">\(f'\equiv 0\)</span> 却非常数 —— Cor 1.2.8 特意写成"开区间"就是为了避开它</td>
+</tr>
+<tr>
+<td>2. 必须是<strong>每一点</strong>都 <span class="arithmatex">\(f' = 0\)</span></td>
+<td>只在个别点 <span class="arithmatex">\(f' = 0\)</span> 推不出常函数</td>
+<td><span class="arithmatex">\(f(x) = x^{3}\)</span>：<span class="arithmatex">\(f'(0) = 0\)</span> 但非常函数（L11 p32）</td>
+</tr>
+<tr>
+<td>3. 结论<strong>只在该区间内</strong></td>
+<td>原文是 <span class="arithmatex">\("f(x) = C for all x \in (a, b)"\)</span>，不能越过区间端点外推</td>
+<td>若还想包含端点，需用 f 在端点连续把 C 传过去</td>
+</tr>
+</tbody>
+</table>
+<p><strong>本课程的相关条目：</strong></p>
+<ul>
+<li><strong>Thm 1.2.14（L14 p6）</strong>：若 F 是 f 在区间 I 上的一个原函数，则 f 在 I 上的一般原函数为 <span class="arithmatex">\(F(x) + C\)</span>。其内核正是 Cor 1.2.8：若 G 也是原函数，则 <span class="arithmatex">\((G - F)' = 0 \Rightarrow G - F\)</span> 为常数。</li>
+<li><strong>L14 p7 的 remark</strong>：定义域不连通时，C 在每个连通分支上可以不同（Exercise 1.2.53 求 <span class="arithmatex">\(\int \mid \sin x\mid dx\)</span> 就是这个现象的具体演示：<span class="arithmatex">\(Cn = C + 4n\)</span>）。</li>
+</ul>
+<p><strong>注意 Cor 1.2.8 的方向</strong>：它是 <code>f′ ≡ 0 ⇒ f 为常数</code>。反过来"f 为常数 <span class="arithmatex">\(\Rightarrow f' \equiv 0"\)</span>当然也对，但那是平凡的逐点求导，不需要引这条推论。</p>
+<hr />
+<h2 id="q6-lim">Q6. "由数列极限与连续性"的依据：连续函数与 lim 可交换<a class="headerlink" href="#q6-lim" title="Permanent link"></a></h2>
+<p>写下 <span class="arithmatex">\(f(c) = f(\lim_{n\to \infty} x_{n}) = \lim_{n\to \infty} f(x_{n})\)</span> 时，合法依据是讲义里的两条：</p>
+<table>
+<thead>
+<tr>
+<th>用途</th>
+<th>条目</th>
+<th>位置</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>连续 + 数列 <span class="arithmatex">\(\to\)</span> 可以交换 lim</strong></td>
+<td><strong>Exercise 1.1.44</strong>："If <span class="arithmatex">\(a_{n} \to\)</span> L and if f is a function that is continuous at L and defined at all <span class="arithmatex">\(a_{n},\)</span> then <span class="arithmatex">\(f(a_{n}) \to\)</span> f(L)."</td>
+<td><strong>L7 p23</strong>（证明 p24）</td>
+</tr>
+<tr>
+<td><strong>函数极限存在 <span class="arithmatex">\(\Longleftrightarrow\)</span> 沿任意数列的极限存在</strong>（用于把差商沿 <span class="arithmatex">\(x_{n} / \xi_{n}\)</span> 代入）</td>
+<td><strong>Proposition 1.1.13</strong>：<span class="arithmatex">\("\lim_{x\to x_{0}}\)</span> f(x) exists <strong>iff</strong> for any sequence <span class="arithmatex">\(\{a_{n}\} \subset I\setminus \{x_{0}\}\)</span> with <span class="arithmatex">\(a_{n} \to x_{0}\)</span> the limit <span class="arithmatex">\(\lim_{n} f(a_{n})\)</span> exists."</td>
+<td><strong>L7 p25</strong>（Step 1 证明 p26–p27）</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Ex 1.1.44 的两行证明（L7 p24，纯 <span class="arithmatex">\(\varepsilon-\delta\)</span>，可直接照抄）</strong>：任给 <span class="arithmatex">\(\varepsilon &gt; 0\)</span>，f 在 L 连续给出 <span class="arithmatex">\(\delta &gt; 0\)</span> 使 <span class="arithmatex">\(\vert x-L\vert &lt; \delta \Rightarrow \vert f(x)-f(L)\vert &lt; \varepsilon\)</span>；<span class="arithmatex">\(a_{n}\to L\)</span> 给出 <span class="arithmatex">\(N\)</span> 使 <span class="arithmatex">\(n&gt;N\)</span> 时 <span class="arithmatex">\(\mid a_{n} - L\mid &lt; \delta\)</span>，于是 <span class="arithmatex">\(\mid f(a_{n}) - f(L)\mid &lt; \varepsilon\)</span>。</p>
+<p><strong>Prop 1.1.13 的关键一步（L7 p27）</strong>：若 <span class="arithmatex">\(A = \lim_{x\to x_{0}} f(x)\)</span>，任给 <span class="arithmatex">\(\varepsilon &gt; 0\)</span> 取相应的 <span class="arithmatex">\(\delta\)</span>；<span class="arithmatex">\(a_{n}\to x_{0}\)</span> 给出 N 使 <span class="arithmatex">\(n &gt; N\)</span> 时 <span class="arithmatex">\(0 &lt; \mid a_{n} - x_{0}\mid &lt; \delta\)</span>，故 <span class="arithmatex">\(\mid f(a_{n}) - A\mid &lt; \varepsilon\)</span>，即 <span class="arithmatex">\(\lim f(a_{n}) = A\)</span>。</p>
+<p><strong>讲义自己的用法</strong>：EVT 的证明（L11 <strong>p15</strong>）原文就是 "<strong>By the continuity of f</strong> we have <span class="arithmatex">\(f(x_{0}) = \lim_{x\to x_{0}}\)</span> f(x) = <strong><span class="arithmatex">\(\lim_{j\to \infty} f(x_{n_j})\)</span></strong> = M" —— 和题目里 <span class="arithmatex">\(f(c) = \lim f(x_{n})\)</span> 是同一个动作。</p>
+<p><strong>不用引任何定理的自足写法</strong>（考试保险版）：f 在 c 可导 <span class="arithmatex">\(\Longrightarrow\)</span> 连续（Thm 1.2.2，L8 p19），于是 <span class="arithmatex">\(\forall \varepsilon &gt; 0 \exists \delta &gt; 0\)</span>：<span class="arithmatex">\(\vert x-c\vert &lt; \delta \Rightarrow \vert f(x)-f(c)\vert &lt; \varepsilon\)</span>；<span class="arithmatex">\(x_{n}\to c\)</span> 给出 <span class="arithmatex">\(N\)</span>，<span class="arithmatex">\(n&gt;N\)</span> 时 <span class="arithmatex">\(\mid x_{n} - c\mid &lt; \delta\)</span>，故 <span class="arithmatex">\(\mid 0 - f(c)\mid = \mid f(x_{n}) - f(c)\mid &lt; \varepsilon\)</span>。<span class="arithmatex">\(\varepsilon\)</span> 任意 <span class="arithmatex">\(\Rightarrow f(c) = 0\)</span>。</p>
+<hr />
+<h2 id="q7-longrightarrow-prop-129">Q7. 导数振荡 <span class="arithmatex">\(\Longrightarrow\)</span> 原函数一定振荡吗？（Prop 1.2.9 逆命题失败的原因）<a class="headerlink" href="#q7-longrightarrow-prop-129" title="Permanent link"></a></h2>
+<p><strong>判据不是"振荡"，而是"是否变号"。</strong></p>
+<table>
+<thead>
+<tr>
+<th><span class="arithmatex">\(f'\)</span> 的表现</th>
+<th>原函数</th>
+<th>依据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>变号振荡</strong>（在正负之间来回）</td>
+<td><strong>一定不单调</strong>，无穷次升降（即"振荡"）</td>
+<td><strong>Exercise 1.2.34（L12 p5）</strong>：<span class="arithmatex">\(f' &gt; 0\)</span> 每点成立 <span class="arithmatex">\(\Rightarrow f\)</span> 严格递增；逆否即"f 单调 <span class="arithmatex">\(\Rightarrow f'\)</span> 不可能取到相反符号"。所以 <span class="arithmatex">\(f'\)</span> 一旦取负值，f 就在下降</td>
+</tr>
+<tr>
+<td><strong>无极限/振荡但不越零</strong>（如 <span class="arithmatex">\(2 + \sin(1/x) \ge 1\)</span>）</td>
+<td><strong>不必振荡</strong>，可以严格单调</td>
+<td>反例见下</td>
+</tr>
+</tbody>
+</table>
+<p><strong>反例一（变号振荡 <span class="arithmatex">\(\to\)</span> 原函数确实振荡）</strong>：Example 1.2.36（L12 p12），讲义自己写明 "<strong>f is not monotone in either side of 0</strong>"。<span class="arithmatex">\(f' = -\cos(1/x) + 2x(2+\sin(1/x))\)</span> 在 0 附近无限次穿零，所以 f 上下起伏无穷次。</p>
+<p><strong>反例二（导数振荡、函数却严格单调）</strong>：
+- 最简洁：<strong><span class="arithmatex">\(f'(x) = 2 + \sin(1/x) \ge 1\)</span></strong>，在 <span class="arithmatex">\(x\to 0\)</span> 时<strong>无极限</strong>（无限振荡），但恒正 <span class="arithmatex">\(\Longrightarrow\)</span> 对应的 f 严格递增。可由 <span class="arithmatex">\(f(x) = 2x + \int_{0}^{x} \sin(1/t)dt\)</span> 具体给出（FTC 见 L18）。
+- 初等显式版：<span class="arithmatex">\(f(x) = x(2 + \sin \ln\mid x\mid)\)</span>，<span class="arithmatex">\(f(0) = 0\)</span>。则
+  <span class="arithmatex">\(f'(x) = 2 + \sin \ln\mid x\mid + \cos \ln\mid x\mid \in [2 - \sqrt{2}, 2+\sqrt{2}] \subset (0, \infty)\)</span>，
+  恒正却在 0 附近无限振荡；f 在 <span class="arithmatex">\((-\delta, \delta)\)</span> 上严格递增。（代价：<span class="arithmatex">\(f'(0)\)</span> 不存在，因为 <span class="arithmatex">\((f(x) - f(0))/x = 2 + \sin \ln\mid x\mid\)</span> 无极限。）</p>
+<p><strong>等价说法</strong>：原函数振荡（非单调）<span class="arithmatex">\(\Longleftrightarrow f'\)</span> 必须变号。所以"导数振荡会不会传染给原函数"的答案是——<strong>只有当振荡越过零线时才传染</strong>。</p>
+<p><strong>与 1.2.9 的关系</strong>：Ex 1.2.36 之所以能当逆命题的反例，不是因为它<span class="arithmatex">\("f'\)</span> 不变号"（它变得太频繁），而是因为<strong>不存在"左邻域全负、右邻域全正"的稳定模式</strong>——这正是变号振荡的极端形态。这也是为什么<span class="arithmatex">\("f'\)</span> 在 c 连续"救不了（见上文）：逐点连续挡不住邻域内振荡。</p>
+<hr />
+<h2 id="q7-add-on-prop-129">Q7 add-on. Prop 1.2.9 逆命题的反例清单（除"导数变号振荡"外还有哪些）<a class="headerlink" href="#q7-add-on-prop-129" title="Permanent link"></a></h2>
+<p>先把"逆命题"拆成两个版本：</p>
+<ul>
+<li><strong>(A) 单调性版</strong>（正是 L12 <strong>p11</strong> 的那个 Question）：f 在 c 严格极小 <span class="arithmatex">\(\Longrightarrow \exists \delta\)</span> 使 f 在 <span class="arithmatex">\((c - \delta, c)\)</span> 递减、<span class="arithmatex">\((c, c+\delta)\)</span> 递增？</li>
+<li><strong>(B) 符号版</strong>：f 在 c 严格极小 <span class="arithmatex">\(\Longrightarrow f'\)</span> 在 c 左侧为负、右侧为正？</li>
+</ul>
+<p><strong>结构性结论（先把范围锁死）</strong>：若 c 是内点、f 在 c 连续、<span class="arithmatex">\(f'\)</span> 在 c 的去心邻域内存在且<strong>处处不为 0</strong>，则 (A)(B) 同时成立。</p>
+<blockquote>
+<p>证明：在左侧若 <span class="arithmatex">\(f'\)</span> 取到正、负两种值，由<strong>达布定理</strong>（导函数的介值性）必取到 0，矛盾 <span class="arithmatex">\(\Longrightarrow f'\)</span> 在左侧<strong>恒号</strong>；若恒正，由 <strong>Exercise 1.2.34（L12 p5）</strong> f 在左侧严格递增，得 <span class="arithmatex">\(f(x) &lt; f(c)\)</span>，与"极小"矛盾 <span class="arithmatex">\(\Longrightarrow\)</span> 只能恒负。右侧同理。∎</p>
+<p>（达布定理讲义未覆盖，见前文"未覆盖清单"；L16 的 Darboux 是上下和，概念不同。）</p>
+</blockquote>
+<p><strong>推论</strong>：反例只能来自下面四种"前提失效"之一 ——</p>
+<ol>
+<li><strong><span class="arithmatex">\(f'\)</span> 在 c 附近有零点、且这些零点堆积于 c</strong>（否则 <span class="arithmatex">\(f'\)</span> 恒号，结论直接成立）；</li>
+<li><strong><span class="arithmatex">\(f'\)</span> 在 c 的去心邻域内不存在</strong>；</li>
+<li><strong>c 不是内点</strong>（端点）；</li>
+<li><strong>f 在 c 处不连续</strong>。</li>
+</ol>
+<p><strong>清单</strong>：</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>机制</th>
+<th>显式例子</th>
+<th>c 处严格极小</th>
+<th>两侧单调</th>
+<th><span class="arithmatex">\(f'\)</span> 两侧符号</th>
+<th>失效的前提</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>①</td>
+<td>零点<strong>穿越</strong>零线（变号振荡）</td>
+<td>Ex 1.2.36：<span class="arithmatex">\(f = x^{2}(2+\sin(1/x))\)</span>（L12 p12）</td>
+<td>✓</td>
+<td>✗ 两侧都不单调</td>
+<td>无穷次 <span class="arithmatex">\(\pm\)</span></td>
+<td>(A)(B) 全失败</td>
+</tr>
+<tr>
+<td>②</td>
+<td>零点<strong>触碰</strong>零线（不变号振荡）</td>
+<td><span class="arithmatex">\(f' = \operatorname{sgn}(x)\cdot x^{2}\sin^{2}(1/x)\)</span>，<span class="arithmatex">\(f(x) = \int_{0}^{x} f'\)</span>（<span class="arithmatex">\(C^{1}\)</span>，原函数见 add-on 2）</td>
+<td>✓ 严格</td>
+<td>✓ 两侧<strong>严格</strong>单调</td>
+<td>左 <span class="arithmatex">\(\le 0\)</span>、右 <span class="arithmatex">\(\ge 0\)</span>，但无穷次 = 0</td>
+<td>仅 (B) 失败</td>
+</tr>
+<tr>
+<td>③</td>
+<td>单侧恒 0（② 的极限情形）</td>
+<td><span class="arithmatex">\(f(x) = 0 (x \le 0)\)</span>，<span class="arithmatex">\(f(x) = x^{2} (x &gt; 0)\)</span></td>
+<td>✓ 但<strong>非严格</strong>（左侧 <span class="arithmatex">\(f \equiv f(0)\)</span>）</td>
+<td>左常值、右严格增</td>
+<td>左 <span class="arithmatex">\(\equiv 0\)</span>、右 &gt; 0</td>
+<td>主要是 1.2.9 措辞缝隙</td>
+</tr>
+<tr>
+<td>④</td>
+<td>非内点（端点）</td>
+<td><span class="arithmatex">\(f(x) = x, D = [0, 1]\)</span>（L11 <strong>p34</strong> 讲义原例）</td>
+<td>✓ 于 <span class="arithmatex">\(x = 0\)</span></td>
+<td>—</td>
+<td><span class="arithmatex">\(f'_{+}(0) = 1 &gt; 0\)</span></td>
+<td>前提 3</td>
+</tr>
+<tr>
+<td>⑤</td>
+<td>f 在 c 不连续</td>
+<td><span class="arithmatex">\(f(x) = x (x \ne 0)\)</span>，<span class="arithmatex">\(f(0) = -5\)</span></td>
+<td>✓</td>
+<td>✓</td>
+<td>两侧都 <span class="arithmatex">\(\equiv 1 &gt; 0\)</span></td>
+<td>前提 4（否则 1.2.9&copy; 会误判"无极值"）</td>
+</tr>
+<tr>
+<td>⑥</td>
+<td><span class="arithmatex">\(f'\)</span> 在去心邻域不存在</td>
+<td><span class="arithmatex">\(f(x) = x^{2} (x \in \mathbb{Q})\)</span>，<span class="arithmatex">\(x^{4} (x \notin \mathbb{Q})\)</span></td>
+<td>✓</td>
+<td>—</td>
+<td>未定义</td>
+<td>前提 2</td>
+</tr>
+</tbody>
+</table>
+<p><strong>② 的自检</strong>：<span class="arithmatex">\(f'(x) = \operatorname{sgn}(x)\cdot x^{2}\sin^{2}(1/x)\)</span> 连续（值为 0 于 <span class="arithmatex">\(x = 0\)</span>）<span class="arithmatex">\(\Longrightarrow f\)</span> 是 <span class="arithmatex">\(C^{1}\)</span>；对 <span class="arithmatex">\(x \ne 0\)</span> 有 <span class="arithmatex">\(f(x) &gt; 0\)</span>（被积函数非负且除可数点外为正），故 <span class="arithmatex">\(f(0) = 0\)</span> 是<strong>严格</strong>极小。<strong>注意</strong>：f 本身在 0 的两侧是<strong>严格</strong>单调的（证明见 add-on 2）——"弱"只体现在 <strong><span class="arithmatex">\(f'\)</span> 的符号</strong>上：<span class="arithmatex">\(f'\)</span> 在 <span class="arithmatex">\(x = \pm 1/(k\pi)\)</span> 处取 0、零点堆积于 0，所以任何左邻域上<span class="arithmatex">\("f' &lt; 0"\)</span>都不成立，(a) 的字面前提落空。也就是说 ② 只破坏 <strong>(B) 符号版</strong>，不破坏 (A) 单调性版。</p>
+<p><strong>回答"这种情况之外还有反例吗"</strong>：</p>
+<ul>
+<li>对 <strong>(A) 单调性版</strong>：<strong>基本没有本质不同的反例</strong>。不"最终单调"就意味着 f 在 c 附近无穷次上下（振荡），所以 ① 是唯一机制；唯一的变体是"振荡到连 <span class="arithmatex">\(f'\)</span> 都不存在"的锯齿函数（f 由高 <span class="arithmatex">\(1/n^{2}\)</span> 的三角尖峰拼成，峰点不可导，但振荡机制照旧）。</li>
+<li>对 <strong>(B) 符号版</strong>：<strong>有，而且正是 Q7 分的两类</strong>——</li>
+<li><strong>变号振荡（①）</strong>：同时毁掉单调性，是"严重"反例；</li>
+<li><strong>不变号振荡 / 触零（②③）</strong>：f 依旧单调，只是让<span class="arithmatex">\("f'\)</span> 严格为负"落空。这是最温和的一类反例，也提醒 1.2.9 的措辞要小心：③ 里"左 0、右正"既不属于 (a) 的"由负变正"，也不属于 &copy; 的"两侧同号"，正好掉进裂缝。</li>
+<li><strong>④⑤⑥</strong> 与振荡无关，属于<strong>其他前提失效</strong>：端点、不连续、去心邻域不可导。</li>
+</ul>
+<p><strong>若把"严格"放宽</strong>：把 1.2.9(a) 的<span class="arithmatex">\("f'\)</span> 由负变正"理解为允许零点，则 ②③ 不再算反例，只剩 <strong>①（真·变号振荡）</strong> 这一类——这也正是正文说的"逆命题失败的真实机制是 <span class="arithmatex">\(f'\)</span> 的零点/变号振荡"。</p>
+<hr />
+<h2 id="q7-add-on-2-2">Q7 add-on 2. 触零型例子 ② 的原函数是多少，怎么知道它（严格）单调<a class="headerlink" href="#q7-add-on-2-2" title="Permanent link"></a></h2>
+<p><strong>原函数</strong>：取 <span class="arithmatex">\(f'(x) = \operatorname{sgn}(x)\cdot x^{2}\cdot \sin^{2}(1/x)\)</span>（<span class="arithmatex">\(x \ne 0\)</span>），<span class="arithmatex">\(f'(0) = 0\)</span>。<span class="arithmatex">\(f'\)</span> 连续，直接取变上限积分即可：</p>
+<div class="arithmatex">\[\boxed{\,f(x)=\int_0^x \operatorname{sgn}(t)\,t^2\sin^2\frac1t\,dt\;=\;G(\vert x \vert),\qquad G(s)=\int_0^s t^2\sin^2\frac1t\,dt\ \ (s\ge 0)\,}\]</div>
+<ul>
+<li>f 是<strong>偶函数</strong>，<span class="arithmatex">\(f(x) \ge 0\)</span> 且 <span class="arithmatex">\(f(x) = 0 \Longleftrightarrow x = 0 \Longrightarrow\)</span> <strong>0 是严格（且全局）极小点</strong>；</li>
+<li><span class="arithmatex">\(f \in C^{1}\)</span>，且 <span class="arithmatex">\(f'(0) = 0\)</span>（因为 <span class="arithmatex">\(\mid f(x)\mid \le \mid x\mid^{3}/3\)</span>，故 <span class="arithmatex">\(f(x)/x = O(x^{2})\)</span>）。</li>
+</ul>
+<p><strong>闭形式（非初等，含正弦积分 Si）</strong>：记 <span class="arithmatex">\(Si(u) = \int_{0}ᵘ (\sin t)/t dt\)</span>，则对 <span class="arithmatex">\(s &gt; 0\)</span></p>
+<div class="arithmatex">\[G(s)=\frac{s^3}{6}-\frac{\pi}{3}-\frac{s^3}{6}\cos\frac2s+\frac{s^2}{6}\sin\frac2s+\frac{s}{3}\cos\frac2s+\frac23\,\mathrm{Si}\!\left(\frac2s\right)\]</div>
+<p>数值核对：<span class="arithmatex">\(G(0) = 0\)</span>，<span class="arithmatex">\(G(0.5) = 0.018914742\)</span>，<span class="arithmatex">\(G(1) = 0.271936198\)</span>，且 <span class="arithmatex">\(G(s) ~ s^{3}/6 (s\to 0^{+})\)</span>。
+<strong>为什么必然非初等</strong>：<span class="arithmatex">\(u = 1/x\)</span> 把 <span class="arithmatex">\(\int x^{2}\sin^{2}(1/x)dx\)</span> 化为 <span class="arithmatex">\(\int \sin^{2}u/u^{4} du\)</span>，这类积分只能化到 Si、Ci，没有初等原函数。（所以考卷上不要试图写初等原函数。）</p>
+<p><strong>怎么知道它在两侧单调（只用 L12 之前有的工具）</strong>：</p>
+<ol>
+<li><strong>读符号</strong>：<span class="arithmatex">\(x &gt; 0\)</span> 时 <span class="arithmatex">\(f'(x) = x^{2}\sin^{2}(1/x) \ge 0\)</span>；<span class="arithmatex">\(x &lt; 0\)</span> 时 <span class="arithmatex">\(f'(x) = -x^{2}\sin^{2}(1/x) \le 0\)</span>。</li>
+<li><strong>Exercise 1.2.34 的 MVT 证明（L12 p5）</strong>把前提 <span class="arithmatex">\(f' &gt; 0\)</span> 换成 <span class="arithmatex">\(f' \ge 0\)</span> 照样成立：对 <span class="arithmatex">\(0 \le x_{1} &lt; x_{2}\)</span>，MVT 给 <span class="arithmatex">\(f(x_{2}) - f(x_{1}) = f'(\xi)(x_{2} - x_{1}) \ge 0 \Longrightarrow f\)</span> 在 [0, b] <strong>不降</strong>、在 [a, 0] <strong>不增</strong>。</li>
+<li><strong>升级到严格</strong>（这是本题的关键一步）：设 <span class="arithmatex">\(0 &lt; x_{1} &lt; x_{2}\)</span> 且 <span class="arithmatex">\(f(x_{1}) = f(x_{2})\)</span>，由第 2 步的不降性 f 在 <span class="arithmatex">\([x_{1}, x_{2}]\)</span> 上是常数；由 <strong>Cor 1.2.8（L11 p56）</strong> 得 <span class="arithmatex">\(f' \equiv 0\)</span> 于 <span class="arithmatex">\((x_{1}, x_{2})\)</span>；但 <span class="arithmatex">\(f'\)</span> 的零点只有可数集 <span class="arithmatex">\(\{0\} \cup \{\pm 1/(k\pi)\}\)</span>，不可能覆盖整个区间，矛盾。故 <span class="arithmatex">\(f(x_{1}) &lt; f(x_{2})\)</span> —— <strong>右侧严格递增</strong>；左侧镜像 <strong>严格递减</strong>。</li>
+<li>（学过 L18 后的等价说法：<span class="arithmatex">\(f(x_{2}) - f(x_{1}) = \int_{x_{1}}^{x_{2}} t^{2}\sin^{2}(1/t)dt &gt; 0\)</span>，因为被积函数非负且在任意子区间上不恒为 0。）</li>
+</ol>
+<p><strong>结论</strong>：② 的 <strong>f 在两侧是严格单调的</strong>；"弱"只体现在 <strong><span class="arithmatex">\(f'\)</span> 的符号</strong>上（<span class="arithmatex">\(f' \le 0 / \ge 0\)</span>，且零点 <span class="arithmatex">\(\pm 1/(k\pi)\)</span> 堆积于 0）。所以 1.2.9 的逆命题在这里失效的原因是"<strong><span class="arithmatex">\(f'\)</span> 没有整段严格取负/取正</strong>"——变号失败的是导数，不是函数。</p>
+<p><strong>顺带</strong>：L12 阶段还没有积分（FTC 在 L18），若只是要在卷面上写一个具体反例，用 ③ 更省事：<span class="arithmatex">\(f(x) = 0 (x \le 0)\)</span>、<span class="arithmatex">\(f(x) = x^{2} (x &gt; 0)\)</span> 就是 <span class="arithmatex">\(C^{1}\)</span>；代价是极小只是<strong>非严格</strong>的（左侧 <span class="arithmatex">\(f \equiv f(0)\)</span>），所以它更适合用来指出 1.2.9 的<strong>措辞缝隙</strong>，而不是当作 (B) 的反例。</p>
+<hr />
+<h2 id="q7-add-on-3-f">Q7 add-on 3. 零点堆积会不会是"<span class="arithmatex">\(f'\)</span> 在无穷多点不连续"造成的（而不是振荡）？<a class="headerlink" href="#q7-add-on-3-f" title="Permanent link"></a></h2>
+<p><strong>先分清两件事</strong>——它们说的是不同层面的东西：</p>
+<table>
+<thead>
+<tr>
+<th>说法</th>
+<th>说的是什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>零点堆积</strong></td>
+<td><span class="arithmatex">\(f'\)</span> 的<strong>取值</strong>：在 c 附近反复取 0</td>
+</tr>
+<tr>
+<td><strong><span class="arithmatex">\(f'\)</span> 在无穷多点不连续</strong></td>
+<td><span class="arithmatex">\(f'\)</span> 的<strong>正则性</strong></td>
+</tr>
+</tbody>
+</table>
+<p>两者互不产生，各举一例：</p>
+<ul>
+<li>② 的 <span class="arithmatex">\(f'(x) = \operatorname{sgn}(x)\cdot x^{2}\sin^{2}(1/x)\)</span> <strong>处处连续</strong>，零点照样堆积于 <span class="arithmatex">\(0 \Longrightarrow\)</span> 零点堆积<strong>不需要</strong>不连续；</li>
+<li><span class="arithmatex">\(f(x) = \int_{0}^{x}(2 + \sin(1/t))dt\)</span> 的 <span class="arithmatex">\(f'(x) = 2 + \sin(1/x) \ge 1\)</span>（<strong>一个零点都没有</strong>），却在 <span class="arithmatex">\(x = 0\)</span> 处不连续 <span class="arithmatex">\(\Longrightarrow\)</span> 不连续<strong>不产生</strong>零点。</li>
+</ul>
+<p><strong>硬约束（本课就能引）</strong>：<strong>导函数不可能有跳跃间断，也不可能有可去间断。</strong></p>
+<blockquote>
+<p><strong>Exercise 1.2.33（L11 p59，证明 p60）</strong>：设 f 在 [a,b] 连续、(a,b) 可导；若 <strong><span class="arithmatex">\(\lim_{x\to a^{+}} f'(x)\)</span> 存在</strong>，则 f 在 a 有右导数且 <strong><span class="arithmatex">\(f'_{+}(a) = \lim_{x\to a^{+}} f'(x)\)</span></strong>。</p>
+</blockquote>
+<p>对 <span class="arithmatex">\(f(-x)\)</span> 用同一条即得左版本。于是：若 <span class="arithmatex">\(f'\)</span> 在 a 处不连续，则<strong>至少有一侧的单侧极限不存在</strong>——即必然是"振荡型"或"无界型"的间断。再叠加导函数的介值性（Darboux），结论是：</p>
+<blockquote>
+<p><strong><span class="arithmatex">\("f'\)</span> 不连续"这件事本身就已经意味着<span class="arithmatex">\("f'\)</span> 在那个点附近乱跳"</strong>，它不是振荡之外的第三种机制。
+但要区分：<strong>符号不变号 <span class="arithmatex">\(\ne\)</span> 没有振荡</strong>——间断点处 <span class="arithmatex">\(f'\)</span> 在振荡，只是振荡的取值始终 <span class="arithmatex">\(\ge 0\)</span>。</p>
+</blockquote>
+<p><strong>那"零点是背景给的、间断点另外堆积"的例子造得出来吗？造得出来</strong>（构造思路，考卷不必写）：</p>
+<ol>
+<li><strong>背景</strong>：取 ② 的函数 <span class="arithmatex">\(f_{0}(x) = G(\mid x\mid)\)</span>，<span class="arithmatex">\(f_{0}'(x) = \operatorname{sgn}(x)\cdot x^{2}\sin^{2}(1/x)\)</span>；</li>
+<li><strong>选位置</strong>：取 <span class="arithmatex">\(q_n \to 0\)</span>，且让 <span class="arithmatex">\(\sin(1/q_n) = \pm 1\)</span>（这样背景在 q_n 处 <span class="arithmatex">\(\approx \mid q_n\mid^{2} &gt; 0\)</span>，不被零吞掉）；</li>
+<li><strong>叠块</strong>：在每个 q_n 放一个局部块 <span class="arithmatex">\(A_n\cdot \chi((x - q_n)/h_n)\)</span>，其中 <span class="arithmatex">\(\chi(u) = u^{2}\sin(1/u)\cdot \beta(u)\)</span>（<span class="arithmatex">\(\beta\)</span> 是"0 附近 <span class="arithmatex">\(\equiv 1\)</span>、外面为 0"的光滑 bump）、<span class="arithmatex">\(C : = \sup\mid \chi'\mid\)</span>，并取半宽 <span class="arithmatex">\(h_n \ll q_n^{2}\)</span>、振幅 <span class="arithmatex">\(A_n\cdot C/h_n \ll q_n^{2}/2\)</span>。取 <span class="arithmatex">\(h_n \ll q_n^{2}\)</span> 的作用：块落在"离 sin(1/x) 的零点还有 <span class="arithmatex">\(\gg h_n\)</span> 距离"的地方，于是块内背景 <span class="arithmatex">\(x^{2}\sin^{2}(1/x) \ge q_n^{2}/2\)</span>，扰动压不住才怪；</li>
+<li><strong>定 f</strong>：<span class="arithmatex">\(f = f_{0} + \Sigma A_n \chi((x - q_n)/h_n)\)</span>。局部有限和 <span class="arithmatex">\(\Longrightarrow\)</span> 可逐项求导，
+   <span class="arithmatex">\(f'(x) = f_{0}'(x) + \Sigma (A_n/h_n)\chi'((x - q_n)/h_n)\)</span>，扰动被背景 <span class="arithmatex">\(\mid f_{0}'\mid \approx x^{2}\)</span> 压住（第 3 步的不等式保证）<span class="arithmatex">\(\Longrightarrow\)</span> <strong><span class="arithmatex">\(f'\)</span> 除 <span class="arithmatex">\(f_{0}\)</span> 的零点外恒 &gt; 0，符号从不变化</strong>；但每个 q_n 都是 <span class="arithmatex">\(f'\)</span> 的间断点，而 <span class="arithmatex">\(q_n \to 0\)</span>。</li>
+</ol>
+<p><strong>结果</strong>：<span class="arithmatex">\(f'\)</span> 的零点堆积于 0、<span class="arithmatex">\(f'\)</span> 在<strong>无穷多点</strong>（且这些点也堆积于 0）不连续、<strong>符号始终不变</strong>、f 在两侧仍严格单调、0 仍是严格极小。
+<span class="arithmatex">\(\Longrightarrow\)</span> 它落在 <strong>② 那一格</strong>（只毁符号版 (B)），而不是 ① 那一格。<strong>所以分类不变，只是"触零"这一格里可以装很脏的函数。</strong></p>
+<p><strong>分类为何不变</strong>：</p>
+<table>
+<thead>
+<tr>
+<th>想推翻的是</th>
+<th>必要条件</th>
+<th>能否不靠"变号"</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>(A) 单调性版</strong>（L12 p11 的 Question）</td>
+<td><span class="arithmatex">\(f'\)</span> 在 c 的任意附近都取到正、负两种值（否则由 Exercise 1.2.34，某一侧已经（弱）单调，与严格极小矛盾）；再由 Darboux 得零点堆积</td>
+<td><strong>不能</strong>。此处"变号"与"零点堆积"是同一件事</td>
+</tr>
+<tr>
+<td><strong>(B) 符号版</strong>（<span class="arithmatex">\(f'\)</span> 左负右正）</td>
+<td>在 <span class="arithmatex">\(f'\)</span> 于去心邻域处处存在的前提下，<strong>充要条件</strong>就是<span class="arithmatex">\("f'\)</span> 的零点堆积于 c"</td>
+<td><strong>能</strong>：触零型已经够了；再叠无穷多间断点，还是这一类</td>
+</tr>
+</tbody>
+</table>
+<p><strong>一句话</strong>：判据始终只有 <strong><span class="arithmatex">\("f'\)</span> 在 c 的去心邻域内是否还取 0"</strong>。不连续既不制造零点，也不能替代振荡；它只是让<span class="arithmatex">\("f'\)</span> 连续 <span class="arithmatex">\(\Longrightarrow\)</span> 把 <span class="arithmatex">\(x\to c\)</span> 直接代进去"这类写法失效（这也正是 ② 与 ① 的区别之一）。</p>
+<hr />
+<h2 id="q8galpha-ge-0-g-l12-p3334f-ge-0-longrightarrow">Q8：<span class="arithmatex">\(g''(\alpha) \ge 0\)</span> 怎么推出 <span class="arithmatex">\(g'\)</span> 单调增？（L12 p33–34，<span class="arithmatex">\(f'' \ge 0 \Longrightarrow\)</span> 凸 的证明）<a class="headerlink" href="#q8galpha-ge-0-g-l12-p3334f-ge-0-longrightarrow" title="Permanent link"></a></h2>
+<p><strong>位置</strong>：Lecture12 <strong>p33–p34</strong>。<span class="arithmatex">\(g(\alpha) = f(\alpha x_{1} + (1 - \alpha)x_{2}) - \alpha f(x_{1}) - (1 - \alpha)f(x_{2})\)</span>，反设 g 有正的最大值点 <span class="arithmatex">\(\alpha_{0}\)</span>；p33 算出 <span class="arithmatex">\(g''(\alpha) = f''(\alpha x_{1}+(1 - \alpha)x_{2})(x_{1} - x_{2})^{2} \ge 0\)</span>，p34 接 "Hence <span class="arithmatex">\(g'(\alpha)\)</span> is increasing in (0,1)"。</p>
+<p><strong>推理依据：对 <span class="arithmatex">\(g'\)</span> 用一次 MVT</strong>。<span class="arithmatex">\(g''\)</span> 在 (0,1) 处处存在 <span class="arithmatex">\(\Longrightarrow g'\)</span> 在 (0,1) 可导（导数 <span class="arithmatex">\(= g''\)</span>）<span class="arithmatex">\(\Longrightarrow g'\)</span> 在任意 <span class="arithmatex">\([\alpha, \beta] \subset (0, 1)\)</span> 上连续、<span class="arithmatex">\((\alpha, \beta)\)</span> 内可导。由 <strong>MVT（Thm 1.2.7，L11 p54）</strong>：</p>
+<p><span class="arithmatex">\(g'(\beta) - g'(\alpha) = g''(\xi)(\beta - \alpha) \ge 0\)</span>，某 <span class="arithmatex">\(\xi \in (\alpha, \beta)\)</span>。</p>
+<p><span class="arithmatex">\(\alpha &lt; \beta\)</span> 任意 <span class="arithmatex">\(\Longrightarrow g'\)</span> 在 <span class="arithmatex">\((0,1)\)</span> 上（弱）递增。这正是 <strong>Exercise 1.2.34（L12 p5）</strong> 的证明模式——原题是 "<span class="arithmatex">\(f'&gt;0 \Longrightarrow\)</span> 严格递增，Proof: Using the mean value theorem"，把 <span class="arithmatex">\(&gt;\)</span> 换成 <span class="arithmatex">\(\ge\)</span>、strictly 去掉，逐字照抄即得弱版："<span class="arithmatex">\(h' \ge 0\)</span> 于区间 <span class="arithmatex">\(\Longrightarrow h\)</span> 递增"。</p>
+<p><strong>注意两点</strong>：
+1. 这里 <span class="arithmatex">\(g'' \ge 0\)</span> 是<strong>处处</strong>成立（前提 <span class="arithmatex">\(f'' \ge 0\)</span> 于 I 全区间），所以 MVT 直接可用；p36 的严格版写 "possibly except for a finite number of points"，那里用的是 <span class="arithmatex">\(\varepsilon -\)</span>扰动技巧 <span class="arithmatex">\(g_\varepsilon(x) = f(x) + \varepsilon x^{2}\)</span>（L12 p51）绕开例外点。
+2. MVT 用在 <strong><span class="arithmatex">\(g'\)</span></strong> 而不是 g 上——别写<span class="arithmatex">\("g'' \ge 0\)</span> 所以 g 递减/递增"，那是两步：<span class="arithmatex">\(g'' \ge 0 \to g'\)</span> 增 <span class="arithmatex">\(\to\)</span> 结合 <span class="arithmatex">\(g'(\alpha_{0}) = 0\)</span> 得符号分布 <span class="arithmatex">\(\to g\)</span> 在 <span class="arithmatex">\((0, \alpha_{0})\)</span> 降、<span class="arithmatex">\((\alpha_{0}, 1)\)</span> 增（每步各用一次 1.2.34 模式）。</p>
+<p><strong>Q8 add-on：讲义里的 "increasing" 到底是严格还是非严格？</strong></p>
+<ul>
+<li><strong>定义页</strong>：L12 <strong>p3</strong> 只定义了 "<strong>strictly</strong> increasing / <strong>strictly</strong> decreasing"（用严格不等号 <span class="arithmatex">\(f(x_{1}) &lt; f(x_{2})\)</span>）；L12 <strong>p4</strong> 补一句：'In Thomas' Calculus, "increasing" means "strictly increasing", "decreasing" means "strictly decreasing".'</li>
+<li><strong>实际用法</strong>：p34（弱版证明）写 <span class="arithmatex">\("g'(\alpha)\)</span> is increasing in (0,1)"，随后给的符号分布是 <strong><span class="arithmatex">\(\le 0 / = 0 / \ge 0\)</span></strong>（允许取等）——即实际表达的是<strong>非严格</strong>单增；p36（严格版证明）则写 <span class="arithmatex">\("g'(\alpha) is\)</span> <strong>strictly</strong> increasing"，符号用 <strong>&lt; 0 / &gt; 0</strong>。两页对照可知：讲义在需要严格时不吝啬加 "strictly"，在只证到弱单调时用不带修饰的 "increasing"。</li>
+<li><strong>结论</strong>：现代数学英语里 "increasing" = <strong>non-decreasing（弱）</strong>，严格必须显式写 "strictly increasing"（"non-decreasing" 更无歧义）；Thomas 那套是少数派约定。中文同理：<strong>单调递增 = 弱</strong>，严格单调递增 = 严格。</li>
+<li><strong>考试保险写法</strong>：不写形容词，直接写要用的不等式 —— "for any <span class="arithmatex">\(\alpha &lt; \beta\)</span> in (0,1), <span class="arithmatex">\(g'(\beta) - g'(\alpha) = g''(\xi)(\beta - \alpha) \ge\)</span> 0, so <span class="arithmatex">\(g'\)</span> is non-decreasing on (0,1)"。</li>
+</ul>
+<p><strong>Q8 add-on 2：Prop 1.2.11 证明里 <span class="arithmatex">\("f'' &gt; 0\)</span>（除有限点）<span class="arithmatex">\(+ f'\)</span> 连续 <span class="arithmatex">\(\Longrightarrow f'\)</span> 严格增" 怎么来的（L12 p50，讲义跳步）</strong></p>
+<p><strong>第 0 步（<span class="arithmatex">\(f'\)</span> 为什么连续）</strong>：命题前提是 <span class="arithmatex">\(f''\)</span> 在 I 存在（<span class="arithmatex">\(f'' \ge 0\)</span>，只是允许在有限点取 0）<span class="arithmatex">\(\Longrightarrow f'\)</span> 在 I 可导 <span class="arithmatex">\(\Longrightarrow f'\)</span> 在 I 连续（可导<span class="arithmatex">\(\Longrightarrow\)</span>连续，Thm 1.2.2 的模式用在 <span class="arithmatex">\(f'\)</span> 上）。</p>
+<p><strong>第 1 步（无例外点的区间上：MVT 给严格增）</strong>：设 E = 例外点集（有限）。若 <span class="arithmatex">\([a, b] \cap E = \varnothing\)</span>，对 <strong><span class="arithmatex">\(f'\)</span></strong> 在 [a,b] 用 MVT：<span class="arithmatex">\(f'(b) - f'(a) = f''(\xi)(b - a) &gt; 0\)</span>。<span class="arithmatex">\(\Longrightarrow f'\)</span> 在 E 的相邻两点之间的每段开区间上严格增。</p>
+<p><strong>第 2 步（跨例外点：靠连续性缝合）</strong>：对例外点 e 与 <span class="arithmatex">\(x &lt; e &lt; y\)</span>，在第 1 步的弱化版（<span class="arithmatex">\(f'' \ge 0 \Longrightarrow f'(b) \ge f'(a)\)</span>）下，<span class="arithmatex">\(f'\)</span> 在 e 左、右两段上都（弱）单调；再由<strong>连续性</strong> <span class="arithmatex">\(f'(e) = \lim_{t\to e^{-}} f'(t) = \lim_{t\to e^{+}} f'(t)\)</span>，于是 <span class="arithmatex">\(f'(x) \le f'(t) \le f'(e) \le f'(s) \le f'(y)\)</span>（<span class="arithmatex">\(t \in (x, e), s \in (e, y)\)</span>）。<span class="arithmatex">\(\Longrightarrow f'\)</span> 在整个 I 上（弱）递增。<strong>连续性正是在这一步用</strong>：没有它，<span class="arithmatex">\(f'(e)\)</span> 可以低于两侧极限，单调性跨不过去。</p>
+<p><strong>第 3 步（升级为严格）</strong>：给定 <span class="arithmatex">\(x_{1} &lt; x_{2}\)</span>，在 <span class="arithmatex">\((x_{1}, x_{2})\)</span> 内取 <span class="arithmatex">\(u &lt; v\)</span> 避开有限集 E（有限点盖不住区间）。则 <span class="arithmatex">\(f'(x_{1}) \le f'(u)\)</span> <strong>&lt;</strong> <span class="arithmatex">\(f'(v) \le f'(x_{2})\)</span>（中间严格由第 1 步），故 <span class="arithmatex">\(f'(x_{1}) &lt; f'(x_{2})\)</span>。∎</p>
+<p><strong>为什么不能一步 MVT 到底</strong>：若 <span class="arithmatex">\([x_{1}, x_{2}]\)</span> 内含例外点，对 <span class="arithmatex">\(f'\)</span> 用 MVT 得到的 <span class="arithmatex">\(\xi\)</span> 可能恰好落在例外点上（<span class="arithmatex">\(f''(\xi) = 0\)</span>），只能得 <span class="arithmatex">\(f'(x_{2}) \ge f'(x_{1})\)</span>，严格性丢失——所以必须"分段严格 + 连续性缝合 + 取干净子区间"。</p>
+<p><strong>后续使用</strong>：p51–p53 用它 <span class="arithmatex">\(+ \varepsilon -\)</span>扰动 <span class="arithmatex">\(g_\varepsilon = f + \varepsilon x^{2}\)</span>（把 <span class="arithmatex">\(f'' \ge 0\)</span> 抬成 <span class="arithmatex">\(f'' + 2\varepsilon &gt; 0\)</span>）证 <span class="arithmatex">\(f'' \ge 0 \Longrightarrow\)</span> 凸；p36 的严格凸证明同款。</p>
+<p><strong>Q8 add-on 2 的细节澄清：<span class="arithmatex">\(f'(t) \le f'(e)\)</span> 这一步怎么来的</strong></p>
+<p>第 2 步里 <span class="arithmatex">\("f'\)</span> 在 (x,e) 上弱增" 只对<strong>开区间内部的点</strong>排序，e 不在里面，所以不能直接比。正确推导是"固定 t、让 s 逼近 e、取极限"：</p>
+<ol>
+<li>对任意 <span class="arithmatex">\(s \in (t, e)\)</span>：由 (x,e) 上的弱单调性，<span class="arithmatex">\(f'(t) \le f'(s)\)</span>。</li>
+<li>令 <span class="arithmatex">\(s \to e^{-}\)</span>：由 <strong><span class="arithmatex">\(f'\)</span> 在 e 连续</strong>，<span class="arithmatex">\(f'(s) \to f'(e)\)</span>。</li>
+<li>不等式取极限：<span class="arithmatex">\(f'(t) \le f'(e)\)</span>。（左侧 <span class="arithmatex">\(s\to e^{-}\)</span> 的极限对单调函数总存在，但<strong>等于 <span class="arithmatex">\(f'(e)\)</span> 这一件</strong>必须靠连续性。）</li>
+</ol>
+<p><strong>连续性不可省</strong>：若 <span class="arithmatex">\(f'\)</span> 在 e 处向下跳（<span class="arithmatex">\(f'(s) = 0\)</span> 于 <span class="arithmatex">\(s &lt; e\)</span>，<span class="arithmatex">\(f'(e) = -1\)</span>），则开区间上单调、<span class="arithmatex">\(f'(t) &gt; f'(e)\)</span> 照样发生——单侧极限 <span class="arithmatex">\(\ne\)</span> 函数值，缝合失败。（当然这种 <span class="arithmatex">\(f'\)</span> 不是导函数，但逻辑上这一步靠的就是连续性，不是单调性。）</p>
+<hr />
+<h2 id="q9fx-0-c-x-fx-fc">Q9：<span class="arithmatex">\(f'(x) &gt; 0\)</span> 时，怎么证存在 <span class="arithmatex">\(c &gt; x\)</span> 使 <span class="arithmatex">\(f(x) &lt; f(c)\)</span>？<a class="headerlink" href="#q9fx-0-c-x-fx-fc" title="Permanent link"></a></h2>
+<p><strong>钥匙不是中值定理，而是"极限的保号性"。</strong> 一点处 <span class="arithmatex">\(f' &gt; 0\)</span> 只能给出"附近差商为正"；MVT（Thm 1.2.7，L11 p54）的结论 <span class="arithmatex">\(f(c) - f(x_{0}) = f'(\xi)(c - x_{0})\)</span> 要定号，得先知道 <span class="arithmatex">\(f'\)</span> 在整段 <span class="arithmatex">\((x_{0}, c)\)</span> 上为正——那是另一条题（Ex 1.2.34，L12 p5：<strong>处处</strong> <span class="arithmatex">\(f' &gt; 0 \Longrightarrow\)</span> 严格递增），本题用不上。</p>
+<p><strong>现成工具（讲义写成了"反方向"，取逆否即可）</strong>：Exercise 1.1.12（L3 <strong>p20</strong>，证明 <strong>p21–p22</strong>）</p>
+<blockquote>
+<p>Assume I is an open interval, c <span class="arithmatex">\(\in\)</span> I, f(x) <span class="arithmatex">\(\le\)</span> b for all x <span class="arithmatex">\(\in I\setminus \{c\}.\)</span> Then <span class="arithmatex">\(\lim_{x\to c}\)</span> f(x) <span class="arithmatex">\(\le\)</span> b, provided the limit exists.</p>
+</blockquote>
+<p>p22 的证明就是取 <span class="arithmatex">\(\varepsilon = L - b\)</span>。它的逆否命题正是我们要的<strong>保号性</strong>：</p>
+<blockquote>
+<p>若 <span class="arithmatex">\(\lim_{x\to c} f(x) = L &gt; b\)</span>，则存在 <span class="arithmatex">\(\delta &gt; 0\)</span>，使 <span class="arithmatex">\(0 &lt; \vert x-c\vert &lt; \delta\)</span> 时 <span class="arithmatex">\(f(x) &gt; b\)</span>。</p>
+</blockquote>
+<p>（数列版同一件事：Exercise 1.1.43(b)（L7 <strong>p18</strong>）<span class="arithmatex">\("a_{n} \to a &gt; 0 \Longrightarrow\)</span> 存在 N 使 <span class="arithmatex">\(n &gt; N\)</span> 时 <span class="arithmatex">\(a_{n} &gt; 0"\)</span>；顺着 1.1.43&copy;(d) 也是"极限保序"。）</p>
+<p><strong>证明</strong>：设已知点为 <span class="arithmatex">\(x_{0}\)</span>，<span class="arithmatex">\(L = f'(x_{0}) &gt; 0\)</span>。<span class="arithmatex">\(x_{0}\)</span> 是定义域内点（否则双边极限不存在），取开区间 I 含 0 使 <span class="arithmatex">\(x_{0} + h \in dom f\)</span> 对 <span class="arithmatex">\(h \in I\)</span> 成立，令</p>
+<p><span class="arithmatex">\(Q(h) = (f(x_{0} + h) - f(x_{0})) / h\)</span>，<span class="arithmatex">\((h \in I\setminus \{0\})\)</span>。</p>
+<p>由 <strong>Def 1.2.1（L8 p9）</strong>，<span class="arithmatex">\(\lim_{h\to 0} Q(h) = L &gt; 0\)</span>。对 Q 用保号性（取 <span class="arithmatex">\(c = 0\)</span>、<span class="arithmatex">\(b = 0\)</span>）：存在 <span class="arithmatex">\(\delta &gt; 0\)</span> 使</p>
+<p><span class="arithmatex">\(0 &lt; \vert h\vert &lt; \delta \Longrightarrow Q(h) &gt; 0\)</span>。</p>
+<p>取 <span class="arithmatex">\(h \in (0, \delta)\)</span>（例如 <span class="arithmatex">\(h = \delta/2\)</span>），令 <span class="arithmatex">\(c = x_{0} + h &gt; x_{0}\)</span>。于是 <span class="arithmatex">\(Q(h) &gt; 0\)</span> 且 <span class="arithmatex">\(h &gt; 0\)</span>，乘开得</p>
+<p><span class="arithmatex">\(f(c) - f(x_{0}) = Q(h)\cdot h &gt; 0\)</span>，即 <span class="arithmatex">\(f(x_{0}) &lt; f(c)\)</span>。∎</p>
+<p><strong>另一侧顺手写全</strong>：<span class="arithmatex">\(h \in (-\delta, 0)\)</span> 时 <span class="arithmatex">\(Q(h) &gt; 0\)</span> 而 <span class="arithmatex">\(h &lt; 0 \Longrightarrow f(x_{0}+h) &lt; f(x_{0})\)</span>。所以 <span class="arithmatex">\(f'&gt;0\)</span> 的点在两侧都是"穿过式上升"——左低右高。</p>
+<p><strong>显式 <span class="arithmatex">\(\varepsilon-\delta\)</span> 版（不引 Ex 1.1.12 也能写，讲义 L3 p22 用的就是这一招）</strong>：取 <span class="arithmatex">\(\varepsilon = L/2 &gt; 0\)</span>，存在 <span class="arithmatex">\(\delta &gt; 0\)</span> 使 <span class="arithmatex">\(0 &lt; \vert h\vert &lt; \delta\)</span> 时 <span class="arithmatex">\(\vert Q(h)-L\vert &lt; L/2\)</span>，即 <span class="arithmatex">\(Q(h) &gt; L/2 &gt; 0\)</span>；其余同上。</p>
+<p><strong>两个必须注意的点</strong></p>
+<ol>
+<li><strong>别用 MVT</strong>：MVT 需要 <span class="arithmatex">\(f'\)</span> 在区间上处处为正；本题只给一点。本结论其实是 MVT 类结果的"微观版"——先有局部保号，再靠 Ex 1.2.34 的 MVT 把它积成整体单调。</li>
+<li><strong><span class="arithmatex">\(f'(x_{0}) &gt; 0\)</span> 绝不等于"f 在 <span class="arithmatex">\(x_{0}\)</span> 附近递增"</strong>。反例（比讲义 Ex 1.2.36 更极端）：</li>
+</ol>
+<p><span class="arithmatex">\(f(x) = x/2 + x^{2} \sin(1/x)\)</span>（<span class="arithmatex">\(x \ne 0\)</span>），<span class="arithmatex">\(f(0) = 0\)</span>。
+   - <span class="arithmatex">\(f'(0) = \lim_{h\to 0} [1/2 + h \sin(1/h)] =\)</span> <strong>&frac12; &gt; 0</strong>；
+   - 但 <span class="arithmatex">\(f'(x) = 1/2 + 2x \sin(1/x) - \cos(1/x)\)</span> 在 0 附近振荡于 <span class="arithmatex">\([-1/2, 3/2]\)</span>（数值：<span class="arithmatex">\(x = 0.02\)</span> 处 <span class="arithmatex">\(f' \approx - 0.475\)</span>），取负值点任意接近 <span class="arithmatex">\(0 \Longrightarrow f\)</span> 在 0 的<strong>任何</strong>邻域上都不是递增；
+   - 而定理的结论照旧成立：<span class="arithmatex">\(f(x) - f(0) = x(1/2 + x \sin(1/x)) \ge x(1/2 - x) &gt; 0\)</span>（<span class="arithmatex">\(0 &lt; x &lt; 1/2\)</span>）。</p>
+<p>即"单点 &gt; 0"只保证<strong>穿过式上升</strong>，不保证局部单调。</p>
+<p><strong>讲义依据汇总</strong>：保号性 = Ex 1.1.12（L3 p20–22，逆否形式）；导数定义 = Def 1.2.1（L8 p9）；<span class="arithmatex">\(\varepsilon-\delta\)</span> 极限定义 = Def 1.1.1（L2 p13）；数列版保号 = Ex 1.1.43(b)（L7 p18）；对照用 "处处 <span class="arithmatex">\(&gt; 0 \Longrightarrow\)</span> 严格增" = Ex 1.2.34（L12 p5）；"导数振荡"警示例 = Ex 1.2.36（L12 p12）。<strong>全程不需要 MVT、不需要达布。</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      MAT1011 · 2026 Fall
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.instant", "navigation.top", "content.code.copy", "search.highlight"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../assets/vendor/mathjax-config.js"></script>
+      
+        <script src="../../assets/vendor/mathjax/tex-mml-chtml.js"></script>
+      
+        <script src="../../assets/lang-switch.js"></script>
+      
+    
+  </body>
+</html>

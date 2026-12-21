@@ -30,14 +30,14 @@ trap cleanup EXIT INT TERM HUP
 
 # 等服务就绪（控制器自己会打开浏览器；这里仅等待）
 for _ in $(seq 1 40); do
-  if curl -s -o /dev/null --max-time 1 "http://127.0.0.1:8734/index.html"; then break; fi
+  if curl -s -o /dev/null --max-time 1 "http://127.0.0.1:8734/"; then break; fi
   kill -0 "$PID" 2>/dev/null || break
   sleep 0.1
 done
 
 echo "============================================================"
 echo "  Website 索引控制器已启动：http://localhost:8734/"
-echo "  索引页：http://localhost:8734/index.html"
+echo "  索引页：http://localhost:8734/"
 echo "  关闭本窗口（或按 Ctrl+C）即停止全部站点服务。"
 echo "============================================================"
 

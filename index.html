@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>课程网站索引</title>
+<link rel="icon" type="image/png" href="favicon.png">
 <style>
   :root{
     --bg:#fafafa; --fg:#24292f; --muted:#57606a; --line:#d0d7de;
@@ -96,8 +97,9 @@ async function launch(name, btn){
 
 function openDirect(name){
   const s = BUILTIN.find(x => x.name === name);
-  location.href = (s ? s.path : name) + "/index.html";
+  location.href = encodeURI((s ? s.path : name) + "/");
 }
+
 
 if(ONLINE){
   render(BUILTIN);

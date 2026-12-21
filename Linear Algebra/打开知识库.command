@@ -60,7 +60,7 @@ trap cleanup EXIT INT TERM HUP
 
 # 等服务就绪后再打开浏览器
 for _ in $(seq 1 40); do
-  if curl -s -o /dev/null --max-time 1 "http://127.0.0.1:$PORT/index.html"; then break; fi
+  if curl -s -o /dev/null --max-time 1 "http://127.0.0.1:$PORT/"; then break; fi
   kill -0 "$PID" 2>/dev/null || break
   sleep 0.1
 done

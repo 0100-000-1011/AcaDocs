@@ -189,7 +189,7 @@ def main():
     except OSError as e:
         print("[X] 端口 %d 已被占用：%s" % (PORT, e))
         return 1
-    url = "http://127.0.0.1:%d/index.html" % PORT
+    url = "http://127.0.0.1:%d/" % PORT
     if not os.environ.get("MAT1011_NO_OPEN"):
         try:
             webbrowser.open(url)
