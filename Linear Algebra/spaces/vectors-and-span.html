@@ -29,7 +29,7 @@
     
     
       
-        <title>R^n、线性组合与生成空间 - Linear Algebra Wiki</title>
+        <title>向量、线性组合与生成空间 - Linear Algebra Wiki</title>
       
     
     
@@ -86,7 +86,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#rn" class="md-skip">
+        <a href="#_1" class="md-skip">
           跳转至
         </a>
       
@@ -120,7 +120,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              R^n、线性组合与生成空间
+              向量、线性组合与生成空间
             
           </span>
         </div>
@@ -2506,7 +2506,7 @@
   <span class="md-ellipsis">
     
   
-    R^n、线性组合与生成空间
+    向量、线性组合与生成空间
   
 
     
@@ -2524,7 +2524,7 @@
   <span class="md-ellipsis">
     
   
-    R^n、线性组合与生成空间
+    向量、线性组合与生成空间
   
 
     
@@ -2550,7 +2550,7 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#_1" class="md-nav__link">
+  <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
         定义
@@ -2561,7 +2561,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
+  <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
         要点与性质
@@ -2572,7 +2572,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_3" class="md-nav__link">
+  <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
         例子
@@ -2583,7 +2583,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_4" class="md-nav__link">
+  <a href="#_5" class="md-nav__link">
     <span class="md-ellipsis">
       
         相关
@@ -4720,7 +4720,7 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#_1" class="md-nav__link">
+  <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
         定义
@@ -4731,7 +4731,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
+  <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
         要点与性质
@@ -4742,7 +4742,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_3" class="md-nav__link">
+  <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
         例子
@@ -4753,7 +4753,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_4" class="md-nav__link">
+  <a href="#_5" class="md-nav__link">
     <span class="md-ellipsis">
       
         相关
@@ -4780,25 +4780,25 @@
 
 
 
-<h1 id="rn">R^n、线性组合与生成空间<a class="headerlink" href="#rn" title="Permanent link"></a></h1>
+<h1 id="_1">向量、线性组合与生成空间<a class="headerlink" href="#_1" title="Permanent link"></a></h1>
 <blockquote>
 <p>向量空间 · 向量、线性组合与解结构<br />
 对应讲义：第 7 章 §1、§5、§6<br />
 原始讲义：<a href="../assets/files/Lecture%20Notes/chapter%207.pdf">第 7 章 PDF</a></p>
 </blockquote>
 <p>本章从最熟悉的数域出发：<span class="arithmatex">\(\mathbb{R}^n\)</span> 是全体 <span class="arithmatex">\(n\)</span> 维实列向量组成的集合，也是后续一切抽象向量空间的模板。我们在这里建立两件工具——把向量按系数"拼"成新向量的线性组合，以及收集所有可能拼法的生成空间。它们把线性方程组、矩阵和几何直觉统一到同一套语言里。</p>
-<h2 id="_1">定义<a class="headerlink" href="#_1" title="Permanent link"></a></h2>
+<h2 id="_2">定义<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
 <p><strong>欧几里得向量空间</strong> <span class="arithmatex">\(\mathbb{R}^n=\left\{\begin{bmatrix}x_1\\ \vdots\\ x_n\end{bmatrix} : x_i \in \mathbb{R}\right\}\)</span>，其中两个向量相等当且仅当对应分量全部相等。给定 <span class="arithmatex">\(u,v \in \mathbb{R}^k\)</span> 与 <span class="arithmatex">\(\alpha \in \mathbb{R}\)</span>，逐分量地定义加法 <span class="arithmatex">\(u+v\)</span>、数乘 <span class="arithmatex">\(\alpha u\)</span>，以及差 <span class="arithmatex">\(u-v = u+(-1)v\)</span> 和范数 <span class="arithmatex">\(\lVert u\rVert = \sqrt{u_1^2+\cdots+u_k^2}\)</span>。</p>
 <p><strong>线性组合</strong>：对 <span class="arithmatex">\(u_1,\ldots,u_n \in \mathbb{R}^m\)</span> 与系数 <span class="arithmatex">\(c_1,\ldots,c_n \in \mathbb{R}\)</span>，称 <span class="arithmatex">\(c_1u_1+\cdots+c_nu_n\)</span> 为这些向量的线性组合。<strong>生成空间</strong>定义为所有可能线性组合的全体
 $<span class="arithmatex">\(\operatorname{span}\{u_1,\ldots,u_n\}=\{c_1u_1+\cdots+c_nu_n:\forall c_i \in \mathbb{R}\}.\)</span>$
 若 <span class="arithmatex">\(V=\operatorname{span}\{u_1,\ldots,u_n\}\)</span>，就称 <span class="arithmatex">\(\{u_1,\ldots,u_n\}\)</span> 是 <span class="arithmatex">\(V\)</span> 的<strong>生成集</strong>。</p>
-<h2 id="_2">要点与性质<a class="headerlink" href="#_2" title="Permanent link"></a></h2>
+<h2 id="_3">要点与性质<a class="headerlink" href="#_3" title="Permanent link"></a></h2>
 <p><span class="arithmatex">\(\mathbb{R}^k\)</span> 上的加法与数乘满足交换律 <span class="arithmatex">\(u+v=v+u\)</span>、结合律 <span class="arithmatex">\((u+v)+w=u+(v+w)\)</span>、以及混合律 <span class="arithmatex">\(\alpha(\beta u)=(\alpha\beta)u\)</span>、<span class="arithmatex">\(\alpha(u+v)=\alpha u+\alpha v\)</span>、<span class="arithmatex">\((\alpha+\beta)u=\alpha u+\beta u\)</span>。这些正是后来向量空间公理 A1–A8 的原型。</p>
 <p>生成空间直接刻画了方程组的可解性：设 <span class="arithmatex">\(A=\begin{bmatrix}a_1 &amp; \cdots &amp; a_n\end{bmatrix} \in \mathbb{R}^{m\times n}\)</span>，则 <span class="arithmatex">\(Ax=b\)</span> 有解当且仅当 <span class="arithmatex">\(b \in \operatorname{span}\{a_1,\ldots,a_n\}\)</span>（§ 7.5）。也就是说，右端项能否被系数矩阵的列线性表示，决定方程组是否相容。</p>
 <p>生成集一般并不唯一。若 <span class="arithmatex">\(V=\operatorname{span}\{u_1,\ldots,u_n\}\)</span> 且其中一个向量可由其余向量表示，比如 <span class="arithmatex">\(u_k=\sum_{j\ne k}\alpha_j u_j\)</span>，那么删去 <span class="arithmatex">\(u_k\)</span> 后剩下的集合仍然是 <span class="arithmatex">\(V\)</span> 的生成集（§ 7.6）。这为"约简生成集、直至最小"提供了依据。</p>
-<h2 id="_3">例子<a class="headerlink" href="#_3" title="Permanent link"></a></h2>
+<h2 id="_4">例子<a class="headerlink" href="#_4" title="Permanent link"></a></h2>
 <p>在 <span class="arithmatex">\(\mathbb{R}^3\)</span> 中取 <span class="arithmatex">\(u_1=\begin{bmatrix}1\\0\\0\end{bmatrix}\)</span>，<span class="arithmatex">\(u_2=\begin{bmatrix}0\\1\\0\end{bmatrix}\)</span>，<span class="arithmatex">\(u_3=\begin{bmatrix}1\\1\\0\end{bmatrix}\)</span>。由于 <span class="arithmatex">\(u_3=u_1+u_2\)</span>，第三个向量是多余的，故 <span class="arithmatex">\(\operatorname{span}\{u_1,u_2,u_3\}=\operatorname{span}\{u_1,u_2\}\)</span>，即 <span class="arithmatex">\(xy\)</span> 平面。它正对应齐次方程 <span class="arithmatex">\(z=0\)</span> 的解集，也对应矩阵 <span class="arithmatex">\(A=\begin{bmatrix}1&amp;0&amp;1\\0&amp;1&amp;1\\0&amp;0&amp;0\end{bmatrix}\)</span> 的列空间。可见删去冗余向量后，生成集与最小生成集给出同一个空间。</p>
-<h2 id="_4">相关<a class="headerlink" href="#_4" title="Permanent link"></a></h2>
+<h2 id="_5">相关<a class="headerlink" href="#_5" title="Permanent link"></a></h2>
 <ul>
 <li><a href="linear-independence.html">线性无关与线性相关</a></li>
 <li><a href="subspaces.html">子空间的判定</a></li>
