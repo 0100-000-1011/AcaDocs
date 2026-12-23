@@ -1,0 +1,29 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 300' width='560' height='300'>
+<defs><marker id='ar' markerWidth='8' markerHeight='8' refX='6' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6 Z' fill='#444'/></marker></defs>
+<rect width='560' height='300' fill='#ffffff'/>
+
+<line x1='30' y1='215' x2='180' y2='215' stroke='#444' stroke-width='1.2' marker-end='url(#ar)'/>
+<line x1='30' y1='215' x2='30' y2='88' stroke='#444' stroke-width='1.2' marker-end='url(#ar)'/>
+<path d='M32 208 C48 180 66 155 84 145 C98 138 114 139 128 150 C142 161 156 174 168 190' fill='none' stroke='#2563eb' stroke-width='2.2'/>
+<line x1='84' y1='215' x2='84' y2='141' stroke='#888' stroke-width='0.8' stroke-dasharray='4 3'/>
+<circle cx='84' cy='145' r='3.2' fill='#2563eb'/>
+<text x='37' y='112' font-family='Georgia,serif' font-size='13' fill='#444'>f(y)</text>
+<text x='84' y='62' font-family='Georgia,serif' font-size='12' fill='#444' text-anchor='middle'>y = x</text>
+<text x='105' y='246' font-family='Georgia,serif' font-size='13' fill='#1a1a1a' text-anchor='middle'>f 在 x 附近</text>
+<text x='105' y='266' font-family='Georgia,serif' font-size='11' fill='#666' text-anchor='middle'>窗口内 f ≈ f(x)</text>
+
+<line x1='205' y1='215' x2='355' y2='215' stroke='#444' stroke-width='1.2' marker-end='url(#ar)'/>
+<line x1='280' y1='215' x2='280' y2='90' stroke='#888' stroke-width='0.8' stroke-dasharray='4 3'/>
+<polygon points='266,215 280,95 294,215' fill='#dc2626' fill-opacity='0.18' stroke='#dc2626' stroke-width='1.4'/>
+<text x='298' y='92' font-family='Georgia,serif' font-size='12' fill='#444' text-anchor='start'>高 ≈ 1/ε</text>
+<text x='280' y='246' font-family='Georgia,serif' font-size='13' fill='#1a1a1a' text-anchor='middle'>δ_ε 的尖峰</text>
+<text x='280' y='266' font-family='Georgia,serif' font-size='11' fill='#666' text-anchor='middle'>宽 ε，面积恒为 1</text>
+
+<line x1='385' y1='215' x2='535' y2='215' stroke='#444' stroke-width='1.2' marker-end='url(#ar)'/>
+<line x1='460' y1='215' x2='460' y2='136' stroke='#888' stroke-width='0.8' stroke-dasharray='4 3'/>
+<path d='M424 172 L496 168' fill='none' stroke='#2563eb' stroke-width='1.6' stroke-dasharray='5 3'/>
+<polygon points='449,215 460,142 471,215' fill='#dc2626' fill-opacity='0.18' stroke='#dc2626' stroke-width='1.4'/>
+<text x='502' y='160' font-family='Georgia,serif' font-size='12' fill='#444' text-anchor='start'>f ≈ f(x)</text>
+<text x='460' y='246' font-family='Georgia,serif' font-size='13' fill='#1a1a1a' text-anchor='middle'>f 乘 δ</text>
+<text x='460' y='266' font-family='Georgia,serif' font-size='11' fill='#666' text-anchor='middle'>面积 ≈ f(x) · 1 = f(x)</text>
+</svg>

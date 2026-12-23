@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MAT2040 Assignment 4 – LIANG Shuyuan</title>
+<style>
+  :root{ --ink:#111; --soft:#5f5f5f; }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:#e9e9e6; color:var(--ink);
+    font-family:"Times New Roman",Times,"Songti SC",serif;
+    font-size:16.5px; line-height:1.6;
+  }
+  .sheet{
+    width:210mm; margin:0 auto; padding:18mm 17mm 16mm;
+    background:#fff; box-shadow:0 2px 14px rgba(0,0,0,.18);
+  }
+  .head{display:flex;justify-content:space-between;align-items:flex-start;}
+  .head .id{font-size:15px;line-height:1.75;}
+  .head .pg{font-size:15px;color:var(--soft);}
+  .rule{height:1.5px;background:var(--ink);margin:10px 0 20px;}
+
+  .q{margin:0 0 22px;}
+  .q > h3{font-size:16.5px;margin:0 0 6px;font-weight:700;}
+
+  p.l{margin:3px 0 3px 2.4em;text-indent:-1.1em;}
+  p.l2{margin:3px 0 3px 4.4em;text-indent:-1.2em;}
+
+  /* matrix = css grid, always aligned regardless of font metrics */
+  .ln{display:flex;flex-wrap:wrap;align-items:center;gap:.55em;margin:6px 0 6px 2.4em;}
+  .tag{white-space:nowrap;}
+  .mtx{
+    display:inline-grid;border-left:1.6px solid var(--ink);border-right:1.6px solid var(--ink);
+    padding:3px 9px;column-gap:1.5em;row-gap:2px;
+    font-size:15.5px;justify-items:center;
+  }
+  .c2{grid-template-columns:repeat(2,auto);}
+  .c3{grid-template-columns:repeat(3,auto);}
+  .c4{grid-template-columns:repeat(4,auto);}
+  .mtx span{line-height:1.25;white-space:nowrap;}
+  .op{color:var(--soft);font-size:14.5px;padding:0 .2em;}
+  em{font-style:italic;font-size:.7em;vertical-align:-.24em;letter-spacing:0;}
+  sup{font-size:.7em;vertical-align:.5em;line-height:0;}
+  .note{font-size:13.5px;color:var(--soft);}
+  .chk{color:#333;}
+  .blank{display:inline-block;min-width:60px;border-bottom:1px solid #999;}
+  @media print{
+    body{background:#fff;}
+    .sheet{width:auto;margin:0;padding:14mm;box-shadow:none;}
+    .q{page-break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <div class="head">
+    <div class="id">
+      Student ID: 126090395<br>
+      Name: LIANG ShuYuan<br>
+      MAT2040 Linear Algebra — Assignment 4
+    </div>
+    <div class="pg">Page 1</div>
+  </div>
+  <div class="rule"></div>
+
+  <!-- Q1 -->
+  <div class="q">
+    <h3>Question 1.</h3>
+    <p class="l">Q1: <span class="blank"></span> &nbsp;Q2: A &nbsp;Q3: D &nbsp;Q4: C &nbsp;Q5: C &nbsp;Q6: D &nbsp;Q7: B</p>
+  </div>
+
+  <!-- Q2 -->
+  <div class="q">
+    <h3>Question 2.</h3>
+    <p class="l">cos 2x = 2cos²x − 1 &nbsp;⇒&nbsp; cos²x = ½(1 + cos 2x) ∈ span{1, cos 2x}</p>
+    <p class="l">⇒ span{1, cos 2x, cos²x} = span{1, cos 2x}</p>
+    <p class="l">a·1 + b·cos 2x = 0 ⇒ (x=0) a+b=0, (x=π/2) a−b=0 ⇒ a=b=0 ⇒ LI</p>
+    <p class="l">Hence dim = 2.</p>
+  </div>
+
+  <!-- Q3 -->
+  <div class="q">
+    <h3>Question 3.</h3>
+    <p class="l">Let {u₁, …, u<em>k</em>}, {v₁, …, v<em>m</em>} be bases of U, V. Claim B = {u₁, …, u<em>k</em>, v₁, …, v<em>m</em>} is a basis of U + V.</p>
+    <p class="l">span: any u + v = Σα<em>i</em>u<em>i</em> + Σβ<em>j</em>v<em>j</em> ✓</p>
+    <p class="l">LI: Σα<em>i</em>u<em>i</em> + Σβ<em>j</em>v<em>j</em> = 0 ⇒ Σα<em>i</em>u<em>i</em> = −Σβ<em>j</em>v<em>j</em> ∈ U ∩ V = {0}</p>
+    <p class="l2">⇒ all α<em>i</em> = 0 ({u<em>i</em>} LI), all β<em>j</em> = 0 ({v<em>j</em>} LI)</p>
+    <p class="l">Hence dim(U + V) = k + m = dim U + dim V. ∎</p>
+  </div>
+
+  <!-- Q4 -->
+  <div class="q">
+    <h3>Question 4.</h3>
+    <p class="l">A = ([u₁]<em>E</em> [u₂]<em>E</em>) = (u₁ u₂), since [x]<em>E</em> = A[x]<em>u</em>.</p>
+    <div class="ln"><span class="tag">(a) A =</span>
+      <span class="mtx c2"><span>1</span><span>−1</span><span>1</span><span>1</span></span>
+      <span class="tag">(b) A =</span>
+      <span class="mtx c2"><span>1</span><span>2</span><span>2</span><span>5</span></span>
+      <span class="tag">(c) A =</span>
+      <span class="mtx c2"><span>0</span><span>1</span><span>1</span><span>0</span></span>
+    </div>
+  </div>
+
+  <!-- Q5 -->
+  <div class="q">
+    <h3>Question 5.</h3>
+    <p class="l">Transition matrix {e₁, e₂} → {u₁, u₂} = A⁻¹ (§12.2).</p>
+    <p class="l">(a) det A = 2:</p>
+    <div class="ln"><span class="tag">A⁻¹ = ½</span>
+      <span class="mtx c2"><span>1</span><span>1</span><span>−1</span><span>1</span></span>
+      <span class="tag">=</span>
+      <span class="mtx c2"><span>1/2</span><span>1/2</span><span>−1/2</span><span>1/2</span></span>
+    </div>
+    <p class="l">(b) det A = 1:</p>
+    <div class="ln"><span class="tag">A⁻¹ =</span>
+      <span class="mtx c2"><span>5</span><span>−2</span><span>−2</span><span>1</span></span>
+    </div>
+    <p class="l">(c) A² = I ⇒ A⁻¹ = A:</p>
+    <div class="ln"><span class="tag">A⁻¹ =</span>
+      <span class="mtx c2"><span>0</span><span>1</span><span>1</span><span>0</span></span>
+    </div>
+  </div>
+
+  <!-- Q6 -->
+  <div class="q">
+    <h3>Question 6.</h3>
+    <p class="l">S = ([w₁]<em>V</em> [w₂]<em>V</em>) ⇒ [w₁]<em>V</em> = (3, 1)ᵀ, [w₂]<em>V</em> = (5, −2)ᵀ</p>
+    <p class="l">⇒ w₁ = 3v₁ + v₂ = (3, 6)ᵀ + (2, 3)ᵀ = (5, 9)ᵀ</p>
+    <p class="l">⇒ w₂ = 5v₁ − 2v₂ = (5, 10)ᵀ − (4, 6)ᵀ = (1, 4)ᵀ</p>
+  </div>
+
+  <!-- Q7 -->
+  <div class="q">
+    <h3>Question 7.</h3>
+    <p class="l">(a) ax + b(x − 1) + c(x² + 1) = 0 ⇒ c = 0, a + b = 0, c − b = 0</p>
+    <p class="l2">⇒ c = 0 ⇒ b = 0 ⇒ a = 0 ⇒ LI; |B| = 3 = dim P₂ ⇒ basis of P₂</p>
+    <p class="l">(b) [x]<em>S</em> = (0, 1, 0)ᵀ, [x − 1]<em>S</em> = (−1, 1, 0)ᵀ, [x² + 1]<em>S</em> = (1, 0, 1)ᵀ:</p>
+    <div class="ln"><span class="tag">A =</span>
+      <span class="mtx c3"><span>0</span><span>−1</span><span>1</span><span>1</span><span>1</span><span>0</span><span>0</span><span>0</span><span>1</span></span>
+    </div>
+    <p class="l">(c) Gauss–Jordan on [A | I]:</p>
+    <div class="ln"><span class="tag">A⁻¹ =</span>
+      <span class="mtx c3"><span>1</span><span>1</span><span>−1</span><span>−1</span><span>0</span><span>1</span><span>0</span><span>0</span><span>1</span></span>
+    </div>
+    <p class="l">(d) [p]<em>S</em> = (1, 2, 1)ᵀ ⇒ [p]<em>B</em> = A⁻¹[p]<em>S</em> = (2, 0, 1)ᵀ</p>
+    <p class="l chk">Check: 2x + (x² + 1) = x² + 2x + 1 = p ✓</p>
+  </div>
+
+  <!-- Q8 -->
+  <div class="q">
+    <h3>Question 8.</h3>
+    <div class="ln"><span class="tag">(a) A =</span>
+      <span class="mtx c3"><span>1</span><span>3</span><span>2</span><span>2</span><span>1</span><span>4</span><span>4</span><span>7</span><span>8</span></span>
+      <span class="op">RREF →</span>
+      <span class="mtx c3"><span>1</span><span>0</span><span>2</span><span>0</span><span>1</span><span>0</span><span>0</span><span>0</span><span>0</span></span>
+      <span class="op">rank = 2</span>
+    </div>
+    <p class="l">Row: {(1, 0, 2)ᵀ, (0, 1, 0)ᵀ} &nbsp;&nbsp;Col: {(1, 2, 4)ᵀ, (3, 1, 7)ᵀ} &nbsp;&nbsp;Nul: {(−2, 0, 1)ᵀ}</p>
+
+    <div class="ln"><span class="tag">(b) A =</span>
+      <span class="mtx c4"><span>−3</span><span>1</span><span>3</span><span>4</span><span>1</span><span>2</span><span>−1</span><span>−2</span><span>−3</span><span>8</span><span>4</span><span>2</span></span>
+      <span class="op">RREF →</span>
+      <span class="mtx c4"><span>1</span><span>0</span><span>0</span><span>−10/7</span><span>0</span><span>1</span><span>0</span><span>−2/7</span><span>0</span><span>0</span><span>1</span><span>0</span></span>
+      <span class="op">rank = 3</span>
+    </div>
+    <p class="l">Row: {(1, 0, 0, −10/7)ᵀ, (0, 1, 0, −2/7)ᵀ, (0, 0, 1, 0)ᵀ}</p>
+    <p class="l">Col: {(−3, 1, −3)ᵀ, (1, 2, 8)ᵀ, (3, −1, 4)ᵀ} &nbsp;&nbsp;Nul: {(10, 2, 0, 7)ᵀ}</p>
+
+    <div class="ln"><span class="tag">(c) A =</span>
+      <span class="mtx c4"><span>1</span><span>3</span><span>−2</span><span>1</span><span>2</span><span>1</span><span>3</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span></span>
+      <span class="op">RREF →</span>
+      <span class="mtx c4"><span>1</span><span>0</span><span>0</span><span>−13/20</span><span>0</span><span>1</span><span>0</span><span>21/20</span><span>0</span><span>0</span><span>1</span><span>3/4</span></span>
+      <span class="op">rank = 3</span>
+    </div>
+    <p class="l">Row: {(1, 0, 0, −13/20)ᵀ, (0, 1, 0, 21/20)ᵀ, (0, 0, 1, 3/4)ᵀ}</p>
+    <p class="l">Col: {(1, 2, 3)ᵀ, (3, 1, 4)ᵀ, (−2, 3, 5)ᵀ} &nbsp;&nbsp;Nul: {(13, −21, −15, 20)ᵀ}</p>
+  </div>
+
+  <!-- Q9 -->
+  <div class="q">
+    <h3>Question 9.</h3>
+    <p class="l">A = (a₁ … a<em>n</em>), rank A = dim col(A) = n, and A has n columns ⇒ {a₁, …, a<em>n</em>} LI.</p>
+    <p class="l">y = Ax = x₁a₁ + … + x<em>n</em>a<em>n</em>; x ≠ 0 ⇒ ∃ x<em>j</em> ≠ 0 ⇒ nontrivial combination of LI vectors ⇒ y ≠ 0. ∎</p>
+  </div>
+
+  <!-- Q10 -->
+  <div class="q">
+    <h3>Question 10.</h3>
+    <p class="l">j-th column of A + B = a<em>j</em> + b<em>j</em> ∈ col(A) + col(B) ⇒ col(A + B) ⊆ col(A) + col(B).</p>
+    <p class="l">Bases {u₁, …, u<em>r</em>} of col(A), {v₁, …, v<em>s</em>} of col(B) ⇒ {u<em>i</em>, v<em>j</em>} spans col(A) + col(B), r + s vectors.</p>
+    <p class="l">⇒ rank(A + B) ≤ r + s = rank A + rank B. ∎</p>
+  </div>
+
+  <!-- Q11 -->
+  <div class="q">
+    <h3>Question 11.</h3>
+    <p class="l">(a) x ∈ Null(BA) ⇔ BAx = 0 ⇔ B(Ax) = 0 ⇔ Ax = B⁻¹0 = 0 ⇔ x ∈ Null(A)</p>
+    <p class="l">⇒ Null(BA) = Null(A) ⇒ rank(BA) = n − n(BA) = n − n(A) = rank A. ∎</p>
+    <p class="l">(b) rank(AC) = rank((AC)ᵀ) = rank(CᵀAᵀ) = rank(Aᵀ) = rank(A) (by (a), Cᵀ nonsingular). ∎</p>
+  </div>
+
+  <!-- Q12 -->
+  <div class="q">
+    <h3>Question 12.</h3>
+    <p class="l">(A − B)x = 0 ∀x ∈ Rⁿ; take x = e<em>j</em> ⇒ a<em>j</em> − b<em>j</em> = 0 ∀j ⇒ A = B. ∎</p>
+  </div>
+
+  <!-- Q13 -->
+  <div class="q">
+    <h3>Question 13.</h3>
+    <p class="l">(a) A = (y₁x &nbsp;y₂x&nbsp; … &nbsp;y<em>n</em>x) ⇒ every column ∈ span{x}; y ≠ 0 ⇒ ∃ y<em>j</em> ≠ 0 ⇒ y<em>j</em>x ≠ 0 ∈ col(A)</p>
+    <p class="l2">⇒ col(A) = span{x}, x ≠ 0 ⇒ {x} basis of col(A).</p>
+    <p class="l">i-th row = x<em>i</em>yᵀ; x ≠ 0 ⇒ ∃ x<em>i</em> ≠ 0 ⇒ row(A) = span{yᵀ} ⇒ {y} basis of row(A).</p>
+    <p class="l">(b) rank A = 1 ⇒ dim Null(A) = n − 1 (rank–nullity).</p>
+  </div>
+
+  <!-- Q14 -->
+  <div class="q">
+    <h3>Question 14.</h3>
+    <p class="l">(a) c<em>j</em> = A b<em>j</em> = b₁<em>j</em>a₁ + … + b<em>nj</em>a<em>n</em> ∈ col(A) ∀j ⇒ col(C) ⊆ col(A).</p>
+    <p class="l">(b) i-th row of C = α<em>i</em>ᵀB = a<em>i</em>₁β₁ᵀ + … + a<em>in</em>β<em>n</em>ᵀ ∈ row(B) ⇒ row(C) ⊆ row(B). ∎</p>
+  </div>
+
+  <div class="rule" style="margin-top:28px;"></div>
+  <p class="note">§10 basis / dimension / coordinate vectors · §11 null &amp; column space, rank–nullity · §12 row space, transition matrix, rank.</p>
+
+</div>
+</body>
+</html>

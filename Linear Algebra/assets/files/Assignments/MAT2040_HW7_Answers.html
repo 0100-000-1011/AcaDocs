@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MAT2040 Assignment 7 – LIANG Shuyuan</title>
+<style>
+  :root{ --ink:#111; --soft:#5f5f5f; }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:#e9e9e6; color:var(--ink);
+    font-family:"Times New Roman",Times,"Songti SC",serif;
+    font-size:16.5px; line-height:1.6;
+  }
+  .sheet{
+    width:210mm; margin:0 auto; padding:18mm 17mm 16mm;
+    background:#fff; box-shadow:0 2px 14px rgba(0,0,0,.18);
+  }
+  .head{display:flex;justify-content:space-between;align-items:flex-start;}
+  .head .id{font-size:15px;line-height:1.75;}
+  .head .pg{font-size:15px;color:var(--soft);}
+  .rule{height:1.5px;background:var(--ink);margin:10px 0 20px;}
+
+  .q{margin:0 0 22px;}
+  .q > h3{font-size:16.5px;margin:0 0 6px;font-weight:700;}
+
+  p.l{margin:3px 0 3px 2.4em;text-indent:-1.1em;}
+  p.l2{margin:3px 0 3px 4.4em;text-indent:-1.2em;}
+
+  .ln{display:flex;flex-wrap:wrap;align-items:center;gap:.55em;margin:6px 0 6px 2.4em;}
+  .tag{white-space:nowrap;}
+  .mtx{
+    display:inline-grid;border-left:1.6px solid var(--ink);border-right:1.6px solid var(--ink);
+    padding:3px 9px;column-gap:1.5em;row-gap:2px;
+    font-size:15.5px;justify-items:center;
+  }
+  .c2{grid-template-columns:repeat(2,auto);}
+  .c3{grid-template-columns:repeat(3,auto);}
+  .mtx span{line-height:1.25;white-space:nowrap;}
+  .op{color:var(--soft);font-size:14.5px;padding:0 .2em;}
+  em{font-style:italic;font-size:.7em;vertical-align:-.24em;letter-spacing:0;}
+  sup{font-size:.7em;vertical-align:.5em;line-height:0;}
+  sub{font-size:.72em;vertical-align:-.22em;line-height:0;}
+  .note{font-size:13.5px;color:var(--soft);}
+  .chk{color:#333;}
+  .plot{display:block;margin:8px 0 4px 2.4em;}
+  @media print{
+    body{background:#fff;}
+    .sheet{width:auto;margin:0;padding:14mm;box-shadow:none;}
+    .q{page-break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <div class="head">
+    <div class="id">
+      Student ID: 126090395<br>
+      Name: LIANG ShuYuan<br>
+      MAT2040 Linear Algebra — Assignment 7
+    </div>
+    <div class="pg">Page 1</div>
+  </div>
+  <div class="rule"></div>
+
+  <!-- Q1 -->
+  <div class="q">
+    <h3>Question 1.</h3>
+    <p class="l">Line: p(t) = (0, 1)<sup>T</sup> + t(1, 2)<sup>T</sup>, &nbsp;q = (5, 2)<sup>T</sup>.</p>
+    <p class="l">Closest ⇔ q − p(t) ⊥ (1, 2)<sup>T</sup> ⇒ (5 − t, 1 − 2t)·(1, 2) = 7 − 5t = 0 ⇒ t = 7/5.</p>
+    <p class="l">Hence p = (7/5, 19/5)<sup>T</sup>.</p>
+  </div>
+
+  <!-- Q2 -->
+  <div class="q">
+    <h3>Question 2.</h3>
+    <p class="l">Plane = (span{n})<sup>⊥</sup>, &nbsp;n = (2, 2, 1)<sup>T</sup>, &nbsp;q = (1, 1, 1)<sup>T</sup>.</p>
+    <p class="l">proj<sub>span{n}</sub> q = (q·n / ‖n‖<sup>2</sup>)n = (5/9)n ⇒ d = ‖(5/9)n‖ = (5/9)·3 = 5/3.</p>
+  </div>
+
+  <!-- Q3 -->
+  <div class="q">
+    <h3>Question 3.</h3>
+    <p class="l">Let β = ((a<sub>1</sub>·a<sub>2</sub>) / ‖a<sub>2</sub>‖<sup>2</sup>)a<sub>2</sub>, &nbsp;r = a<sub>1</sub> − β ⇒ r ⊥ a<sub>2</sub>, &nbsp;‖r‖ = h.</p>
+    <p class="l">(a) ‖a<sub>1</sub>‖<sup>2</sup> = β·β + ‖r‖<sup>2</sup> = (a<sub>1</sub><sup>T</sup>a<sub>2</sub>)<sup>2</sup>/‖a<sub>2</sub>‖<sup>2</sup> + h<sup>2</sup> ⇒ h<sup>2</sup>‖a<sub>2</sub>‖<sup>2</sup> = ‖a<sub>1</sub>‖<sup>2</sup>‖a<sub>2</sub>‖<sup>2</sup> − (a<sub>1</sub><sup>T</sup>a<sub>2</sub>)<sup>2</sup>.</p>
+    <p class="l">(b) Area(P) = h‖a<sub>2</sub>‖ ⇒ Area(P)<sup>2</sup> = ‖a<sub>1</sub>‖<sup>2</sup>‖a<sub>2</sub>‖<sup>2</sup> − (a<sub>1</sub><sup>T</sup>a<sub>2</sub>)<sup>2</sup>.</p>
+    <p class="l2">a<sub>1</sub> = (a, b)<sup>T</sup>, a<sub>2</sub> = (c, d)<sup>T</sup> ⇒ RHS = (a<sup>2</sup> + b<sup>2</sup>)(c<sup>2</sup> + d<sup>2</sup>) − (ac + bd)<sup>2</sup> = (ad − bc)<sup>2</sup> = (det A)<sup>2</sup>.</p>
+    <p class="l">Hence Area(P) = |det A|. ∎</p>
+  </div>
+
+  <!-- Q4 -->
+  <div class="q">
+    <h3>Question 4.</h3>
+    <p class="l">(a) y = (y<sub>1</sub>, y<sub>2</sub>, y<sub>3</sub>)<sup>T</sup> ∈ S<sup>⊥</sup> ⇔ y·x = y<sub>1</sub> − y<sub>2</sub> + y<sub>3</sub> = 0 ⇔ y = s(1, 1, 0)<sup>T</sup> + t(0, 1, 1)<sup>T</sup>.</p>
+    <p class="l2">Basis: {(1, 1, 0)<sup>T</sup>, (0, 1, 1)<sup>T</sup>}.</p>
+    <p class="l">(b) S: line through 0 in direction (1, −1, 1)<sup>T</sup>; &nbsp;S<sup>⊥</sup>: plane through 0 with equation y<sub>1</sub> − y<sub>2</sub> + y<sub>3</sub> = 0, perpendicular to that line.</p>
+  </div>
+
+  <!-- Q5 -->
+  <div class="q">
+    <h3>Question 5.</h3>
+    <p class="l">(a) Rows of A are x<sup>T</sup>, y<sup>T</sup> ⇒ z ∈ S<sup>⊥</sup> ⇔ z·x = z·y = 0 ⇔ Az = 0 ⇔ z ∈ N(A). Hence S<sup>⊥</sup> = N(A).</p>
+    <p class="l">(b) z<sub>1</sub> + 2z<sub>2</sub> + z<sub>3</sub> = 0, &nbsp;z<sub>1</sub> − z<sub>2</sub> + 2z<sub>3</sub> = 0 ⇒ z<sub>3</sub> = 3z<sub>2</sub>, &nbsp;z<sub>1</sub> = −5z<sub>2</sub>.</p>
+    <p class="l">Hence S<sup>⊥</sup> = span{(−5, 1, 3)<sup>T</sup>}.</p>
+  </div>
+
+  <!-- Q6 -->
+  <div class="q">
+    <h3>Question 6.</h3>
+    <p class="l">“⇒”: y ∈ S<sup>⊥</sup> and x<sub>i</sub> ∈ S ⇒ y ⊥ x<sub>i</sub>, i = 1, …, k.</p>
+    <p class="l">“⇐”: y ⊥ x<sub>i</sub> ∀i, &nbsp;s = Σα<sub>i</sub>x<sub>i</sub> ∈ S ⇒ y·s = Σα<sub>i</sub>(y·x<sub>i</sub>) = 0 ⇒ y ∈ S<sup>⊥</sup>. ∎</p>
+  </div>
+
+  <!-- Q7 -->
+  <div class="q">
+    <h3>Question 7.</h3>
+    <p class="l note">Q7(a): printed “Row(A)” must read Col(A): Ax ∈ R<sup>m</sup>, Row(A) ⊆ R<sup>n</sup>.</p>
+    <p class="l">(a) x ∈ Null(A<sup>T</sup>A) ⇒ A<sup>T</sup>Ax = 0 ⇒ A<sup>T</sup>(Ax) = 0 ⇒ Ax ∈ Null(A<sup>T</sup>); &nbsp;Ax ∈ Col(A) is immediate.</p>
+    <p class="l">(b) Ax = 0 ⇒ A<sup>T</sup>Ax = 0. Conversely A<sup>T</sup>Ax = 0 ⇒ ‖Ax‖<sup>2</sup> = x<sup>T</sup>A<sup>T</sup>Ax = 0 ⇒ Ax = 0. Hence Null(A<sup>T</sup>A) = Null(A).</p>
+    <p class="l">(c) Same nullity by (b), same number n of columns ⇒ rank(A<sup>T</sup>A) = rank(A).</p>
+    <p class="l">(d) A has independent columns ⇒ Null(A) = {0} ⇒ Null(A<sup>T</sup>A) = {0} ⇒ rank(A<sup>T</sup>A) = n ⇒ A<sup>T</sup>A nonsingular. ∎</p>
+  </div>
+
+  <!-- Q8 -->
+  <div class="q">
+    <h3>Question 8.</h3>
+    <p class="l">(a) A<sup>T</sup> = (xy<sup>T</sup> + yx<sup>T</sup>)<sup>T</sup> = yx<sup>T</sup> + xy<sup>T</sup> = A.</p>
+    <p class="l">(b) Az = x(y<sup>T</sup>z) + y(x<sup>T</sup>z). Since x, y are independent, Az = 0 ⇔ y<sup>T</sup>z = x<sup>T</sup>z = 0 ⇔ z ⊥ x, y ⇔ z ∈ S<sup>⊥</sup>. Hence N(A) = S<sup>⊥</sup>.</p>
+    <p class="l">(c) dim S = 2 ⇒ dim S<sup>⊥</sup> = n − 2 ⇒ by (b) nullity(A) = n − 2 ⇒ rank(A) = 2. ∎</p>
+  </div>
+
+  <!-- Q9 -->
+  <div class="q">
+    <h3>Question 9.</h3>
+    <p class="l">(a) y = a + bx, &nbsp;A = [(1, −1)<sup>T</sup>, (1, 0)<sup>T</sup>, (1, 1)<sup>T</sup>, (1, 2)<sup>T</sup>], &nbsp;b = (0, 1, 3, 9)<sup>T</sup>.</p>
+    <div class="ln"><span class="tag">A<sup>T</sup>A =</span>
+      <span class="mtx c2"><span>4</span><span>2</span><span>2</span><span>6</span></span>
+      <span class="op">,</span>
+      <span class="tag">A<sup>T</sup>b =</span>
+      <span class="mtx c2"><span>13</span><span>21</span></span>
+      <span class="tag">⇒ a = 9/5, &nbsp;b = 29/10.</span>
+    </div>
+    <p class="l">Hence the least-squares line is y = 9/5 + (29/10)x.</p>
+    <p class="l">(b) Data points: (−1, 0), (0, 1), (1, 3), (2, 9).</p>
+    <svg class="plot" width="420" height="245" viewBox="0 0 420 245" xmlns="http://www.w3.org/2000/svg">
+      <rect x="0" y="0" width="420" height="245" fill="#fff"/>
+      <line x1="55" y1="186.7" x2="405" y2="186.7" stroke="#111" stroke-width="1.2"/>
+      <line x1="184.4" y1="220" x2="184.4" y2="15" stroke="#111" stroke-width="1.2"/>
+      <polygon points="405,186.7 398,183.2 398,190.2" fill="#111"/>
+      <polygon points="184.4,15 180.9,22 187.9,22" fill="#111"/>
+      <g stroke="#777" stroke-width="1">
+        <line x1="98.1" y1="183.7" x2="98.1" y2="189.7"/><line x1="270.6" y1="183.7" x2="270.6" y2="189.7"/><line x1="356.9" y1="183.7" x2="356.9" y2="189.7"/>
+        <line x1="181.4" y1="153.3" x2="187.4" y2="153.3"/><line x1="181.4" y1="120" x2="187.4" y2="120"/><line x1="181.4" y1="86.7" x2="187.4" y2="86.7"/><line x1="181.4" y1="53.3" x2="187.4" y2="53.3"/><line x1="181.4" y1="20" x2="187.4" y2="20"/>
+      </g>
+      <g font-family="Times New Roman,serif" font-size="12" fill="#111">
+        <text x="94" y="203">−1</text><text x="178" y="203">0</text><text x="266" y="203">1</text><text x="352" y="203">2</text>
+        <text x="166" y="190">0</text><text x="164" y="157">2</text><text x="164" y="124">4</text><text x="164" y="91">6</text><text x="164" y="57">8</text><text x="159" y="24">10</text>
+        <text x="392" y="204">x</text><text x="190" y="24">y</text>
+        <text x="307" y="77" font-size="11">y = 9/5 + 29x/10</text>
+      </g>
+      <line x1="71" y1="220" x2="400" y2="35.8" stroke="#111" stroke-width="1.6"/>
+      <g fill="#111">
+        <circle cx="98.1" cy="186.7" r="3.4"/><circle cx="184.4" cy="170" r="3.4"/><circle cx="270.6" cy="136.7" r="3.4"/><circle cx="356.9" cy="36.7" r="3.4"/>
+      </g>
+    </svg>
+  </div>
+
+  <!-- Q10 -->
+  <div class="q">
+    <h3>Question 10.</h3>
+    <p class="l">rank(A) = n ⇒ A<sup>T</sup>A nonsingular (Q7(d)). Let B = (A<sup>T</sup>A)<sup>−1</sup>.</p>
+    <p class="l">(a) P<sup>2</sup> = ABA<sup>T</sup>ABA<sup>T</sup> = AB(A<sup>T</sup>A)BA<sup>T</sup> = ABA<sup>T</sup> = P.</p>
+    <p class="l">(b) Induct: P<sup>1</sup> = P; if P<sup>k</sup> = P then P<sup>k+1</sup> = P<sup>k</sup>P = P<sup>2</sup> = P. Hence P<sup>k</sup> = P ∀k ≥ 1.</p>
+    <p class="l">(c) (A<sup>T</sup>A)<sup>T</sup> = A<sup>T</sup>A ⇒ [(A<sup>T</sup>A)<sup>−1</sup>]<sup>T</sup> = (A<sup>T</sup>A)<sup>−1</sup> ⇒</p>
+    <p class="l2">P<sup>T</sup> = (A<sup>T</sup>)<sup>T</sup>[(A<sup>T</sup>A)<sup>−1</sup>]<sup>T</sup>A<sup>T</sup> = A(A<sup>T</sup>A)<sup>−1</sup>A<sup>T</sup> = P. ∎</p>
+  </div>
+
+  <!-- Q11 -->
+  <div class="q">
+    <h3>Question 11.</h3>
+    <p class="l">Circle: x<sup>2</sup> + y<sup>2</sup> + Dx + Ey + F = 0 ⇒ x<sub>i</sub>D + y<sub>i</sub>E + F = −(x<sub>i</sub><sup>2</sup> + y<sub>i</sub><sup>2</sup>).</p>
+    <div class="ln"><span class="tag">A =</span>
+      <span class="mtx c3"><span>−1</span><span>−2</span><span>1</span><span>0</span><span>2.4</span><span>1</span><span>1.1</span><span>−4</span><span>1</span><span>2.4</span><span>−1.6</span><span>1</span></span>
+      <span class="op">,</span>
+      <span class="tag">b =</span>
+      <span class="mtx c2"><span>−5</span><span>−5.76</span><span>−17.21</span><span>−8.32</span></span>
+    </div>
+    <p class="l">A<sup>T</sup>Ac = A<sup>T</sup>b, &nbsp;c = (D, E, F)<sup>T</sup>:</p>
+    <div class="ln"><span class="mtx c3"><span>7.97</span><span>−6.24</span><span>2.50</span><span>−6.24</span><span>28.32</span><span>−5.20</span><span>2.50</span><span>−5.20</span><span>4.00</span></span>
+      <span class="tag">c =</span>
+      <span class="mtx c2"><span>−33.899</span><span>78.328</span><span>−36.290</span></span>
+      <span class="tag">⇒ c ≈ (−1.151, 1.285, −6.682)<sup>T</sup>.</span>
+    </div>
+    <p class="l">Centre = (−D/2, −E/2) ≈ (0.575, −0.643); &nbsp;r = √((D<sup>2</sup> + E<sup>2</sup>)/4 − F) ≈ 2.725.</p>
+    <p class="l">Hence (x − 0.575)<sup>2</sup> + (y + 0.643)<sup>2</sup> ≈ 7.426.</p>
+  </div>
+
+  <!-- Q12 -->
+  <div class="q">
+    <h3>Question 12.</h3>
+    <p class="l note">C[0, 1] ⇒ a = 0, b = 1.</p>
+    <p class="l">(a) ⟨e<sup>x</sup>, e<sup>−x</sup>⟩ = ∫<sub>0</sub><sup>1</sup> 1 dx = 1.</p>
+    <p class="l">(b) ⟨x, sin πx⟩ = ∫<sub>0</sub><sup>1</sup> x sin πx dx = [−x cos πx/π + sin πx/π<sup>2</sup>]<sub>0</sub><sup>1</sup> = 1/π.</p>
+    <p class="l">(c) ⟨x<sup>2</sup>, x<sup>3</sup>⟩ = ∫<sub>0</sub><sup>1</sup> x<sup>5</sup> dx = 1/6.</p>
+  </div>
+
+  <!-- Q13 -->
+  <div class="q">
+    <h3>Question 13.</h3>
+    <p class="l">x<sub>i</sub> = −1, −1/2, 0, 1/2, 1.</p>
+    <p class="l">(a) ‖x‖ = (1 + 1/4 + 0 + 1/4 + 1)<sup>1/2</sup> = √(5/2) = √10/2.</p>
+    <p class="l">(b) ‖x<sup>2</sup>‖ = (1 + 1/16 + 0 + 1/16 + 1)<sup>1/2</sup> = √(33/16) = √33/4.</p>
+    <p class="l">(c) ‖x − x<sup>2</sup>‖ = [4 + 9/16 + 0 + 1/16 + 0]<sup>1/2</sup> = √(37/8) = √74/4.</p>
+  </div>
+
+  <!-- Q14 -->
+  <div class="q">
+    <h3>Question 14.</h3>
+    <p class="l">x ⊥ y ⇒ ⟨x, y⟩ = 0 ⇒</p>
+    <p class="l">d(x, y)<sup>2</sup> = ‖x − y‖<sup>2</sup> = ⟨x − y, x − y⟩ = ‖x‖<sup>2</sup> − 2⟨x, y⟩ + ‖y‖<sup>2</sup> = ‖x‖<sup>2</sup> + ‖y‖<sup>2</sup>.</p>
+    <p class="l">Hence d(x, y) = (‖x‖<sup>2</sup> + ‖y‖<sup>2</sup>)<sup>1/2</sup>. ∎</p>
+  </div>
+
+  <!-- Q15 -->
+  <div class="q">
+    <h3>Question 15.</h3>
+    <p class="l">‖u + v‖<sup>2</sup> + ‖u − v‖<sup>2</sup> = ⟨u + v, u + v⟩ + ⟨u − v, u − v⟩</p>
+    <p class="l2">= (‖u‖<sup>2</sup> + 2⟨u, v⟩ + ‖v‖<sup>2</sup>) + (‖u‖<sup>2</sup> − 2⟨u, v⟩ + ‖v‖<sup>2</sup>) = 2‖u‖<sup>2</sup> + 2‖v‖<sup>2</sup>. ∎</p>
+    <p class="l">In R<sup>2</sup>: u, v are adjacent sides of a parallelogram; u + v and u − v are its diagonals. The sum of the squares of the diagonals equals the sum of the squares of the four sides.</p>
+  </div>
+
+  <div class="rule" style="margin-top:28px;"></div>
+  <p class="note">§18.1 dot product &amp; projection · §18.2–18.4 orthogonality, S<sup>⊥</sup>, fundamental subspaces · §19.1–19.3 direct sum, least squares, normal equations, projection matrix · §20.1–20.2 inner product, norm, Pythagorean law. &nbsp;Q7(a) prints Row(A), which must be Col(A); Q12 prints ∫<sub>a</sub><sup>b</sup> on C[0, 1], taken as 0 to 1.</p>
+
+</div>
+</body>
+</html>
