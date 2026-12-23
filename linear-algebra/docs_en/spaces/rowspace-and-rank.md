@@ -24,15 +24,15 @@ Hence the recipe for a row-space basis: reduce $A$ to RREF $B$; the nonzero rows
 
 Take
 
-$$
+\[
 A=\begin{bmatrix}1&2&3\\2&4&7\\1&2&4\end{bmatrix}.
-$$
+\]
 
 After $R_2\to R_2-2R_1$ the second row becomes $(0,0,1)$, and after $R_3\to R_3-R_1$ the third becomes $(0,0,1)$; eliminating upward and clearing gives the RREF
 
-$$
+\[
 B=\begin{bmatrix}1&2&0\\0&0&1\\0&0&0\end{bmatrix}.
-$$
+\]
 
 There are two nonzero rows, so a basis of $\operatorname{row}(A)$ is $(1,2,0)^{T}$ and $(0,0,1)^{T}$, and $\operatorname{rank}(A)=2$. For the column space the pivots lie in columns 1 and 3, so columns 1 and 3 of $A$ form a basis, again of dimension 2 — the equality of row and column rank verified in miniature. Since $2<3=\min\{3,3\}$, the matrix is not of full rank, i.e. it is singular.
 

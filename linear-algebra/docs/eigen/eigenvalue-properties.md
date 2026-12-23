@@ -21,7 +21,9 @@
 
 **逆：$1/\lambda$。** 设 $A$ 非奇异、$Ax=\lambda x$。若 $\lambda=0$ 则 $Ax=0$ 有非零解，与可逆矛盾，故 $\lambda\ne0$。于是
 
-$$A^{-1}x=\frac{1}{\lambda}x,$$
+\[
+A^{-1}x=\frac{1}{\lambda}x,
+\]
 
 即 $A^{-1}$ 的特征值为 $1/\lambda$，特征向量相同。这也说明「$0$ 是特征值 $\iff$ $A$ 奇异」，是同一件事的两种说法。
 
@@ -29,7 +31,9 @@ $$A^{-1}x=\frac{1}{\lambda}x,$$
 
 **相似：特征多项式不变。** 若 $B=S^{-1}AS$，则
 
-$$p_B(\lambda)=\det(S^{-1}AS-\lambda I)=\det\big(S^{-1}(A-\lambda I)S\big)=\det(S^{-1})\det(A-\lambda I)\det(S)=\det(A-\lambda I)=p_A(\lambda).$$
+\[
+p_B(\lambda)=\det(S^{-1}AS-\lambda I)=\det\big(S^{-1}(A-\lambda I)S\big)=\det(S^{-1})\det(A-\lambda I)\det(S)=\det(A-\lambda I)=p_A(\lambda).
+\]
 
 所以相似矩阵有相同特征值、相同迹、相同行列式。反向不成立：特征多项式相同并不表示相似。
 
@@ -41,7 +45,9 @@ $$p_B(\lambda)=\det(S^{-1}AS-\lambda I)=\det\big(S^{-1}(A-\lambda I)S\big)=\det(
 
 取
 
-$$A=\begin{bmatrix}4&1\\ 2&3\end{bmatrix}.$$
+\[
+A=\begin{bmatrix}4&1\\ 2&3\end{bmatrix}.
+\]
 
 $p_A(\lambda)=\lambda^2-7\lambda+10$，根为 $\lambda_1=5$、$\lambda_2=2$。核对：$5+2=7=\operatorname{tr}A$，$5\cdot2=10=\det A=12-2$。
 

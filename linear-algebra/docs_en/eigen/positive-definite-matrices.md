@@ -22,7 +22,9 @@ For $S\subseteq\{1,\dots,n\}$, the submatrix $A_S$ formed from entries $a_{ij}$ 
 
 **The classification is entirely governed by eigenvalue signs.** By the spectral theorem $A=QDQ^T$; put $x=Qy$ to get $x^TAx=\sum_i\lambda_iy_i^2$, and $y$ ranges over $\mathbb{R}^n$ exactly when $x$ does. Hence
 
-$$A\succ0\iff\lambda_1,\dots,\lambda_n>0,\qquad A\succeq0\iff\lambda_i\ge0\ \forall i,$$
+\[
+A\succ0\iff\lambda_1,\dots,\lambda_n>0,\qquad A\succeq0\iff\lambda_i\ge0\ \forall i,
+\]
 
 with the negative cases analogous and indefiniteness equivalent to having both a positive and a negative eigenvalue. Taking $y=e_i$ supplies the converse half: if some $\lambda_i\le0$, the corresponding eigenvector breaks positive definiteness.
 
@@ -34,7 +36,9 @@ The practical value lies in the contrapositive: **if a single principal submatri
 
 **All leading principal minors positive is necessary and sufficient.** This is Sylvester's criterion: a symmetric $A$ is positive definite $\iff$ its $n$ leading principal minors
 
-$$\det A_{\{1\}},\ \det A_{\{1,2\}},\ \dots,\ \det A_{\{1,\dots,n\}}$$
+\[
+\det A_{\{1\}},\ \det A_{\{1,2\}},\ \dots,\ \det A_{\{1,\dots,n\}}
+\]
 
 are all positive. The word "leading" cannot be dropped. A test proceeds for $k=1,2,\dots,n$ and stops as soon as a value $\le0$ appears.
 
@@ -46,19 +50,25 @@ are all positive. The word "leading" cannot be dropped. A test proceeds for $k=1
 
 Take
 
-$$A=\begin{bmatrix}2&-1&0\\ -1&2&-1\\ 0&-1&2\end{bmatrix}.$$
+\[
+A=\begin{bmatrix}2&-1&0\\ -1&2&-1\\ 0&-1&2\end{bmatrix}.
+\]
 
 The leading minors: $\det A_{\{1\}}=2>0$; $\det A_{\{1,2\}}=2\cdot2-1=3>0$; $\det A=2(4-1)-(-1)(-2)=6-2=4>0$. All three positive, so $A\succ0$. (This is the one-dimensional discrete Laplacian, the energy matrix of the discretised heat equation, so its definiteness carries physical meaning.)
 
 Next,
 
-$$B=\begin{bmatrix}1&2\\ 2&1\end{bmatrix}.$$
+\[
+B=\begin{bmatrix}1&2\\ 2&1\end{bmatrix}.
+\]
 
 Since $\det B=1-4=-3<0$, the principal-minor test immediately shows $B$ is not positive definite; indeed its eigenvalues are $3$ and $-1$, so $B$ is indefinite.
 
 Finally a determinant trap:
 
-$$C=\begin{bmatrix}-1&0&0\\ 0&-2&0\\ 0&0&-3\end{bmatrix}.$$
+\[
+C=\begin{bmatrix}-1&0&0\\ 0&-2&0\\ 0&0&-3\end{bmatrix}.
+\]
 
 Here $\det C=-6$, but taking $S=\{1\}$ gives $\det C_{\{1\}}=-1\le0$, which settles the matter without any determinant computation. Work from the smallest minors upward: checking diagonal entries first usually ends the question in one step.
 

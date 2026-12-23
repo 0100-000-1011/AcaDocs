@@ -26,26 +26,26 @@ When $b=\begin{bmatrix}0\\ \vdots\\ 0\end{bmatrix}$, the system $Ax=b$ is **homo
 
 Consider the homogeneous system
 
-$$
+\[
 \begin{cases}
 x_1+x_2-x_3=0\\
 2x_1+x_2\quad\;\;=0
 \end{cases}
-$$
+\]
 
 with augmented matrix
 
-$$
+\[
 \begin{bmatrix}1&1&-1&0\\2&1&0&0\end{bmatrix}
 \xrightarrow{E_2\to E_2-2E_1}
 \begin{bmatrix}1&1&-1&0\\0&-1&2&0\end{bmatrix}.
-$$
+\]
 
 Reducing further to RREF gives $\begin{bmatrix}1&0&1&0\\0&1&-2&0\end{bmatrix}$. The pivots are in columns 1 and 2, so $x_1,x_2$ are basic and $x_3$ is free. Setting $x_3=t$ yields
 
-$$
+\[
 x_1=-t,\qquad x_2=2t,
-$$
+\]
 
 so the solution set is $\{t(-1,2,1)^T:t\in\mathbb{R}\}$—infinitely many solutions forming a line through the origin.
 

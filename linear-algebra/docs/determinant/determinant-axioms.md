@@ -25,7 +25,9 @@
 
 取 $A=\begin{bmatrix} 2 & 5 \\ 3 & 4 \end{bmatrix}$。它不是三角阵，但可用初等行变换化为上三角：$R_2\to R_2-\tfrac{3}{2}R_1$ 得 $\begin{bmatrix} 2 & 5 \\ 0 & 4-\tfrac{15}{2} \end{bmatrix}$。倍加变换不改变行列式，故由公理 1：
 
-$$\det(A)=2\cdot\left(4-\tfrac{15}{2}\right)=2\cdot\left(-\tfrac{7}{2}\right)=-7.$$
+\[
+\det(A)=2\cdot\left(4-\tfrac{15}{2}\right)=2\cdot\left(-\tfrac{7}{2}\right)=-7.
+\]
 
 验证乘法性：令 $B=\begin{bmatrix} 1 & 0 \\ 0 & 2 \end{bmatrix}$，则 $\det(B)=2$，且 $AB=\begin{bmatrix} 2 & 10 \\ 3 & 8 \end{bmatrix}$，其行列式为 $16-30=-14=\det(A)\det(B)$。
 

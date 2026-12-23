@@ -21,7 +21,11 @@ The axioms A1–A8 are not an arbitrary list; they abstract the operation laws a
 ## Examples
 
 Take $P_2=\{a_2x^2+a_1x+a_0\}$. For $f=a_2x^2+a_1x+a_0$ and $g=b_2x^2+b_1x+b_0$,
-$$f \boxplus g=(a_2+b_2)x^2+(a_1+b_1)x+(a_0+b_0) \in P_2,\qquad \alpha \boxtimes f=(\alpha a_2)x^2+(\alpha a_1)x+\alpha a_0 \in P_2.$$
+
+\[
+f \boxplus g=(a_2+b_2)x^2+(a_1+b_1)x+(a_0+b_0) \in P_2,\qquad \alpha \boxtimes f=(\alpha a_2)x^2+(\alpha a_1)x+\alpha a_0 \in P_2.
+\]
+
 Both results remain polynomials of degree at most two, so $P_2$ is closed. The zero element is $f\equiv 0$ and the inverse of $f$ negates its coefficients. Checking A1–A8, each is inherited from the field laws of the reals, so $P_2$ is a vector space. If instead we took the set of polynomials of degree *exactly* two, adding two such polynomials could cancel the quadratic term and break closure — so that set is not a vector space.
 
 ## Related

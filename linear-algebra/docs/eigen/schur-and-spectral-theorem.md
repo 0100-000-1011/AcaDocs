@@ -10,13 +10,17 @@
 
 对任意 $A\in\mathbb{R}^{n\times n}$，存在正交矩阵 $Q$ 与上三角矩阵 $R$ 使
 
-$$A=QRQ^T .$$
+\[
+A=QRQ^T .
+\]
 
 这叫 $A$ 的 **Schur 分解**（实 Schur 形式）。
 
 若 $A$ 还是**对称矩阵**（$A^T=A$），则存在正交矩阵 $Q$ 与对角矩阵 $D$ 使
 
-$$A=QDQ^T .$$
+\[
+A=QDQ^T .
+\]
 
 这叫 $A$ 的**正交对角化**，也就是对称矩阵的**谱定理**。注意 $Q^{-1}=Q^T$：与一般对角化 $A=XDX^{-1}$ 相比，这里要求相似变换矩阵本身是正交的。
 
@@ -24,7 +28,9 @@ $$A=QDQ^T .$$
 
 **Schur 的证明思路是归纳加正交相似。** 取 $A$ 的一个单位特征向量 $q_1$，补成标准正交基，组成正交矩阵 $Q_1=[q_1\ \cdots\ q_n]$。于是 $Q_1^TAQ_1$ 的第一列是 $Q_1^T(\lambda_1q_1)=\lambda_1Q_1^Tq_1=(\lambda_1,0,\dots,0)^T$，形状为
 
-$$Q_1^TAQ_1=\begin{bmatrix}\lambda_1&*\\ 0&A_1\end{bmatrix}.$$
+\[
+Q_1^TAQ_1=\begin{bmatrix}\lambda_1&*\\ 0&A_1\end{bmatrix}.
+\]
 
 对右下角的 $A_1$ 递归，就得到上三角。关键在于 $Q_1$ 正交，所以 $A$ 与 $Q_1^TAQ_1$ 相似，特征值不变；逐层剥下去，$R$ 的对角元正是全部特征值。
 
@@ -32,7 +38,9 @@ $$Q_1^TAQ_1=\begin{bmatrix}\lambda_1&*\\ 0&A_1\end{bmatrix}.$$
 
 **对称矩阵的不同特征值的特征向量自动正交。** 设 $Ax=\lambda x$、$Ay=\mu y$，$\lambda\ne\mu$。则
 
-$$\lambda\, x^Ty=(Ax)^Ty=x^TA^Ty=x^TAy=\mu\, x^Ty,$$
+\[
+\lambda\, x^Ty=(Ax)^Ty=x^TA^Ty=x^TAy=\mu\, x^Ty,
+\]
 
 故 $(\lambda-\mu)x^Ty=0$，因 $\lambda\ne\mu$ 得 $x^Ty=0$。这里 $A^T=A$ 是决定性的。所以对称矩阵的特征子空间两两正交，只需在每个子空间内部再做 Gram–Schmidt 即可整体标准正交化。
 
@@ -44,7 +52,9 @@ $$\lambda\, x^Ty=(Ax)^Ty=x^TA^Ty=x^TAy=\mu\, x^Ty,$$
 
 取
 
-$$A=\begin{bmatrix}2&1\\ 1&2\end{bmatrix},$$
+\[
+A=\begin{bmatrix}2&1\\ 1&2\end{bmatrix},
+\]
 
 对称。$p_A(\lambda)=(2-\lambda)^2-1=\lambda^2-4\lambda+3$，根为 $3,1$。
 
@@ -54,7 +64,9 @@ $$A=\begin{bmatrix}2&1\\ 1&2\end{bmatrix},$$
 
 两个特征向量本来正交（对称矩阵的性质），单位化后即标准正交。于是
 
-$$Q=\frac{1}{\sqrt2}\begin{bmatrix}1&1\\ 1&-1\end{bmatrix},\qquad D=\begin{bmatrix}3&0\\ 0&1\end{bmatrix}.$$
+\[
+Q=\frac{1}{\sqrt2}\begin{bmatrix}1&1\\ 1&-1\end{bmatrix},\qquad D=\begin{bmatrix}3&0\\ 0&1\end{bmatrix}.
+\]
 
 验算：$QDQ^T=\frac12\begin{bmatrix}1&1\\ 1&-1\end{bmatrix}\begin{bmatrix}3&0\\ 0&1\end{bmatrix}\begin{bmatrix}1&1\\ 1&-1\end{bmatrix}=\frac12\begin{bmatrix}3&1\\ 1&3\end{bmatrix}\begin{bmatrix}1&1\\ 1&-1\end{bmatrix}=\frac12\begin{bmatrix}4&2\\ 2&4\end{bmatrix}=\begin{bmatrix}2&1\\ 1&2\end{bmatrix}$，回到 $A$。
 

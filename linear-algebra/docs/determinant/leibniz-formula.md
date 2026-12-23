@@ -24,7 +24,9 @@
 
 三个排列对应的符号分别为：恒等 $\tau=+1$；$(\sigma_1,\sigma_2,\sigma_3)$ 中 $(2,1,3)$、$(1,3,2)$、$(3,2,1)$ 为奇排列，$(2,3,1)$、$(3,1,2)$ 为偶排列。逐项计算：
 
-$$\det(A)=1\cdot5\cdot10-1\cdot6\cdot8-2\cdot4\cdot10+2\cdot6\cdot7+3\cdot4\cdot8-3\cdot5\cdot7.$$
+\[
+\det(A)=1\cdot5\cdot10-1\cdot6\cdot8-2\cdot4\cdot10+2\cdot6\cdot7+3\cdot4\cdot8-3\cdot5\cdot7.
+\]
 
 即 $50-48-80+84+96-105=-3$，与按行展开得到的 $-3$ 一致。
 

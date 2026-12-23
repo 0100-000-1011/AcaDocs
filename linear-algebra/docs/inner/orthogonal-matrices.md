@@ -10,7 +10,9 @@
 
 若 $\{u_1,\dots,u_n\}$ 是 $\mathbb{R}^n$ 的标准正交基，令
 
-$$Q=[\,u_1\ \cdots\ u_n\,]\in\mathbb{R}^{n\times n},$$
+\[
+Q=[\,u_1\ \cdots\ u_n\,]\in\mathbb{R}^{n\times n},
+\]
 
 则称 $Q$ 为**正交矩阵**。
 
@@ -20,7 +22,9 @@ $$Q=[\,u_1\ \cdots\ u_n\,]\in\mathbb{R}^{n\times n},$$
 
 **判据：$Q^{-1}=Q^T$。** 由定义，$Q^TQ$ 的第 $(i,j)$ 元是 $\langle u_i,u_j\rangle=\delta_{ij}$，故
 
-$$Q^TQ=I ,$$
+\[
+Q^TQ=I ,
+\]
 
 即 $Q^{-1}=Q^T$。反过来，若 $Q^TQ=I$，则各列标准正交，是 $\mathbb{R}^n$ 的基，所以 $Q$ 正交。这条判据把正交性变成一个只需一次矩阵乘法的检验。
 
@@ -28,7 +32,9 @@ $$Q^TQ=I ,$$
 
 **保持内积。** 对任意 $x,y$：
 
-$$\langle Qx,Qy\rangle=(Qx)^T(Qy)=x^TQ^TQy=x^Ty=\langle x,y\rangle .$$
+\[
+\langle Qx,Qy\rangle=(Qx)^T(Qy)=x^TQ^TQy=x^Ty=\langle x,y\rangle .
+\]
 
 特别地取 $x=y$ 得 $\lVert Qx\rVert=\lVert x\rVert$：长度不变。几何上，正交变换就是刚体运动——旋转、反射，以及它们的复合。
 
@@ -40,17 +46,23 @@ $$\langle Qx,Qy\rangle=(Qx)^T(Qy)=x^TQ^TQy=x^Ty=\langle x,y\rangle .$$
 
 ## 例子
 
-$$Q=\frac{1}{\sqrt2}\begin{bmatrix}1&-1\\ 1&1\end{bmatrix}$$
+\[
+Q=\frac{1}{\sqrt2}\begin{bmatrix}1&-1\\ 1&1\end{bmatrix}
+\]
 
 是 $2\times2$ 的旋转 $45^\circ$。检验：
 
-$$Q^TQ=\frac12\begin{bmatrix}1&1\\ -1&1\end{bmatrix}\begin{bmatrix}1&-1\\ 1&1\end{bmatrix}=\frac12\begin{bmatrix}2&0\\ 0&2\end{bmatrix}=I .$$
+\[
+Q^TQ=\frac12\begin{bmatrix}1&1\\ -1&1\end{bmatrix}\begin{bmatrix}1&-1\\ 1&1\end{bmatrix}=\frac12\begin{bmatrix}2&0\\ 0&2\end{bmatrix}=I .
+\]
 
 $\det Q=\frac12(1\cdot1-(-1)\cdot1)=1$，确实是旋转。作用在 $x=(1,0)^T$ 上得 $Qx=\frac{1}{\sqrt2}(1,1)^T$，长度仍为 $1$，方向转了 $45^\circ$。
 
 再看
 
-$$P=\begin{bmatrix}1&0\\ 0&-1\end{bmatrix},$$
+\[
+P=\begin{bmatrix}1&0\\ 0&-1\end{bmatrix},
+\]
 
 列 $(1,0)^T,(0,-1)^T$ 标准正交，$\det P=-1$，它关于 $x$ 轴作反射。两个例子说明 $|\det Q|=1$ 还不够刻画「旋转」：符号才区分旋转与反射。
 

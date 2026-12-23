@@ -24,21 +24,21 @@ Finding bases takes two steps. Reduce $A$ to its RREF $B$ and let the pivot colu
 
 Take
 
-$$
+\[
 A=\begin{bmatrix}1&2&0&1\\0&0&1&3\\1&2&1&4\end{bmatrix}.
-$$
+\]
 
 After $R_3\to R_3-R_1$ the third row cancels against the second, and the RREF is
 
-$$
+\[
 B=\begin{bmatrix}1&2&0&1\\0&0&1&3\\0&0&0&0\end{bmatrix}.
-$$
+\]
 
 The pivots sit in columns 1 and 3, so a basis of $\operatorname{col}(A)$ is $\begin{bmatrix}1\\0\\1\end{bmatrix}$ and $\begin{bmatrix}0\\1\\1\end{bmatrix}$, giving dimension 2. In the null space $x_2$ and $x_4$ are free; putting $x_2=s$ and $x_4=t$ yields $x_1=-2s-t$ and $x_3=-3t$, so
 
-$$
+\[
 \mathbf{x}=s\begin{bmatrix}-2\\1\\0\\0\end{bmatrix}+t\begin{bmatrix}-1\\0\\-3\\1\end{bmatrix}.
-$$
+\]
 
 These two vectors form a basis of $\operatorname{null}(A)$, also of dimension 2.
 

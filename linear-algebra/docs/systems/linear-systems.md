@@ -10,13 +10,13 @@
 
 一个含 $m$ 个方程、$n$ 个未知数的**线性方程组**形如
 
-$$
+\[
 \begin{cases}
 a_{11}x_1+\cdots+a_{1n}x_n=b_1\\
 \quad\vdots\\
 a_{m1}x_1+\cdots+a_{mn}x_n=b_m
 \end{cases}
-$$
+\]
 
 称为 $m\times n$ 线性方程组；所有满足它的向量 $(x_1,\dots,x_n)$ 的集合称为**解集**。当 $m>n$ 时称方程组为**超定（overdetermined）**，当 $m<n$ 时称**欠定（underdetermined）**。
 
@@ -32,19 +32,19 @@ $$
 
 考察
 
-$$
+\[
 \begin{cases}
 x_1+2x_2=3\\
 2x_1+5x_2=8
 \end{cases}
-$$
+\]
 
 其系数矩阵与增广矩阵为
 
-$$
+\[
 A=\begin{bmatrix}1&2\\2&5\end{bmatrix},\qquad
 \tilde{A}=\begin{bmatrix}1&2&3\\2&5&8\end{bmatrix}.
-$$
+\]
 
 用 $E_2\to E_2-2E_1$ 把第二行化简，得 $\begin{bmatrix}1&2&3\\0&1&2\end{bmatrix}$，于是 $x_2=2$，回代得 $x_1=3-2\cdot 2=-1$，唯一解为 $(-1,2)^T$。整个过程只用到保持等价的行变换，故化简前后方程组同解。
 

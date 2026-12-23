@@ -26,27 +26,27 @@ If in addition: (i) each leading entry equals $1$ (such an entry is a **pivot**)
 
 Start from the augmented matrix
 
-$$
+\[
 \tilde{A}=\begin{bmatrix}1&2&1&4\\2&4&3&9\\0&1&1&3\end{bmatrix}
-$$
+\]
 
 and apply $E_2\to E_2-2E_1$:
 
-$$
+\[
 \begin{bmatrix}1&2&1&4\\0&0&1&1\\0&1&1&3\end{bmatrix}.
-$$
+\]
 
 Swapping the second and third rows gives the row echelon form
 
-$$
+\[
 \begin{bmatrix}1&2&1&4\\0&1&1&3\\0&0&1&1\end{bmatrix}.
-$$
+\]
 
 Now sweep backward: $E_2\to E_2-E_3$, $E_1\to E_1-E_3$, then $E_1\to E_1-2E_2$, producing the RREF
 
-$$
+\[
 \begin{bmatrix}1&0&0&1\\0&1&0&2\\0&0&1&1\end{bmatrix},
-$$
+\]
 
 so $x=(1,2,1)^T$.
 

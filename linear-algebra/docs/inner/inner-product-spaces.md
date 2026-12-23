@@ -18,13 +18,17 @@
 
 由此定义**范数**
 
-$$\lVert x\rVert=\sqrt{\langle x,x\rangle},$$
+\[
+\lVert x\rVert=\sqrt{\langle x,x\rangle},
+\]
 
 以及距离 $\lVert x-y\rVert$。由对称性与线性可得对第二变量也线性，所以内积实际上是双线性的。
 
 **$\mathbb{R}^n$ 上的标准内积**是 $\langle x,y\rangle=x^Ty$。**$C[a,b]$ 上的标准内积**是
 
-$$\langle f,g\rangle=\int_a^b f(x)g(x)\,dx,$$
+\[
+\langle f,g\rangle=\int_a^b f(x)g(x)\,dx,
+\]
 
 它把「函数」看成无穷维向量，积分充当求和。
 
@@ -34,13 +38,17 @@ $$\langle f,g\rangle=\int_a^b f(x)g(x)\,dx,$$
 
 **勾股定理在内积空间仍成立。** 若 $x\perp y$，则
 
-$$\lVert x+y\rVert^2=\lVert x\rVert^2+\lVert y\rVert^2 .$$
+\[
+\lVert x+y\rVert^2=\lVert x\rVert^2+\lVert y\rVert^2 .
+\]
 
 展开 $\langle x+y,x+y\rangle$ 即得，交叉项 $\langle x,y\rangle+\langle y,x\rangle=2\langle x,y\rangle=0$。
 
 **Cauchy–Schwarz 不等式。** 对一切 $x,y\in V$，
 
-$$-\lVert x\rVert\lVert y\rVert\le\langle x,y\rangle\le\lVert x\rVert\lVert y\rVert .$$
+\[
+-\lVert x\rVert\lVert y\rVert\le\langle x,y\rangle\le\lVert x\rVert\lVert y\rVert .
+\]
 
 它保证 $\langle x,y\rangle/(\lVert x\rVert\lVert y\rVert)$ 落在 $[-1,1]$，于是可以定义夹角 $\theta$ 为其余弦值等于该比值。等号成立当且仅当 $x,y$ 线性相关。
 
@@ -50,11 +58,15 @@ $$-\lVert x\rVert\lVert y\rVert\le\langle x,y\rangle\le\lVert x\rVert\lVert y\rV
 
 在 $C[0,1]$ 上取 $f(x)=1$、$g(x)=x$。
 
-$$\langle f,f\rangle=\int_0^1 1\,dx=1,\qquad \langle g,g\rangle=\int_0^1 x^2\,dx=\frac13,\qquad \langle f,g\rangle=\int_0^1 x\,dx=\frac12 .$$
+\[
+\langle f,f\rangle=\int_0^1 1\,dx=1,\qquad \langle g,g\rangle=\int_0^1 x^2\,dx=\frac13,\qquad \langle f,g\rangle=\int_0^1 x\,dx=\frac12 .
+\]
 
 于是 $\lVert f\rVert=1$，$\lVert g\rVert=1/\sqrt3$。检验 Cauchy–Schwarz：
 
-$$\frac12\le 1\cdot\frac{1}{\sqrt3}\approx 0.577,$$
+\[
+\frac12\le 1\cdot\frac{1}{\sqrt3}\approx 0.577,
+\]
 
 成立且不取等号，说明 $1$ 与 $x$ 在 $L^2$ 意义下不线性相关（当然）。
 

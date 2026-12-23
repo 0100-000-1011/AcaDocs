@@ -20,7 +20,9 @@ Keep $A_{ij}$ (a cofactor, a number) clearly distinct from the matrix entry $a_{
 
 The cofactor expansion theorem states that expansion along any row gives
 
-$$\det(A)=\sum_{j=1}^{n}a_{ij}A_{ij},$$
+\[
+\det(A)=\sum_{j=1}^{n}a_{ij}A_{ij},
+\]
 
 while expansion along any column gives $\det(A)=\sum_{i=1}^{n}a_{ij}A_{ij}$. Since $\det(A)=\det(A^T)$, the two directions agree; in practice choose the row or column with the most zeros to minimize work.
 
@@ -32,13 +34,17 @@ Compute $A=\begin{bmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 10 \end{bmatrix}$ t
 
 **Along the first row:**
 
-$$\det(A)=1\cdot\begin{vmatrix} 5 & 6 \\ 8 & 10 \end{vmatrix}-2\cdot\begin{vmatrix} 4 & 6 \\ 7 & 10 \end{vmatrix}+3\cdot\begin{vmatrix} 4 & 5 \\ 7 & 8 \end{vmatrix}.$$
+\[
+\det(A)=1\cdot\begin{vmatrix} 5 & 6 \\ 8 & 10 \end{vmatrix}-2\cdot\begin{vmatrix} 4 & 6 \\ 7 & 10 \end{vmatrix}+3\cdot\begin{vmatrix} 4 & 5 \\ 7 & 8 \end{vmatrix}.
+\]
 
 The three $2\times 2$ determinants are $50-48=2$, $40-42=-2$, and $32-35=-3$, so $\det(A)=1\cdot 2-2\cdot(-2)+3\cdot(-3)=2+4-9=-3$.
 
 **Along the third column:** its entries are $3,6,10$ with signs $+,-,+$:
 
-$$\det(A)=3\cdot\begin{vmatrix} 4 & 5 \\ 7 & 8 \end{vmatrix}-6\cdot\begin{vmatrix} 1 & 2 \\ 7 & 8 \end{vmatrix}+10\cdot\begin{vmatrix} 1 & 2 \\ 4 & 5 \end{vmatrix}=3\cdot(-3)-6\cdot(-6)+10\cdot(-3)=-3.$$
+\[
+\det(A)=3\cdot\begin{vmatrix} 4 & 5 \\ 7 & 8 \end{vmatrix}-6\cdot\begin{vmatrix} 1 & 2 \\ 7 & 8 \end{vmatrix}+10\cdot\begin{vmatrix} 1 & 2 \\ 4 & 5 \end{vmatrix}=3\cdot(-3)-6\cdot(-6)+10\cdot(-3)=-3.
+\]
 
 Both expansions agree, giving $-3$.
 

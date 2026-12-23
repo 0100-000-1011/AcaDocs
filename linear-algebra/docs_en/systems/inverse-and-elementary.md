@@ -24,9 +24,9 @@ The role of elementary matrices compresses into one sentence: **multiplying on t
 
 Take $A=\begin{bmatrix}1&2\\3&4\end{bmatrix}$ and work on $[A \mid I]$. First $R_2\to R_2-3R_1$ gives $\begin{bmatrix}1&2&1&0\\0&-2&-3&1\end{bmatrix}$; then $R_2\to-\frac{1}{2}R_2$ gives $\begin{bmatrix}1&2&1&0\\0&1&\frac{3}{2}&-\frac{1}{2}\end{bmatrix}$; finally $R_1\to R_1-2R_2$ gives $\begin{bmatrix}1&0&-2&1\\0&1&\frac{3}{2}&-\frac{1}{2}\end{bmatrix}$. The right half is
 
-$$
+\[
 A^{-1}=\begin{bmatrix}-2&1\\ \frac{3}{2}&-\frac{1}{2}\end{bmatrix},
-$$
+\]
 
 and $AA^{-1}=I$ is confirmed by direct multiplication. Writing the three operations as $E_1,E_2,E_3$, we have $E_3E_2E_1A=I$, so $A^{-1}=E_3E_2E_1$. The inverse is itself a product of elementary matrices, which is precisely why the condition $A\sim I$ can serve as an invertibility test.
 

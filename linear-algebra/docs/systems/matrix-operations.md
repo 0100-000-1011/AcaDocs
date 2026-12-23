@@ -14,9 +14,9 @@
 
 **矩阵乘法**：设 $A\in\mathbb{R}^{m\times n}$、$B\in\mathbb{R}^{n\times\ell}$。把 $B$ 按列写成 $B=[b_1\ \cdots\ b_\ell]$，则
 
-$$
+\[
 AB=A[b_1\ \cdots\ b_\ell]=[Ab_1\ \cdots\ Ab_\ell]\in\mathbb{R}^{m\times\ell}.
-$$
+\]
 
 其 $(i,j)$ 元由行向量与列向量的点积给出：若 $C=AB$，则 $c_{ij}=\bar{a}_i\cdot b_j=a_{i1}b_{1j}+\cdots+a_{in}b_{nj}$。
 
@@ -32,17 +32,17 @@ $$
 
 设 $A=\begin{bmatrix}1&2\\0&1\end{bmatrix}$，$B=\begin{bmatrix}0&1\\1&0\end{bmatrix}$，则
 
-$$
+\[
 AB=\begin{bmatrix}1\cdot0+2\cdot1&1\cdot1+2\cdot0\\0\cdot0+1\cdot1&0\cdot1+1\cdot0\end{bmatrix}
 =\begin{bmatrix}2&1\\1&0\end{bmatrix},
-$$
+\]
 
 而
 
-$$
+\[
 BA=\begin{bmatrix}0&1\\1&0\end{bmatrix}\begin{bmatrix}1&2\\0&1\end{bmatrix}
 =\begin{bmatrix}0&1\\1&2\end{bmatrix}.
-$$
+\]
 
 可见 $AB\ne BA$，说明矩阵乘法一般不满足交换律。
 

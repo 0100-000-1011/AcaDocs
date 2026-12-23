@@ -22,7 +22,9 @@
 
 **分类完全由特征值的符号决定。** 由谱定理 $A=QDQ^T$，令 $x=Qy$，则 $x^TAx=\sum_i\lambda_iy_i^2$，而 $y$ 跑遍 $\mathbb{R}^n$ 当且仅当 $x$ 跑遍。于是
 
-$$A\succ0\iff\lambda_1,\dots,\lambda_n>0,\qquad A\succeq0\iff\lambda_i\ge0\ \forall i,$$
+\[
+A\succ0\iff\lambda_1,\dots,\lambda_n>0,\qquad A\succeq0\iff\lambda_i\ge0\ \forall i,
+\]
 
 负定、半负定同理，不定则等价于「既有正特征值又有负特征值」。取 $y=e_i$ 得「$\Leftarrow$」中的一半：若某 $\lambda_i\le0$，取对应特征向量即破坏正定性。
 
@@ -34,7 +36,9 @@ $$A\succ0\iff\lambda_1,\dots,\lambda_n>0,\qquad A\succeq0\iff\lambda_i\ge0\ \for
 
 **顺序主子式全正则是充分且必要的。** 这是 Sylvester 判据：对称 $A$ 正定 $\iff$ 它的 $n$ 个顺序主子式
 
-$$\det A_{\{1\}},\ \det A_{\{1,2\}},\ \dots,\ \det A_{\{1,\dots,n\}}$$
+\[
+\det A_{\{1\}},\ \det A_{\{1,2\}},\ \dots,\ \det A_{\{1,\dots,n\}}
+\]
 
 全为正。注意「顺序」二字不可省：$\begin{bmatrix}0&0\\ 0&1\end{bmatrix}$ 的顺序主子式为 $0,0$，非正定；而有些矩阵所有 $2\times2$ 主子式为正、顺序主子式却出现负值。做检验时按 $k=1,2,\dots,n$ 逐个算，一旦出现 $\le0$ 即可停止。
 
@@ -46,19 +50,25 @@ $$\det A_{\{1\}},\ \det A_{\{1,2\}},\ \dots,\ \det A_{\{1,\dots,n\}}$$
 
 取
 
-$$A=\begin{bmatrix}2&-1&0\\ -1&2&-1\\ 0&-1&2\end{bmatrix}.$$
+\[
+A=\begin{bmatrix}2&-1&0\\ -1&2&-1\\ 0&-1&2\end{bmatrix}.
+\]
 
 顺序主子式：$\det A_{\{1\}}=2>0$；$\det A_{\{1,2\}}=2\cdot2-1=3>0$；$\det A=2(4-1)-(-1)(-2)=6-2=4>0$。三个全正，故 $A\succ0$。（这正是一维 Laplace 矩阵，离散热方程的能量矩阵，正定性有物理含义。）
 
 再取
 
-$$B=\begin{bmatrix}1&2\\ 2&1\end{bmatrix}.$$
+\[
+B=\begin{bmatrix}1&2\\ 2&1\end{bmatrix}.
+\]
 
 $\det B=1-4=-3<0$，由主子矩阵判别立刻知 $B$ 不正定；事实上特征值为 $3,-1$，$B$ 不定。
 
 最后看一个「行列式陷阱」：
 
-$$C=\begin{bmatrix}-1&0&0\\ 0&-2&0\\ 0&0&-3\end{bmatrix}.$$
+\[
+C=\begin{bmatrix}-1&0&0\\ 0&-2&0\\ 0&0&-3\end{bmatrix}.
+\]
 
 $\det C=-6$，但取 $S=\{1\}$ 得 $\det C_{\{1\}}=-1\le0$，直接否掉——不必算行列式也知道它不是正定。这个例子提醒我们，判别顺序应当从小到大：先看对角元，往往一步就能结束。
 

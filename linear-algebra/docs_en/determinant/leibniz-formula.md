@@ -16,7 +16,9 @@ Cofactor expansion is recursive, and expanding layer by layer is expensive. The 
 
 **The Leibniz formula.** For any $A\in\mathbb{R}^{n\times n}$,
 
-$$\det(A)=\sum_{\vec{\sigma}}f(\vec{\sigma}),$$
+\[
+\det(A)=\sum_{\vec{\sigma}}f(\vec{\sigma}),
+\]
 
 the sum running over all $n!$ permutations of $(1,\ldots,n)$. Each term takes exactly one entry from each column, and hence automatically one from each row as well, since $\vec{\sigma}$ is a bijection; the sign is $+1$ or $-1$ according to whether the permutation is even or odd.
 
@@ -28,7 +30,9 @@ Take $A=\begin{bmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 10 \end{bmatrix}$ and 
 
 The signs: the identity permutation has $\tau=+1$; among the others $(2,1,3)$, $(1,3,2)$, $(3,2,1)$ are odd while $(2,3,1)$, $(3,1,2)$ are even. Term by term,
 
-$$\det(A)=1\cdot5\cdot10-1\cdot6\cdot8-2\cdot4\cdot10+2\cdot6\cdot7+3\cdot4\cdot8-3\cdot5\cdot7 .$$
+\[
+\det(A)=1\cdot5\cdot10-1\cdot6\cdot8-2\cdot4\cdot10+2\cdot6\cdot7+3\cdot4\cdot8-3\cdot5\cdot7 .
+\]
 
 That is $50-48-80+84+96-105=-3$, matching the value from cofactor expansion.
 

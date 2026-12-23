@@ -9,11 +9,19 @@
 ## 定义
 
 设 $V,W$ 是向量空间。映射 $L:V\to W$ 称为**线性变换**，若对一切 $v_1,v_2\in V$ 与 $\alpha\in\mathbb{R}$ 有
-$$L(v_1+v_2)=L(v_1)+L(v_2),\qquad L(\alpha v)=\alpha L(v).$$
+
+\[
+L(v_1+v_2)=L(v_1)+L(v_2),\qquad L(\alpha v)=\alpha L(v).
+\]
+
 其中 $V$ 称为定义域，$W$ 称为陪域（§ 16.1）。
 
 这两条可以并成一条：$L$ 是线性变换，当且仅当对一切 $v_1,v_2$ 与 $\alpha_1,\alpha_2\in\mathbb{R}$ 有
-$$L(\alpha_1v_1+\alpha_2v_2)=\alpha_1L(v_1)+\alpha_2L(v_2)$$
+
+\[
+L(\alpha_1v_1+\alpha_2v_2)=\alpha_1L(v_1)+\alpha_2L(v_2)
+\]
+
 （§ 16.1）。取 $\alpha_1=\alpha_2=1$ 即得加法性；取 $v_2=\vec{0}_V$、$\alpha_2=0$ 即得齐性，这里用到 $L(\vec{0}_V)=\vec{0}_W$。反过来，对 $\alpha_1v_1+\alpha_2v_2$ 先用一次加法性再用两次齐性，就把两条合成了这一条。
 
 ## 要点与性质
@@ -21,7 +29,11 @@ $$L(\alpha_1v_1+\alpha_2v_2)=\alpha_1L(v_1)+\alpha_2L(v_2)$$
 最基本的一条是零元必须落到零元：$L(\vec{0}_V)=\vec{0}_W$（§ 16.3）。理由是 $L(\vec{0}_V)=L(\vec{0}_V+\vec{0}_V)=L(\vec{0}_V)+L(\vec{0}_V)$，两边同时减去 $L(\vec{0}_V)$ 即可。这条结论的实用价值在它的逆否形式：只要算出 $L(\vec{0})\ne\vec{0}_W$，就不必再验证别的，$L$ 一定不是线性的。
 
 线性性可以推广到任意有限线性组合：若 $u_1,\ldots,u_n\in V$，则
-$$L(\alpha_1u_1+\cdots+\alpha_nu_n)=\alpha_1L(u_1)+\cdots+\alpha_nL(u_n)$$
+
+\[
+L(\alpha_1u_1+\cdots+\alpha_nu_n)=\alpha_1L(u_1)+\cdots+\alpha_nL(u_n)
+\]
+
 （§ 16.3）。对 $n$ 归纳即可证得。这也解释了为什么"线性变换由它在基上的取值完全决定"——基的坐标一旦固定，所有像都被上式锁定。
 
 由 $v_1+v_2=\vec{0}_V$ 得 $L(v_1)+L(v_2)=\vec{0}_W$（§ 16.3），取 $v_2=-v_1$ 就是 $L(-v)=-L(v)$：线性变换自动保持逆元。复合与数乘也保持线性，故 $V\to W$ 的全体线性变换自身构成向量空间。
@@ -29,7 +41,11 @@ $$L(\alpha_1u_1+\cdots+\alpha_nu_n)=\alpha_1L(u_1)+\cdots+\alpha_nL(u_n)$$
 ## 例子
 
 设 $L:\mathbb{R}^3\to\mathbb{R}^2$ 由 $L(x,y,z)=(2x-y,\ x+3z)$ 给出，写成矩阵形式即
-$$L\begin{bmatrix}x\\y\\z\end{bmatrix}=\begin{bmatrix}2&-1&0\\1&0&3\end{bmatrix}\begin{bmatrix}x\\y\\z\end{bmatrix}.$$
+
+\[
+L\begin{bmatrix}x\\y\\z\end{bmatrix}=\begin{bmatrix}2&-1&0\\1&0&3\end{bmatrix}\begin{bmatrix}x\\y\\z\end{bmatrix}.
+\]
+
 矩阵乘法对加法与数乘线性，故 $L$ 是线性变换。取 $u=(1,0,2)$、$v=(0,3,-1)$，则 $L(u)=(2,7)$、$L(v)=(-3,-3)$；而 $2u-v=(2,-3,5)$ 给出 $L(2u-v)=(4+3,\ 2+15)=(7,17)$，与 $2L(u)-L(v)=(4,14)-(-3,-3)=(7,17)$ 一致。
 
 再看一个非线性的对照：$T(x,y)=(x^2,y)$。它满足 $T(\vec{0})=\vec{0}$，看似合格，但 $T(2,1)=(4,1)$ 而 $2T(1,1)=(2,2)$，齐性失败，所以 $T$ 不是线性变换。可见"零元映到零元"只是必要条件，不能单独作为判据。

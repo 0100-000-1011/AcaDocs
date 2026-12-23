@@ -18,11 +18,15 @@ Let $A\in\mathbb{R}^{n\times n}$.
 
 **Orthogonality of cofactors.** The key identity is
 
-$$\sum_{j=1}^{n}a_{ij}A_{kj}=\begin{cases}\det(A), & i=k,\\ 0, & i\ne k.\end{cases}$$
+\[
+\sum_{j=1}^{n}a_{ij}A_{kj}=\begin{cases}\det(A), & i=k,\\ 0, & i\ne k.\end{cases}
+\]
 
 For $i\ne k$ it equals the determinant of the matrix obtained by replacing row $k$ of $A$ with row $i$ (creating a repeated row), hence is zero. In matrix form this says
 
-$$A\,(\operatorname{adj}A)=\det(A)\,I.$$
+\[
+A\,(\operatorname{adj}A)=\det(A)\,I.
+\]
 
 **Inversion formula.** When $A$ is nonsingular, $A^{-1}=\frac{1}{\det(A)}\operatorname{adj}A$. The adjugate is handy for small matrices by hand; an alternative is the augmented elimination $[\,A\mid I\,]\sim[\,I\mid A^{-1}\,]$. From $A\,(\operatorname{adj}A)=\det A\,I$ one also derives **Cramer's rule**: for $Ax=b$, $x_i=\dfrac{\det(B_i)}{\det(A)}$, where $B_i$ is $A$ with column $i$ replaced by $b$.
 
@@ -30,7 +34,9 @@ $$A\,(\operatorname{adj}A)=\det(A)\,I.$$
 
 Take $A=\begin{bmatrix} 1 & 2 \\ 3 & 4 \end{bmatrix}$ and find its adjugate and inverse. The four cofactors are
 
-$$A_{11}=4,\quad A_{12}=-3,\quad A_{21}=-2,\quad A_{22}=1.$$
+\[
+A_{11}=4,\quad A_{12}=-3,\quad A_{21}=-2,\quad A_{22}=1.
+\]
 
 Hence $\operatorname{adj}A=\begin{bmatrix} A_{11} & A_{21} \\ A_{12} & A_{22} \end{bmatrix}=\begin{bmatrix} 4 & -2 \\ -3 & 1 \end{bmatrix}$. Checking, $A(\operatorname{adj}A)=\begin{bmatrix} 1 & 2 \\ 3 & 4 \end{bmatrix}\begin{bmatrix} 4 & -2 \\ -3 & 1 \end{bmatrix}=\begin{bmatrix} -2 & 0 \\ 0 & -2 \end{bmatrix}=\det(A)\,I$, where $\det(A)=1\cdot4-2\cdot3=-2$. Since $\det(A)=-2\ne0$, $A^{-1}=\frac{1}{-2}\begin{bmatrix} 4 & -2 \\ -3 & 1 \end{bmatrix}=\begin{bmatrix} -2 & 1 \\ \tfrac{3}{2} & -\tfrac{1}{2} \end{bmatrix}$.
 

@@ -9,7 +9,11 @@ Linear combinations can produce infinitely many vectors, but do all the vectors 
 ## Definitions
 
 Let $u_1,\ldots,u_n \in \mathbb{R}^m$. They are **linearly independent (LI)** if the homogeneous relation
-$$c_1u_1+\cdots+c_nu_n=0$$
+
+\[
+c_1u_1+\cdots+c_nu_n=0
+\]
+
 forces every coefficient to vanish, i.e. $c_1=c_2=\cdots=c_n=0$. Otherwise they are **linearly dependent (LD)**: some nontrivial choice of coefficients produces the zero vector.
 
 Equivalently, independence means the zero vector has a unique representation, while dependence means the zero vector admits a nontrivial combination.
@@ -17,7 +21,11 @@ Equivalently, independence means the zero vector has a unique representation, wh
 ## Key Points and Properties
 
 Dependence imposes structure inside the list. If $u_1,\ldots,u_n$ are linearly dependent, then for some $k \in \{1,\ldots,n\}$
-$$u_k=\sum_{j\ne k}\alpha_j u_j,\qquad \alpha_j \in \mathbb{R}.$$
+
+\[
+u_k=\sum_{j\ne k}\alpha_j u_j,\qquad \alpha_j \in \mathbb{R}.
+\]
+
 (§ 7.3). This translates "a nontrivial zero combination exists" into "a redundant vector exists," which is exactly what lets us shrink a spanning set.
 
 The most useful criterion connects to systems. For $A=\begin{bmatrix}a_1 & \cdots & a_n\end{bmatrix} \in \mathbb{R}^{m\times n}$, the columns $a_1,\ldots,a_n$ are linearly independent if and only if $Ax=0$ has the unique solution $x=0$ (§ 7.4). Thus independence reduces to reading off the solution set of a homogeneous system.

@@ -20,7 +20,9 @@
 
 余子式展开定理指出，沿任意一行展开都有
 
-$$\det(A)=\sum_{j=1}^{n}a_{ij}A_{ij},$$
+\[
+\det(A)=\sum_{j=1}^{n}a_{ij}A_{ij},
+\]
 
 沿任意一列展开则有 $\det(A)=\sum_{i=1}^{n}a_{ij}A_{ij}$。由于 $\det(A)=\det(A^T)$，行展开与列展开给出同一结果，实际计算时优先选取零元素最多的那一行或列，以减少工作量。
 
@@ -32,13 +34,17 @@ $$\det(A)=\sum_{j=1}^{n}a_{ij}A_{ij},$$
 
 **按第一行展开：**
 
-$$\det(A)=1\cdot\begin{vmatrix} 5 & 6 \\ 8 & 10 \end{vmatrix}-2\cdot\begin{vmatrix} 4 & 6 \\ 7 & 10 \end{vmatrix}+3\cdot\begin{vmatrix} 4 & 5 \\ 7 & 8 \end{vmatrix}.$$
+\[
+\det(A)=1\cdot\begin{vmatrix} 5 & 6 \\ 8 & 10 \end{vmatrix}-2\cdot\begin{vmatrix} 4 & 6 \\ 7 & 10 \end{vmatrix}+3\cdot\begin{vmatrix} 4 & 5 \\ 7 & 8 \end{vmatrix}.
+\]
 
 三个二阶行列式分别为 $50-48=2$，$40-42=-2$，$32-35=-3$，故 $\det(A)=1\cdot 2-2\cdot(-2)+3\cdot(-3)=2+4-9=-3$。
 
 **按第三列展开：** 列元素为 $3,6,10$，符号依次为 $+,-,+$：
 
-$$\det(A)=3\cdot\begin{vmatrix} 4 & 5 \\ 7 & 8 \end{vmatrix}-6\cdot\begin{vmatrix} 1 & 2 \\ 7 & 8 \end{vmatrix}+10\cdot\begin{vmatrix} 1 & 2 \\ 4 & 5 \end{vmatrix}=3\cdot(-3)-6\cdot(-6)+10\cdot(-3)=-3.$$
+\[
+\det(A)=3\cdot\begin{vmatrix} 4 & 5 \\ 7 & 8 \end{vmatrix}-6\cdot\begin{vmatrix} 1 & 2 \\ 7 & 8 \end{vmatrix}+10\cdot\begin{vmatrix} 1 & 2 \\ 4 & 5 \end{vmatrix}=3\cdot(-3)-6\cdot(-6)+10\cdot(-3)=-3.
+\]
 
 两种展开结果一致，均为 $-3$。
 

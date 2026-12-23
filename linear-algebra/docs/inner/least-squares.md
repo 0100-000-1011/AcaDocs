@@ -10,7 +10,9 @@ $Ax=b$ 未必有解。最小二乘处理的是「无解时怎么办」：找一�
 
 对 $Ax=b$，用近似解 $\hat x$ 代入后，
 
-$$r(\hat x)=b-A\hat x$$
+\[
+r(\hat x)=b-A\hat x
+\]
 
 称为**残差**（residual）。使 $\lVert r(\hat x)\rVert$ 取最小的 $\hat x$ 称为**最小二乘解**（LS solution）。
 
@@ -18,7 +20,9 @@ $$r(\hat x)=b-A\hat x$$
 
 **正交条件等价于最小。** 若 $x^*$ 满足
 
-$$r(x^*)\perp \operatorname{col}(A),$$
+\[
+r(x^*)\perp \operatorname{col}(A),
+\]
 
 即 $r(x^*)\perp y$ 对一切 $y\in\operatorname{col}(A)$ 成立，则 $\lVert r(x^*)\rVert\le\lVert r(\hat x)\rVert$ 对一切 $\hat x$ 成立。几何上，$\operatorname{col}(A)$ 中离 $b$ 最近的点就是 $b$ 在其上的正交投影，而最近点的判定正是「残差垂直于该子空间」。
 
@@ -26,7 +30,9 @@ $$r(x^*)\perp \operatorname{col}(A),$$
 
 **正规方程。** 最小二乘解由
 
-$$A^TAx=A^Tb$$
+\[
+A^TAx=A^Tb
+\]
 
 给出，这条方程称为**正规方程**（normal equation）。推导一行就够：$r\perp\operatorname{col}(A)$ 意味着 $A^T(b-Ax)=0$，即 $A^Tb=A^TAx$。
 
@@ -35,12 +41,18 @@ $$A^TAx=A^Tb$$
 **唯一性取决于秩。** 设 $A\in\mathbb{R}^{m\times n}$：
 
 - 若 $\operatorname{rank}(A)=n$（列满秩），$A^TA$ 可逆，$x^*$ 唯一，且
-  $$x^*=(A^TA)^{-1}A^Tb;$$
+  
+\[
+x^*=(A^TA)^{-1}A^Tb;
+\]
+
 - 若 $\operatorname{rank}(A)<n$，$x^*$ 不唯一，但所有解给出同一个 $Ax^*$。
 
 **投影矩阵。** 列满秩时，拟合向量为
 
-$$Ax^*=Pb,\qquad P=A(A^TA)^{-1}A^T .$$
+\[
+Ax^*=Pb,\qquad P=A(A^TA)^{-1}A^T .
+\]
 
 $P$ 把 $\mathbb{R}^m$ 投到 $\operatorname{col}(A)$ 上，满足 $P^k=P$（幂等），且 $P^T=P$（对称）。幂等的含义是「投两次与投一次一样」，这正是投影的定义性质。
 
@@ -48,11 +60,15 @@ $P$ 把 $\mathbb{R}^m$ 投到 $\operatorname{col}(A)$ 上，满足 $P^k=P$（幂
 
 设
 
-$$A=\begin{bmatrix}1\\1\\1\end{bmatrix},\qquad b=\begin{bmatrix}1\\2\\4\end{bmatrix}.$$
+\[
+A=\begin{bmatrix}1\\1\\1\end{bmatrix},\qquad b=\begin{bmatrix}1\\2\\4\end{bmatrix}.
+\]
 
 这是用常数 $\hat x$ 去拟合三个观测值。正规方程：
 
-$$A^TA=3,\qquad A^Tb=7 \Rightarrow 3x=7 \Rightarrow x^*=\frac73 .$$
+\[
+A^TA=3,\qquad A^Tb=7 \Rightarrow 3x=7 \Rightarrow x^*=\frac73 .
+\]
 
 拟合值 $Ax^*=(7/3,7/3,7/3)^T$，残差 $(1-7/3,\,2-7/3,\,4-7/3)^T=(-4/3,-1/3,5/3)^T$。检验正交性：$A^Tr=-\frac43-\frac13+\frac53=0$，符合。
 

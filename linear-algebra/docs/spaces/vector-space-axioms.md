@@ -21,7 +21,11 @@ $\mathbb{R}^n$ 的代数运算只是众多例子之一。把那些真正起作�
 ## 例子
 
 取 $P_2=\{a_2x^2+a_1x+a_0\}$。任取 $f=a_2x^2+a_1x+a_0$ 与 $g=b_2x^2+b_1x+b_0$，则
-$$f \boxplus g=(a_2+b_2)x^2+(a_1+b_1)x+(a_0+b_0) \in P_2,\qquad \alpha \boxtimes f=(\alpha a_2)x^2+(\alpha a_1)x+\alpha a_0 \in P_2.$$
+
+\[
+f \boxplus g=(a_2+b_2)x^2+(a_1+b_1)x+(a_0+b_0) \in P_2,\qquad \alpha \boxtimes f=(\alpha a_2)x^2+(\alpha a_1)x+\alpha a_0 \in P_2.
+\]
+
 两者仍是不超过二次的多项式，故 $P_2$ 封闭。零元取 $f\equiv 0$，$f$ 的逆元为系数取负的多项式。逐一核对 A1–A8 均可由实数的运算律继承，故 $P_2$ 是向量空间。注意若把集合换成"次数恰为 2"的多项式，则两个二次式相加可能消去二次项，封闭性被破坏，因此它不构成向量空间。
 
 ## 相关

@@ -10,13 +10,17 @@
 
 给定点 $(x_1,y_1),\dots,(x_n,y_n)$，要直线 $y=ax+b$ 尽量贴近它们。定义残差向量
 
-$$r=\begin{bmatrix}y_1\\ \vdots\\ y_n\end{bmatrix}-\begin{bmatrix}ax_1+b\\ \vdots\\ ax_n+b\end{bmatrix},$$
+\[
+r=\begin{bmatrix}y_1\\ \vdots\\ y_n\end{bmatrix}-\begin{bmatrix}ax_1+b\\ \vdots\\ ax_n+b\end{bmatrix},
+\]
 
 并让 $\lVert r\rVert$ 最小。这就是**线性拟合**（linear fitting）。
 
 把它放进 $Ax=\beta$ 的框架：取
 
-$$A=\begin{bmatrix}x_1 & 1\\ \vdots & \vdots\\ x_n & 1\end{bmatrix},\qquad c=\begin{bmatrix}a\\ b\end{bmatrix},\qquad \beta=\begin{bmatrix}y_1\\ \vdots\\ y_n\end{bmatrix},$$
+\[
+A=\begin{bmatrix}x_1 & 1\\ \vdots & \vdots\\ x_n & 1\end{bmatrix},\qquad c=\begin{bmatrix}a\\ b\end{bmatrix},\qquad \beta=\begin{bmatrix}y_1\\ \vdots\\ y_n\end{bmatrix},
+\]
 
 于是 $Ac$ 正是拟合值向量，最小化 $\lVert \beta-Ac\rVert$ 就是最小二乘。
 
@@ -26,12 +30,19 @@ $$A=\begin{bmatrix}x_1 & 1\\ \vdots & \vdots\\ x_n & 1\end{bmatrix},\qquad c=\be
 
 把正规方程写开，得到中学里熟悉的两条：
 
-$$\left(\sum x_i^2\right)a+\left(\sum x_i\right)b=\sum x_iy_i,$$
-$$\left(\sum x_i\right)a+k\,b=\sum y_i .$$
+\[
+\left(\sum x_i^2\right)a+\left(\sum x_i\right)b=\sum x_iy_i,
+\]
+
+\[
+\left(\sum x_i\right)a+k\,b=\sum y_i .
+\]
 
 它们的解就是
 
-$$a=\frac{k\sum x_iy_i-\left(\sum x_i\right)\left(\sum y_i\right)}{k\sum x_i^2-\left(\sum x_i\right)^2},\qquad b=\bar y-a\bar x,$$
+\[
+a=\frac{k\sum x_iy_i-\left(\sum x_i\right)\left(\sum y_i\right)}{k\sum x_i^2-\left(\sum x_i\right)^2},\qquad b=\bar y-a\bar x,
+\]
 
 其中 $\bar x,\bar y$ 是平均值。所以最小二乘直线必过点 $(\bar x,\bar y)$，这是个好用的自检。
 
@@ -41,11 +52,15 @@ $$a=\frac{k\sum x_iy_i-\left(\sum x_i\right)\left(\sum y_i\right)}{k\sum x_i^2-\
 
 四个点 $(0,1),(1,2),(2,4),(3,5)$。
 
-$$\textstyle\sum x_i=6,\ \sum y_i=12,\ \sum x_i^2=14,\ \sum x_iy_i=0+2+8+15=25,\ k=4 .$$
+\[
+\textstyle\sum x_i=6,\ \sum y_i=12,\ \sum x_i^2=14,\ \sum x_iy_i=0+2+8+15=25,\ k=4 .
+\]
 
 于是
 
-$$a=\frac{4\cdot 25-6\cdot 12}{4\cdot 14-36}=\frac{100-72}{56-36}=\frac{28}{20}=1.4,\qquad b=3-1.4\cdot 1.5=0.9 .$$
+\[
+a=\frac{4\cdot 25-6\cdot 12}{4\cdot 14-36}=\frac{100-72}{56-36}=\frac{28}{20}=1.4,\qquad b=3-1.4\cdot 1.5=0.9 .
+\]
 
 拟合直线 $y=1.4x+0.9$。检验过均值点：$\bar x=1.5$，$\bar y=3$，$1.4(1.5)+0.9=3$，吻合。
 

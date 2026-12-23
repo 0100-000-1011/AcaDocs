@@ -10,13 +10,17 @@ Multiplication by $A$ usually changes both the length and the direction of a vec
 
 Let $A\in\mathbb{R}^{n\times n}$. If there is a **nonzero** $x\in\mathbb{R}^n$ and a real number $\lambda$ with
 
-$$Ax=\lambda x,$$
+\[
+Ax=\lambda x,
+\]
 
 then $\lambda$ is an **eigenvalue** of $A$ and $x$ is an **eigenvector** of $A$ associated with $\lambda$.
 
 Rearrange: $(A-\lambda I)x=0$, so $x\in\operatorname{Null}(A-\lambda I)$. A nonzero solution exists exactly when $A-\lambda I$ is singular, i.e.
 
-$$\det(A-\lambda I)=0 .$$
+\[
+\det(A-\lambda I)=0 .
+\]
 
 This is the **characteristic equation** of $A$; the left side $\det(A-\lambda I)$ is the **characteristic polynomial** $p_A(\lambda)$, a polynomial of degree $n$ in $\lambda$.
 
@@ -36,7 +40,9 @@ This is the **characteristic equation** of $A$; the left side $\det(A-\lambda I)
 
 Take
 
-$$A=\begin{bmatrix}3&1\\ 0&2\end{bmatrix}.$$
+\[
+A=\begin{bmatrix}3&1\\ 0&2\end{bmatrix}.
+\]
 
 For an upper triangular matrix the eigenvalues are the diagonal entries: $\lambda_1=3$, $\lambda_2=2$. The characteristic equation confirms it: $\det(A-\lambda I)=(3-\lambda)(2-\lambda)$ has roots $3$ and $2$. The trace is $5=3+2$ and the determinant is $6=3\cdot2$, so both checks pass.
 
@@ -48,7 +54,9 @@ The eigenspace for $\lambda=3$ is the $x$-axis and the one for $\lambda=2$ is th
 
 Now a counterexample:
 
-$$B=\begin{bmatrix}1&1\\ 0&1\end{bmatrix}.$$
+\[
+B=\begin{bmatrix}1&1\\ 0&1\end{bmatrix}.
+\]
 
 Here $p_B(\lambda)=(1-\lambda)^2$, so $\lambda=1$ is a double root. But $B-I=\begin{bmatrix}0&1\\ 0&0\end{bmatrix}$ has null space $\operatorname{span}\{(1,0)^T\}$ only, so the geometric multiplicity is $1<2$. Two independent eigenvectors cannot be found and $B$ is not diagonalizable.
 

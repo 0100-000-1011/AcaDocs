@@ -14,9 +14,9 @@ A **column vector** $a=\begin{bmatrix}a_1\\ \vdots\\ a_n\end{bmatrix}$ lies in $
 
 **Matrix multiplication**: for $A\in\mathbb{R}^{m\times n}$ and $B\in\mathbb{R}^{n\times\ell}$, writing $B$ by columns as $B=[b_1\ \cdots\ b_\ell]$, define
 
-$$
+\[
 AB=A[b_1\ \cdots\ b_\ell]=[Ab_1\ \cdots\ Ab_\ell]\in\mathbb{R}^{m\times\ell}.
-$$
+\]
 
 Its $(i,j)$ entry is a row-column dot product: if $C=AB$ then $c_{ij}=\bar{a}_i\cdot b_j=a_{i1}b_{1j}+\cdots+a_{in}b_{nj}$.
 
@@ -32,17 +32,17 @@ Its $(i,j)$ entry is a row-column dot product: if $C=AB$ then $c_{ij}=\bar{a}_i\
 
 Let $A=\begin{bmatrix}1&2\\0&1\end{bmatrix}$ and $B=\begin{bmatrix}0&1\\1&0\end{bmatrix}$. Then
 
-$$
+\[
 AB=\begin{bmatrix}1\cdot0+2\cdot1&1\cdot1+2\cdot0\\0\cdot0+1\cdot1&0\cdot1+1\cdot0\end{bmatrix}
 =\begin{bmatrix}2&1\\1&0\end{bmatrix},
-$$
+\]
 
 whereas
 
-$$
+\[
 BA=\begin{bmatrix}0&1\\1&0\end{bmatrix}\begin{bmatrix}1&2\\0&1\end{bmatrix}
 =\begin{bmatrix}0&1\\1&2\end{bmatrix}.
-$$
+\]
 
 Since $AB\ne BA$, matrix multiplication is generally not commutative.
 

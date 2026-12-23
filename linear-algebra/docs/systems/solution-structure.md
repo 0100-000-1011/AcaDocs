@@ -26,26 +26,26 @@
 
 考察齐次方程组
 
-$$
+\[
 \begin{cases}
 x_1+x_2-x_3=0\\
 2x_1+x_2\quad\;\;=0
 \end{cases}
-$$
+\]
 
 增广矩阵为
 
-$$
+\[
 \begin{bmatrix}1&1&-1&0\\2&1&0&0\end{bmatrix}
 \xrightarrow{E_2\to E_2-2E_1}
 \begin{bmatrix}1&1&-1&0\\0&-1&2&0\end{bmatrix}.
-$$
+\]
 
 继续化到 RREF，得 $\begin{bmatrix}1&0&1&0\\0&1&-2&0\end{bmatrix}$。主元在第 1、2 列，故 $x_1,x_2$ 是主变量，$x_3$ 是自由变量。令 $x_3=t$，则
 
-$$
+\[
 x_1=-t,\qquad x_2=2t,
-$$
+\]
 
 解集为 $\{t(-1,2,1)^T:t\in\mathbb{R}\}$，即无穷多个解，且构成一条过原点的直线。
 

@@ -25,7 +25,9 @@ It is worth stressing that the two axioms determine $\det$ uniquely. Every other
 
 Let $A=\begin{bmatrix} 2 & 5 \\ 3 & 4 \end{bmatrix}$. It is not triangular, but the row operation $R_2\to R_2-\tfrac{3}{2}R_1$ turns it into $\begin{bmatrix} 2 & 5 \\ 0 & 4-\tfrac{15}{2} \end{bmatrix}$. A row addition leaves the determinant unchanged, so by Axiom 1,
 
-$$\det(A)=2\cdot\left(4-\tfrac{15}{2}\right)=2\cdot\left(-\tfrac{7}{2}\right)=-7.$$
+\[
+\det(A)=2\cdot\left(4-\tfrac{15}{2}\right)=2\cdot\left(-\tfrac{7}{2}\right)=-7.
+\]
 
 To test multiplicativity, take $B=\begin{bmatrix} 1 & 0 \\ 0 & 2 \end{bmatrix}$ with $\det(B)=2$. Then $AB=\begin{bmatrix} 2 & 10 \\ 3 & 8 \end{bmatrix}$ has determinant $16-30=-14=\det(A)\det(B)$.
 

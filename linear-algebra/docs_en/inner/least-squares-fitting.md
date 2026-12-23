@@ -10,13 +10,17 @@ The everyday use of least squares is fitting data. Given a cloud of points, draw
 
 Given points $(x_1,y_1),\dots,(x_n,y_n)$, we want the line $y=ax+b$ to stay close to all of them. Define the residual vector
 
-$$r=\begin{bmatrix}y_1\\ \vdots\\ y_n\end{bmatrix}-\begin{bmatrix}ax_1+b\\ \vdots\\ ax_n+b\end{bmatrix},$$
+\[
+r=\begin{bmatrix}y_1\\ \vdots\\ y_n\end{bmatrix}-\begin{bmatrix}ax_1+b\\ \vdots\\ ax_n+b\end{bmatrix},
+\]
 
 and minimise $\lVert r\rVert$. This is **linear fitting**.
 
 Cast it as $Ac=\beta$: take
 
-$$A=\begin{bmatrix}x_1 & 1\\ \vdots & \vdots\\ x_n & 1\end{bmatrix},\qquad c=\begin{bmatrix}a\\ b\end{bmatrix},\qquad \beta=\begin{bmatrix}y_1\\ \vdots\\ y_n\end{bmatrix}.$$
+\[
+A=\begin{bmatrix}x_1 & 1\\ \vdots & \vdots\\ x_n & 1\end{bmatrix},\qquad c=\begin{bmatrix}a\\ b\end{bmatrix},\qquad \beta=\begin{bmatrix}y_1\\ \vdots\\ y_n\end{bmatrix}.
+\]
 
 Then $Ac$ is exactly the vector of fitted values, and we are minimising $\lVert \beta-Ac\rVert$.
 
@@ -26,12 +30,19 @@ There are two unknowns $a,b$ and $k$ equations. As soon as $k\ge 2$ and the $x_i
 
 Written out, the normal equation becomes the two familiar relations
 
-$$\left(\sum x_i^2\right)a+\left(\sum x_i\right)b=\sum x_iy_i,$$
-$$\left(\sum x_i\right)a+k\,b=\sum y_i .$$
+\[
+\left(\sum x_i^2\right)a+\left(\sum x_i\right)b=\sum x_iy_i,
+\]
+
+\[
+\left(\sum x_i\right)a+k\,b=\sum y_i .
+\]
 
 Their solution is
 
-$$a=\frac{k\sum x_iy_i-\left(\sum x_i\right)\left(\sum y_i\right)}{k\sum x_i^2-\left(\sum x_i\right)^2},\qquad b=\bar y-a\bar x,$$
+\[
+a=\frac{k\sum x_iy_i-\left(\sum x_i\right)\left(\sum y_i\right)}{k\sum x_i^2-\left(\sum x_i\right)^2},\qquad b=\bar y-a\bar x,
+\]
 
 where $\bar x,\bar y$ are the means. In particular the least-squares line always passes through $(\bar x,\bar y)$ — a handy self-check.
 
@@ -41,11 +52,15 @@ If the model is a polynomial $y=a_0+a_1x+a_2x^2$ rather than a line, simply take
 
 Four points $(0,1),(1,2),(2,4),(3,5)$.
 
-$$\textstyle\sum x_i=6,\ \sum y_i=12,\ \sum x_i^2=14,\ \sum x_iy_i=0+2+8+15=25,\ k=4 .$$
+\[
+\textstyle\sum x_i=6,\ \sum y_i=12,\ \sum x_i^2=14,\ \sum x_iy_i=0+2+8+15=25,\ k=4 .
+\]
 
 Hence
 
-$$a=\frac{4\cdot 25-6\cdot 12}{4\cdot 14-36}=\frac{100-72}{56-36}=\frac{28}{20}=1.4,\qquad b=3-1.4\cdot 1.5=0.9 .$$
+\[
+a=\frac{4\cdot 25-6\cdot 12}{4\cdot 14-36}=\frac{100-72}{56-36}=\frac{28}{20}=1.4,\qquad b=3-1.4\cdot 1.5=0.9 .
+\]
 
 The fitted line is $y=1.4x+0.9$. Check the mean point: $\bar x=1.5$, $\bar y=3$, and $1.4(1.5)+0.9=3$, as required.
 

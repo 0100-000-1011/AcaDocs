@@ -11,7 +11,11 @@ We begin with the most concrete setting: $\mathbb{R}^n$, the set of all $n$-dime
 The **Euclidean vector space** is $\mathbb{R}^n=\left\{\begin{bmatrix}x_1\\ \vdots\\ x_n\end{bmatrix} : x_i \in \mathbb{R}\right\}$, where two vectors are equal exactly when all corresponding entries agree. For $u,v \in \mathbb{R}^k$ and $\alpha \in \mathbb{R}$ we define addition $u+v$ and scalar multiplication $\alpha u$ entrywise, together with the difference $u-v = u+(-1)v$ and the norm $\lVert u\rVert = \sqrt{u_1^2+\cdots+u_k^2}$.
 
 A **linear combination** of $u_1,\ldots,u_n \in \mathbb{R}^m$ with coefficients $c_1,\ldots,c_n \in \mathbb{R}$ is the vector $c_1u_1+\cdots+c_nu_n$. The **span** is the set of all such combinations,
-$$\operatorname{span}\{u_1,\ldots,u_n\}=\{c_1u_1+\cdots+c_nu_n:\forall c_i \in \mathbb{R}\}.$$
+
+\[
+\operatorname{span}\{u_1,\ldots,u_n\}=\{c_1u_1+\cdots+c_nu_n:\forall c_i \in \mathbb{R}\}.
+\]
+
 If $V=\operatorname{span}\{u_1,\ldots,u_n\}$, the list $\{u_1,\ldots,u_n\}$ is called a **spanning set** of $V$.
 
 ## Key Points and Properties

@@ -9,7 +9,11 @@ Whether a linear map flattens the difference between $v_1$ and $v_2$ depends on 
 ## Definitions
 
 Let $L:V\to W$ be linear. The **kernel** of $L$ is
-$$\operatorname{ker}(L)=\{v\in V:\ L(v)=\vec{0}_W\}$$
+
+\[
+\operatorname{ker}(L)=\{v\in V:\ L(v)=\vec{0}_W\}
+\]
+
 (§ 16.4). Because $L(\vec{0}_V)=\vec{0}_W$, the kernel always contains the zero vector and is therefore nonempty.
 
 For a subspace $S\le V$, the **image** of $S$ is $L(S)=\{L(v):\ v\in S\}$; when $S=V$, the image $L(V)$ is called the **range** of $L$ (§ 16.4).

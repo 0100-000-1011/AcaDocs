@@ -21,7 +21,9 @@ Let $A\in\mathbb{R}^{n\times n}$.
 
 **Inverse: $1/\lambda$.** Let $A$ be nonsingular with $Ax=\lambda x$. If $\lambda=0$ then $Ax=0$ has a nonzero solution, contradicting invertibility, so $\lambda\ne0$. Then
 
-$$A^{-1}x=\frac{1}{\lambda}x,$$
+\[
+A^{-1}x=\frac{1}{\lambda}x,
+\]
 
 so $A^{-1}$ has eigenvalues $1/\lambda$ with the same eigenvectors. Equivalently, "$0$ is an eigenvalue $\iff$ $A$ is singular" — two ways of saying one thing.
 
@@ -29,7 +31,9 @@ so $A^{-1}$ has eigenvalues $1/\lambda$ with the same eigenvectors. Equivalently
 
 **Similarity: same characteristic polynomial.** If $B=S^{-1}AS$, then
 
-$$p_B(\lambda)=\det(S^{-1}AS-\lambda I)=\det\big(S^{-1}(A-\lambda I)S\big)=\det(S^{-1})\det(A-\lambda I)\det(S)=\det(A-\lambda I)=p_A(\lambda).$$
+\[
+p_B(\lambda)=\det(S^{-1}AS-\lambda I)=\det\big(S^{-1}(A-\lambda I)S\big)=\det(S^{-1})\det(A-\lambda I)\det(S)=\det(A-\lambda I)=p_A(\lambda).
+\]
 
 Similar matrices therefore share eigenvalues, trace, and determinant. The converse fails: equal characteristic polynomials do not imply similarity.
 
@@ -41,7 +45,9 @@ Similar matrices therefore share eigenvalues, trace, and determinant. The conver
 
 Take
 
-$$A=\begin{bmatrix}4&1\\ 2&3\end{bmatrix}.$$
+\[
+A=\begin{bmatrix}4&1\\ 2&3\end{bmatrix}.
+\]
 
 Then $p_A(\lambda)=\lambda^2-7\lambda+10$, with roots $\lambda_1=5$ and $\lambda_2=2$. Check: $5+2=7=\operatorname{tr}A$ and $5\cdot2=10=\det A=12-2$.
 

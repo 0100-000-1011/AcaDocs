@@ -24,21 +24,21 @@
 
 取
 
-$$
+\[
 A=\begin{bmatrix}1&2&0&1\\0&0&1&3\\1&2&1&4\end{bmatrix}.
-$$
+\]
 
 $R_3\to R_3-R_1$ 后与第 2 行相消，得 RREF
 
-$$
+\[
 B=\begin{bmatrix}1&2&0&1\\0&0&1&3\\0&0&0&0\end{bmatrix}.
-$$
+\]
 
 主元在第 1、3 列，故 $\operatorname{col}(A)$ 的基是 $\begin{bmatrix}1\\0\\1\end{bmatrix}$ 与 $\begin{bmatrix}0\\1\\1\end{bmatrix}$，维数 2。零空间中 $x_2,x_4$ 自由，令 $x_2=s$、$x_4=t$，则 $x_1=-2s-t$、$x_3=-3t$，即
 
-$$
+\[
 \mathbf{x}=s\begin{bmatrix}-2\\1\\0\\0\end{bmatrix}+t\begin{bmatrix}-1\\0\\-3\\1\end{bmatrix},
-$$
+\]
 
 这两个向量构成 $\operatorname{null}(A)$ 的基，维数 2。
 

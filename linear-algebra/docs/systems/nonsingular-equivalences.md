@@ -24,9 +24,9 @@
 
 再看上三角的 $C=\begin{bmatrix}1&2\\0&3\end{bmatrix}$。两个对角元都非零，一步缩放与一步消元即可把它化为 $I$，且 $C\mathbf{x}=\emptyset$ 只有零解，故 $C$ 非奇异，逆为
 
-$$
+\[
 C^{-1}=\begin{bmatrix}1&-\frac{2}{3}\\ 0&\frac{1}{3}\end{bmatrix}.
-$$
+\]
 
 ## 相关
 

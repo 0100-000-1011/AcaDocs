@@ -9,11 +9,19 @@
 ## 定义
 
 设 $U=\{u_1,\ldots,u_n\}$ 是 $V$ 的一组基。则对每个 $x \in V$，存在唯一表示 $x=c_1u_1+\cdots+c_nu_n$。称列向量
-$$[x]_U=\begin{bmatrix}c_1\\ \vdots\\ c_n\end{bmatrix}$$
+
+\[
+[x]_U=\begin{bmatrix}c_1\\ \vdots\\ c_n\end{bmatrix}
+\]
+
 为 $x$ 关于基 $U$ 的**坐标向量**（§ 10.3）。
 
 若 $U$ 与另一组基 $W=\{w_1,\ldots,w_n\}$ 已知，把每个 $w_j$ 关于 $U$ 的坐标向量作为第 $j$ 列，所得的矩阵
-$$A=\begin{bmatrix}[w_1]_U & \cdots & [w_n]_U\end{bmatrix}$$
+
+\[
+A=\begin{bmatrix}[w_1]_U & \cdots & [w_n]_U\end{bmatrix}
+\]
+
 称为从 $W$ 到 $U$ 的**过渡矩阵**（§ 12.2）。
 
 ## 要点与性质
@@ -27,7 +35,11 @@ $$A=\begin{bmatrix}[w_1]_U & \cdots & [w_n]_U\end{bmatrix}$$
 ## 例子
 
 在 $\mathbb{R}^2$ 中取标准基 $U=\left\{\begin{bmatrix}1\\0\end{bmatrix},\begin{bmatrix}0\\1\end{bmatrix}\right\}$ 与新基 $W=\left\{w_1=\begin{bmatrix}1\\1\end{bmatrix}, w_2=\begin{bmatrix}1\\-1\end{bmatrix}\right\}$。先写坐标：$w_1$ 关于 $U$ 的坐标即 $\begin{bmatrix}1\\1\end{bmatrix}$，$w_2$ 的坐标为 $\begin{bmatrix}1\\-1\end{bmatrix}$，故从 $W$ 到 $U$ 的过渡矩阵
-$$A=\begin{bmatrix}1 & 1\\ 1 & -1\end{bmatrix}.$$
+
+\[
+A=\begin{bmatrix}1 & 1\\ 1 & -1\end{bmatrix}.
+\]
+
 现在求 $x=\begin{bmatrix}3\\1\end{bmatrix}$ 关于 $W$ 的坐标。设 $x=c_1w_1+c_2w_2$，分量方程为 $c_1+c_2=3$，$c_1-c_2=1$，解得 $c_1=2$，$c_2=1$，即 $[x]_W=\begin{bmatrix}2\\1\end{bmatrix}$。而 $[x]_U=\begin{bmatrix}3\\1\end{bmatrix}$，验证 $A[x]_W=\begin{bmatrix}1&1\\1&-1\end{bmatrix}\begin{bmatrix}2\\1\end{bmatrix}=\begin{bmatrix}3\\1\end{bmatrix}=[x]_U$，与过渡关系一致。
 
 ## 相关

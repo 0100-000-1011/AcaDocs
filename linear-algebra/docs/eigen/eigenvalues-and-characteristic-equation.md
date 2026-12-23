@@ -10,13 +10,17 @@
 
 设 $A\in\mathbb{R}^{n\times n}$。若存在**非零**向量 $x\in\mathbb{R}^n$ 与实数 $\lambda$ 使
 
-$$Ax=\lambda x,$$
+\[
+Ax=\lambda x,
+\]
 
 则称 $\lambda$ 是 $A$ 的**特征值**，$x$ 是 $A$ 对应于 $\lambda$ 的**特征向量**。
 
 把等式移项：$(A-\lambda I)x=0$，即 $x\in\operatorname{Null}(A-\lambda I)$。要它有非零解，等价于 $A-\lambda I$ 奇异：
 
-$$\det(A-\lambda I)=0 .$$
+\[
+\det(A-\lambda I)=0 .
+\]
 
 这叫 $A$ 的**特征方程**，左端的 $\det(A-\lambda I)$ 是 $A$ 的**特征多项式** $p_A(\lambda)$，它是 $\lambda$ 的 $n$ 次多项式。
 
@@ -36,7 +40,9 @@ $$\det(A-\lambda I)=0 .$$
 
 取
 
-$$A=\begin{bmatrix}3&1\\ 0&2\end{bmatrix}.$$
+\[
+A=\begin{bmatrix}3&1\\ 0&2\end{bmatrix}.
+\]
 
 上三角矩阵的特征值就是对角元：$\lambda_1=3$、$\lambda_2=2$。用特征方程验证：$\det(A-\lambda I)=(3-\lambda)(2-\lambda)$，根正是 $3,2$；迹 $5=3+2$，行列式 $6=3\cdot2$，两条都对。
 
@@ -48,7 +54,9 @@ $$A=\begin{bmatrix}3&1\\ 0&2\end{bmatrix}.$$
 
 再看一个反例：
 
-$$B=\begin{bmatrix}1&1\\ 0&1\end{bmatrix}.$$
+\[
+B=\begin{bmatrix}1&1\\ 0&1\end{bmatrix}.
+\]
 
 $p_B(\lambda)=(1-\lambda)^2$，$\lambda=1$ 是二重根。但 $B-I=\begin{bmatrix}0&1\\ 0&0\end{bmatrix}$ 的零空间只有 $\operatorname{span}\{(1,0)^T\}$，几何重数 $1<2$。两个特征向量凑不出来，$B$ 不可对角化。
 

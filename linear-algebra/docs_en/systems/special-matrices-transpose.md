@@ -28,16 +28,16 @@ For $A\in\mathbb{R}^{n\times n}$: if $a_{ij}=a_{ji}$ then $A$ is **symmetric**; 
 
 Take $A=\begin{bmatrix}1&2&3\\0&4&5\end{bmatrix}$. Its transpose is
 
-$$
+\[
 A^T=\begin{bmatrix}1&0\\2&4\\3&5\end{bmatrix}.
-$$
+\]
 
 Computing $A^TA$:
 
-$$
+\[
 A^TA=\begin{bmatrix}1&0\\2&4\\3&5\end{bmatrix}\begin{bmatrix}1&2&3\\0&4&5\end{bmatrix}
 =\begin{bmatrix}1&2&3\\2&20&26\\3&26&34\end{bmatrix},
-$$
+\]
 
 and the off-diagonal pairs $(1,2)/(2,1)$, $(1,3)/(3,1)$, $(2,3)/(3,2)$ agree, confirming that $A^TA$ is symmetric.
 

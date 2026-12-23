@@ -11,7 +11,11 @@
 **欧几里得向量空间** $\mathbb{R}^n=\left\{\begin{bmatrix}x_1\\ \vdots\\ x_n\end{bmatrix} : x_i \in \mathbb{R}\right\}$，其中两个向量相等当且仅当对应分量全部相等。给定 $u,v \in \mathbb{R}^k$ 与 $\alpha \in \mathbb{R}$，逐分量地定义加法 $u+v$、数乘 $\alpha u$，以及差 $u-v = u+(-1)v$ 和范数 $\lVert u\rVert = \sqrt{u_1^2+\cdots+u_k^2}$。
 
 **线性组合**：对 $u_1,\ldots,u_n \in \mathbb{R}^m$ 与系数 $c_1,\ldots,c_n \in \mathbb{R}$，称 $c_1u_1+\cdots+c_nu_n$ 为这些向量的线性组合。**生成空间**定义为所有可能线性组合的全体
-$$\operatorname{span}\{u_1,\ldots,u_n\}=\{c_1u_1+\cdots+c_nu_n:\forall c_i \in \mathbb{R}\}.$$
+
+\[
+\operatorname{span}\{u_1,\ldots,u_n\}=\{c_1u_1+\cdots+c_nu_n:\forall c_i \in \mathbb{R}\}.
+\]
+
 若 $V=\operatorname{span}\{u_1,\ldots,u_n\}$，就称 $\{u_1,\ldots,u_n\}$ 是 $V$ 的**生成集**。
 
 ## 要点与性质

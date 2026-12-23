@@ -10,7 +10,9 @@ An orthogonal matrix is what you get by stacking an orthonormal basis of $\mathb
 
 If $\{u_1,\dots,u_n\}$ is an orthonormal basis of $\mathbb{R}^n$, set
 
-$$Q=[\,u_1\ \cdots\ u_n\,]\in\mathbb{R}^{n\times n}.$$
+\[
+Q=[\,u_1\ \cdots\ u_n\,]\in\mathbb{R}^{n\times n}.
+\]
 
 Then $Q$ is an **orthogonal matrix**.
 
@@ -20,7 +22,9 @@ The name is slightly misleading: the columns of the matrix are mutually orthogon
 
 **Criterion: $Q^{-1}=Q^T$.** By definition the $(i,j)$ entry of $Q^TQ$ is $\langle u_i,u_j\rangle=\delta_{ij}$, so
 
-$$Q^TQ=I ,$$
+\[
+Q^TQ=I ,
+\]
 
 i.e. $Q^{-1}=Q^T$. Conversely, if $Q^TQ=I$ then the columns are orthonormal, hence a basis, so $Q$ is orthogonal. The criterion turns orthogonality into a single matrix multiplication.
 
@@ -28,7 +32,9 @@ i.e. $Q^{-1}=Q^T$. Conversely, if $Q^TQ=I$ then the columns are orthonormal, hen
 
 **Inner products are preserved.** For any $x,y$,
 
-$$\langle Qx,Qy\rangle=(Qx)^T(Qy)=x^TQ^TQy=x^Ty=\langle x,y\rangle .$$
+\[
+\langle Qx,Qy\rangle=(Qx)^T(Qy)=x^TQ^TQy=x^Ty=\langle x,y\rangle .
+\]
 
 Taking $x=y$ gives $\lVert Qx\rVert=\lVert x\rVert$: lengths are unchanged. Geometrically, an orthogonal map is a rigid motion — a rotation, a reflection, or a composite of those.
 
@@ -40,17 +46,23 @@ Taking $x=y$ gives $\lVert Qx\rVert=\lVert x\rVert$: lengths are unchanged. Geom
 
 ## Example
 
-$$Q=\frac{1}{\sqrt2}\begin{bmatrix}1&-1\\ 1&1\end{bmatrix}$$
+\[
+Q=\frac{1}{\sqrt2}\begin{bmatrix}1&-1\\ 1&1\end{bmatrix}
+\]
 
 is the rotation by $45^\circ$. Check:
 
-$$Q^TQ=\frac12\begin{bmatrix}1&1\\ -1&1\end{bmatrix}\begin{bmatrix}1&-1\\ 1&1\end{bmatrix}=\frac12\begin{bmatrix}2&0\\ 0&2\end{bmatrix}=I .$$
+\[
+Q^TQ=\frac12\begin{bmatrix}1&1\\ -1&1\end{bmatrix}\begin{bmatrix}1&-1\\ 1&1\end{bmatrix}=\frac12\begin{bmatrix}2&0\\ 0&2\end{bmatrix}=I .
+\]
 
 And $\det Q=\frac12(1\cdot1-(-1)\cdot1)=1$, consistent with a rotation. Acting on $x=(1,0)^T$ it gives $Qx=\frac{1}{\sqrt2}(1,1)^T$, still of length $1$ but turned by $45^\circ$.
 
 Now consider
 
-$$P=\begin{bmatrix}1&0\\ 0&-1\end{bmatrix}.$$
+\[
+P=\begin{bmatrix}1&0\\ 0&-1\end{bmatrix}.
+\]
 
 Its columns $(1,0)^T$ and $(0,-1)^T$ are orthonormal and $\det P=-1$; it reflects across the $x$-axis. Together the two examples show that $\vert\det Q\vert=1$ alone does not capture "rotation" — the sign is what separates rotations from reflections.
 

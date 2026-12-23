@@ -12,7 +12,9 @@ Let $V,W$ be subspaces of $\mathbb{R}^n$. If $x\perp y$ for every $x\in V$ and $
 
 For a given $V\subseteq\mathbb{R}^n$, the vectors orthogonal to every element of $V$ form the **orthogonal complement** $V^\perp$:
 
-$$V^\perp=\{y\in\mathbb{R}^n : x\cdot y=0\ \text{for all } x\in V\}.$$
+\[
+V^\perp=\{y\in\mathbb{R}^n : x\cdot y=0\ \text{for all } x\in V\}.
+\]
 
 It is the **largest** subspace $W$ with $V\perp W$: any $W$ orthogonal to $V$ sits inside $V^\perp$.
 
@@ -24,13 +26,17 @@ It is the **largest** subspace $W$ with $V\perp W$: any $W$ orthogonal to $V$ si
 
 **Fundamental subspace theorem.** For $A\in\mathbb{R}^{m\times n}$,
 
-$$\operatorname{null}(A)=\operatorname{row}(A)^\perp .$$
+\[
+\operatorname{null}(A)=\operatorname{row}(A)^\perp .
+\]
 
 The reason: $Ax=0$, written row by row, says precisely that $x$ is orthogonal to every row of $A$, and the rows span $\operatorname{row}(A)$. Applying the same result to $A^T$ gives $\operatorname{null}(A^T)=\operatorname{col}(A)^\perp$: the left null space is the orthogonal complement of the column space.
 
 **Complementary dimensions.** For any subspace $V$ of $\mathbb{R}^n$,
 
-$$\dim V+\dim V^\perp=n .$$
+\[
+\dim V+\dim V^\perp=n .
+\]
 
 For a matrix this reads $\dim\operatorname{row}(A)+\dim\operatorname{row}(A)^\perp=n$, which is the geometric form of rank–nullity: $\dim\operatorname{row}(A)=\operatorname{rank}(A)$ and $\dim\operatorname{row}(A)^\perp=\dim\operatorname{null}(A)=n(A)$.
 
@@ -40,7 +46,9 @@ For a matrix this reads $\dim\operatorname{row}(A)+\dim\operatorname{row}(A)^\pe
 
 Take $A=\begin{bmatrix}1&2&3\\2&4&6\end{bmatrix}$. Its rows are proportional, so $\operatorname{rank}(A)=1$ and $\operatorname{row}(A)=\operatorname{span}\{(1,2,3)^T\}$. Hence $\operatorname{null}(A)=\operatorname{row}(A)^\perp$ is the solution space of $x_1+2x_2+3x_3=0$, of dimension $3-1=2$, with basis $(-2,1,0)^T$ and $(-3,0,1)^T$. Are the three vectors
 
-$$(1,2,3)^T,\quad (-2,1,0)^T,\quad (-3,0,1)^T$$
+\[
+(1,2,3)^T,\quad (-2,1,0)^T,\quad (-3,0,1)^T
+\]
 
 pairwise orthogonal? First with second: $-2+2+0=0$. First with third: $-3+0+3=0$. Second with third: $6+0+0=6\ne0$. So $V$ and $V^\perp$ are mutually orthogonal, but the two basis vectors inside $V^\perp$ need not be orthogonal to each other — orthogonality is only guaranteed *across* the two subspaces. Making a basis orthogonal inside a subspace is the job of Gram–Schmidt.
 

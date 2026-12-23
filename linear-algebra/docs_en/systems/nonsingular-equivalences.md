@@ -24,9 +24,9 @@ Let $A=\begin{bmatrix}1&2\\2&4\end{bmatrix}$. The homogeneous system $A\mathbf{x
 
 Now consider the upper triangular $C=\begin{bmatrix}1&2\\0&3\end{bmatrix}$. Its two diagonal entries are nonzero, one scaling and one elimination step bring it to $I$, and $C\mathbf{x}=\emptyset$ forces $\mathbf{x}=\emptyset$. Hence $C$ is nonsingular, with
 
-$$
+\[
 C^{-1}=\begin{bmatrix}1&-\frac{2}{3}\\ 0&\frac{1}{3}\end{bmatrix}.
-$$
+\]
 
 ## Related
 

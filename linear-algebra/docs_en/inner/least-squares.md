@@ -10,7 +10,9 @@ $Ax=b$ need not have a solution. Least squares answers the follow-up question: w
 
 For $Ax=b$ and an approximate solution $\hat x$,
 
-$$r(\hat x)=b-A\hat x$$
+\[
+r(\hat x)=b-A\hat x
+\]
 
 is the **residual**. A vector $\hat x$ minimising $\lVert r(\hat x)\rVert$ is a **least-squares (LS) solution**.
 
@@ -18,7 +20,9 @@ is the **residual**. A vector $\hat x$ minimising $\lVert r(\hat x)\rVert$ is a 
 
 **Orthogonality characterises the minimum.** If $x^*$ satisfies
 
-$$r(x^*)\perp \operatorname{col}(A),$$
+\[
+r(x^*)\perp \operatorname{col}(A),
+\]
 
 i.e. $r(x^*)\perp y$ for every $y\in\operatorname{col}(A)$, then $\lVert r(x^*)\rVert\le\lVert r(\hat x)\rVert$ for every $\hat x$. Geometrically, the closest point of $\operatorname{col}(A)$ to $b$ is the orthogonal projection of $b$ onto it, and "closest" is exactly characterised by a perpendicular residual.
 
@@ -26,7 +30,9 @@ i.e. $r(x^*)\perp y$ for every $y\in\operatorname{col}(A)$, then $\lVert r(x^*)\
 
 **Normal equation.** LS solutions are exactly the solutions of
 
-$$A^TAx=A^Tb,$$
+\[
+A^TAx=A^Tb,
+\]
 
 called the **normal equation**. The derivation is one line: $r\perp\operatorname{col}(A)$ means $A^T(b-Ax)=0$, that is $A^Tb=A^TAx$.
 
@@ -35,12 +41,18 @@ called the **normal equation**. The derivation is one line: $r\perp\operatorname
 **Uniqueness depends on rank.** Let $A\in\mathbb{R}^{m\times n}$:
 
 - If $\operatorname{rank}(A)=n$ (full column rank), then $A^TA$ is invertible, $x^*$ is unique, and
-  $$x^*=(A^TA)^{-1}A^Tb;$$
+  
+\[
+x^*=(A^TA)^{-1}A^Tb;
+\]
+
 - If $\operatorname{rank}(A)<n$, then $x^*$ is not unique, though every solution yields the same $Ax^*$.
 
 **Projection matrix.** In the full-column-rank case the fitted vector is
 
-$$Ax^*=Pb,\qquad P=A(A^TA)^{-1}A^T .$$
+\[
+Ax^*=Pb,\qquad P=A(A^TA)^{-1}A^T .
+\]
 
 $P$ projects $\mathbb{R}^m$ onto $\operatorname{col}(A)$; it is idempotent ($P^k=P$) and symmetric ($P^T=P$). Idempotence says projecting twice is the same as projecting once, which is precisely the defining property of a projection.
 
@@ -48,11 +60,15 @@ $P$ projects $\mathbb{R}^m$ onto $\operatorname{col}(A)$; it is idempotent ($P^k
 
 Let
 
-$$A=\begin{bmatrix}1\\1\\1\end{bmatrix},\qquad b=\begin{bmatrix}1\\2\\4\end{bmatrix}.$$
+\[
+A=\begin{bmatrix}1\\1\\1\end{bmatrix},\qquad b=\begin{bmatrix}1\\2\\4\end{bmatrix}.
+\]
 
 This fits three observations by a single constant $\hat x$. The normal equation reads
 
-$$A^TA=3,\qquad A^Tb=7 \Rightarrow 3x=7 \Rightarrow x^*=\frac73 .$$
+\[
+A^TA=3,\qquad A^Tb=7 \Rightarrow 3x=7 \Rightarrow x^*=\frac73 .
+\]
 
 The fitted values are $Ax^*=(7/3,7/3,7/3)^T$ and the residual is $(-4/3,-1/3,5/3)^T$. Check orthogonality: $A^Tr=-\frac43-\frac13+\frac53=0$, as required.
 

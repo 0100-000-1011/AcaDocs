@@ -9,11 +9,19 @@ Once a basis is chosen, every vector is a unique combination of the basis vector
 ## Definitions
 
 Let $U=\{u_1,\ldots,u_n\}$ be a basis of $V$. Then every $x \in V$ has a unique representation $x=c_1u_1+\cdots+c_nu_n$. The column
-$$[x]_U=\begin{bmatrix}c_1\\ \vdots\\ c_n\end{bmatrix}$$
+
+\[
+[x]_U=\begin{bmatrix}c_1\\ \vdots\\ c_n\end{bmatrix}
+\]
+
 is the **coordinate vector** of $x$ relative to the basis $U$ (§ 10.3).
 
 Given $U$ and another basis $W=\{w_1,\ldots,w_n\}$, form the matrix whose $j$-th column is the coordinate vector of $w_j$ relative to $U$:
-$$A=\begin{bmatrix}[w_1]_U & \cdots & [w_n]_U\end{bmatrix}.$$
+
+\[
+A=\begin{bmatrix}[w_1]_U & \cdots & [w_n]_U\end{bmatrix}.
+\]
+
 This $A$ is the **transition matrix** from $W$ to $U$ (§ 12.2).
 
 ## Key Points and Properties
@@ -27,7 +35,11 @@ The transition matrix converts coordinates between two bases. Since its columns 
 ## Examples
 
 In $\mathbb{R}^2$ take the standard basis $U=\left\{\begin{bmatrix}1\\0\end{bmatrix},\begin{bmatrix}0\\1\end{bmatrix}\right\}$ and the new basis $W=\left\{w_1=\begin{bmatrix}1\\1\end{bmatrix}, w_2=\begin{bmatrix}1\\-1\end{bmatrix}\right\}$. Writing coordinates, $w_1$ has $U$-coordinate $\begin{bmatrix}1\\1\end{bmatrix}$ and $w_2$ has $U$-coordinate $\begin{bmatrix}1\\-1\end{bmatrix}$, so the transition matrix from $W$ to $U$ is
-$$A=\begin{bmatrix}1 & 1\\ 1 & -1\end{bmatrix}.$$
+
+\[
+A=\begin{bmatrix}1 & 1\\ 1 & -1\end{bmatrix}.
+\]
+
 Now find the $W$-coordinates of $x=\begin{bmatrix}3\\1\end{bmatrix}$. Setting $x=c_1w_1+c_2w_2$ gives $c_1+c_2=3$ and $c_1-c_2=1$, so $c_1=2$, $c_2=1$, i.e. $[x]_W=\begin{bmatrix}2\\1\end{bmatrix}$. With $[x]_U=\begin{bmatrix}3\\1\end{bmatrix}$, we verify $A[x]_W=\begin{bmatrix}1&1\\1&-1\end{bmatrix}\begin{bmatrix}2\\1\end{bmatrix}=\begin{bmatrix}3\\1\end{bmatrix}=[x]_U$, matching the transition relation.
 
 ## Related

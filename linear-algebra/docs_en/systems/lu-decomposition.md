@@ -26,15 +26,15 @@ The point of an LU decomposition is that it records an elimination run. If $A$ c
 
 Consider
 
-$$
+\[
 A=\begin{bmatrix}2&1&1\\4&3&3\\8&7&9\end{bmatrix}.
-$$
+\]
 
 Elimination uses $R_2\to R_2-2R_1$ and $R_3\to R_3-4R_1$, and the multipliers $2,4$ go into the first column of $L$. This gives $\begin{bmatrix}2&1&1\\0&1&1\\0&3&5\end{bmatrix}$; then $R_3\to R_3-3R_2$ contributes the multiplier $3$. Hence
 
-$$
+\[
 L=\begin{bmatrix}1&0&0\\2&1&0\\4&3&1\end{bmatrix},\qquad U=\begin{bmatrix}2&1&1\\0&1&1\\0&0&2\end{bmatrix}.
-$$
+\]
 
 A quick check on the third row of $LU$: $4\cdot(2,1,1)+3\cdot(0,1,1)+1\cdot(0,0,2)=(8,7,9)$, matching $A$.
 

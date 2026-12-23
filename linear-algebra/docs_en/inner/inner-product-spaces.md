@@ -16,13 +16,17 @@ Let $V$ be a real vector space. A map $\langle\cdot,\cdot\rangle:V\times V\to\ma
 
 The pair $(V,\langle\cdot,\cdot\rangle)$ is then an **inner product space**. From it we define the **norm**
 
-$$\lVert x\rVert=\sqrt{\langle x,x\rangle},$$
+\[
+\lVert x\rVert=\sqrt{\langle x,x\rangle},
+\]
 
 and the distance $\lVert x-y\rVert$. Symmetry together with linearity in the first slot makes the map linear in the second slot as well, so an inner product is really bilinear.
 
 The **standard inner product on $\mathbb{R}^n$** is $\langle x,y\rangle=x^Ty$. The **standard inner product on $C[a,b]$** is
 
-$$\langle f,g\rangle=\int_a^b f(x)g(x)\,dx,$$
+\[
+\langle f,g\rangle=\int_a^b f(x)g(x)\,dx,
+\]
 
 which treats a function as a vector with infinitely many coordinates and the integral as the sum.
 
@@ -32,13 +36,17 @@ which treats a function as a vector with infinitely many coordinates and the int
 
 **Pythagoras still holds.** If $x\perp y$, then
 
-$$\lVert x+y\rVert^2=\lVert x\rVert^2+\lVert y\rVert^2 .$$
+\[
+\lVert x+y\rVert^2=\lVert x\rVert^2+\lVert y\rVert^2 .
+\]
 
 Expand $\langle x+y,x+y\rangle$: the cross terms are $\langle x,y\rangle+\langle y,x\rangle=2\langle x,y\rangle=0$.
 
 **Cauchy–Schwarz inequality.** For all $x,y\in V$,
 
-$$-\lVert x\rVert\lVert y\rVert\le\langle x,y\rangle\le\lVert x\rVert\lVert y\rVert .$$
+\[
+-\lVert x\rVert\lVert y\rVert\le\langle x,y\rangle\le\lVert x\rVert\lVert y\rVert .
+\]
 
 It places $\langle x,y\rangle/(\lVert x\rVert\lVert y\rVert)$ inside $[-1,1]$, which legitimises defining the angle $\theta$ by having that quotient as its cosine. Equality holds exactly when $x$ and $y$ are linearly dependent.
 
@@ -48,11 +56,15 @@ It places $\langle x,y\rangle/(\lVert x\rVert\lVert y\rVert)$ inside $[-1,1]$, w
 
 On $C[0,1]$ take $f(x)=1$ and $g(x)=x$.
 
-$$\langle f,f\rangle=\int_0^1 1\,dx=1,\qquad \langle g,g\rangle=\int_0^1 x^2\,dx=\frac13,\qquad \langle f,g\rangle=\int_0^1 x\,dx=\frac12 .$$
+\[
+\langle f,f\rangle=\int_0^1 1\,dx=1,\qquad \langle g,g\rangle=\int_0^1 x^2\,dx=\frac13,\qquad \langle f,g\rangle=\int_0^1 x\,dx=\frac12 .
+\]
 
 Hence $\lVert f\rVert=1$ and $\lVert g\rVert=1/\sqrt3$. Cauchy–Schwarz reads
 
-$$\frac12\le 1\cdot\frac{1}{\sqrt3}\approx 0.577,$$
+\[
+\frac12\le 1\cdot\frac{1}{\sqrt3}\approx 0.577,
+\]
 
 true and strict, which already tells us $1$ and $x$ are not linearly dependent in the $L^2$ sense — as of course they are not.
 

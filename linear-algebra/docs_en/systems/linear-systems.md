@@ -10,13 +10,13 @@ A linear system is the most basic object in linear algebra: several linear equat
 
 A **linear system** with $m$ equations and $n$ unknowns has the form
 
-$$
+\[
 \begin{cases}
 a_{11}x_1+\cdots+a_{1n}x_n=b_1\\
 \quad\vdots\\
 a_{m1}x_1+\cdots+a_{mn}x_n=b_m
 \end{cases}
-$$
+\]
 
 and is called an $m\times n$ system; the set of all vectors $(x_1,\dots,x_n)$ that satisfy it is its **solution set**. A system is **overdetermined** when $m>n$ and **underdetermined** when $m<n$.
 
@@ -32,19 +32,19 @@ Collecting the coefficients and constants into arrays lets us write the system a
 
 Consider
 
-$$
+\[
 \begin{cases}
 x_1+2x_2=3\\
 2x_1+5x_2=8
 \end{cases}
-$$
+\]
 
 with coefficient and augmented matrices
 
-$$
+\[
 A=\begin{bmatrix}1&2\\2&5\end{bmatrix},\qquad
 \tilde{A}=\begin{bmatrix}1&2&3\\2&5&8\end{bmatrix}.
-$$
+\]
 
 Applying $E_2\to E_2-2E_1$ gives $\begin{bmatrix}1&2&3\\0&1&2\end{bmatrix}$, so $x_2=2$ and back-substitution yields $x_1=3-2\cdot 2=-1$. The unique solution is $(-1,2)^T$. Only equivalence-preserving operations were used, so the simplified system has the same solution set.
 

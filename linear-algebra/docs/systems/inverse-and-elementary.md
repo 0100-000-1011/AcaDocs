@@ -24,9 +24,9 @@
 
 取 $A=\begin{bmatrix}1&2\\3&4\end{bmatrix}$，对 $[A \mid I]$ 做行变换。先 $R_2\to R_2-3R_1$，得 $\begin{bmatrix}1&2&1&0\\0&-2&-3&1\end{bmatrix}$；再 $R_2\to-\frac{1}{2}R_2$，得 $\begin{bmatrix}1&2&1&0\\0&1&\frac{3}{2}&-\frac{1}{2}\end{bmatrix}$；最后 $R_1\to R_1-2R_2$，得 $\begin{bmatrix}1&0&-2&1\\0&1&\frac{3}{2}&-\frac{1}{2}\end{bmatrix}$。右半部分即
 
-$$
+\[
 A^{-1}=\begin{bmatrix}-2&1\\ \frac{3}{2}&-\frac{1}{2}\end{bmatrix},
-$$
+\]
 
 直接验算 $AA^{-1}=I$ 成立。把三步行变换记作 $E_1,E_2,E_3$，则 $E_3E_2E_1A=I$，于是 $A^{-1}=E_3E_2E_1$：逆矩阵本身就是一串初等矩阵的乘积，这也解释了为什么"$A\sim I$"可以用来判定可逆。
 

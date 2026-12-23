@@ -10,7 +10,9 @@
 
 若 $A\in\mathbb{R}^{n\times n}$ 可以写成
 
-$$A=XDX^{-1},$$
+\[
+A=XDX^{-1},
+\]
 
 其中 $X$ 非奇异、$D$ 为对角矩阵，则称 $A$ **可对角化**；否则称 $A$ 为**亏损矩阵**（defective）。
 
@@ -22,7 +24,9 @@ $$A=XDX^{-1},$$
 
 把 $A=XDX^{-1}$ 右乘 $X$ 得 $AX=XD$。设 $X=[x_1\ \cdots\ x_n]$、$D=\operatorname{diag}(\lambda_1,\dots,\lambda_n)$，比较两边第 $j$ 列：
 
-$$Ax_j=\lambda_jx_j .$$
+\[
+Ax_j=\lambda_jx_j .
+\]
 
 而 $X$ 非奇异意味着 $x_1,\dots,x_n$ 线性无关。反之若已有 $n$ 个线性无关的特征向量，以它们为列构造 $X$，上式对每列成立，于是 $AX=XD$ 且 $X$ 可逆，得 $A=XDX^{-1}$。两个方向都是逐列比较，没有额外内容。
 
@@ -34,7 +38,9 @@ $$Ax_j=\lambda_jx_j .$$
 
 **好处：幂变得平凡。** 若 $A=XDX^{-1}$，则
 
-$$A^k=(XDX^{-1})^k=XD^kX^{-1},$$
+\[
+A^k=(XDX^{-1})^k=XD^kX^{-1},
+\]
 
 而 $D^k=\operatorname{diag}(\lambda_1^k,\dots,\lambda_n^k)$。于是求 $A^k$ 归结为求两个数的 $k$ 次幂。同理 $A^{-1}=XD^{-1}X^{-1}$（要求 $\lambda_i\ne0$），$\det A=\prod\lambda_i$，$\operatorname{tr}A=\sum\lambda_i$ 也都一眼可见。
 
@@ -42,25 +48,35 @@ $$A^k=(XDX^{-1})^k=XD^kX^{-1},$$
 
 取
 
-$$A=\begin{bmatrix}3&1\\ 0&2\end{bmatrix}.$$
+\[
+A=\begin{bmatrix}3&1\\ 0&2\end{bmatrix}.
+\]
 
 上一页已算出特征值 $3,2$ 与特征向量 $(1,0)^T$、$(1,-1)^T$。互异，故可对角化：
 
-$$X=\begin{bmatrix}1&1\\ 0&-1\end{bmatrix},\qquad D=\begin{bmatrix}3&0\\ 0&2\end{bmatrix},\qquad X^{-1}=\begin{bmatrix}1&1\\ 0&-1\end{bmatrix}$$
+\[
+X=\begin{bmatrix}1&1\\ 0&-1\end{bmatrix},\qquad D=\begin{bmatrix}3&0\\ 0&2\end{bmatrix},\qquad X^{-1}=\begin{bmatrix}1&1\\ 0&-1\end{bmatrix}
+\]
 
 （这里 $X^{-1}=X$，因为 $X^2=I$）。验算 $XDX^{-1}$：
 
-$$XD=\begin{bmatrix}3&2\\ 0&-2\end{bmatrix},\qquad XDX^{-1}=\begin{bmatrix}3&2\\ 0&-2\end{bmatrix}\begin{bmatrix}1&1\\ 0&-1\end{bmatrix}=\begin{bmatrix}3&1\\ 0&2\end{bmatrix},$$
+\[
+XD=\begin{bmatrix}3&2\\ 0&-2\end{bmatrix},\qquad XDX^{-1}=\begin{bmatrix}3&2\\ 0&-2\end{bmatrix}\begin{bmatrix}1&1\\ 0&-1\end{bmatrix}=\begin{bmatrix}3&1\\ 0&2\end{bmatrix},
+\]
 
 回到 $A$。于是
 
-$$A^5=XD^5X^{-1}=\begin{bmatrix}1&1\\ 0&-1\end{bmatrix}\begin{bmatrix}243&0\\ 0&32\end{bmatrix}\begin{bmatrix}1&1\\ 0&-1\end{bmatrix}=\begin{bmatrix}243&211\\ 0&32\end{bmatrix},$$
+\[
+A^5=XD^5X^{-1}=\begin{bmatrix}1&1\\ 0&-1\end{bmatrix}\begin{bmatrix}243&0\\ 0&32\end{bmatrix}\begin{bmatrix}1&1\\ 0&-1\end{bmatrix}=\begin{bmatrix}243&211\\ 0&32\end{bmatrix},
+\]
 
 不用做五次矩阵乘法。
 
 再看不可对角化的典型例子：
 
-$$B=\begin{bmatrix}1&1\\ 0&1\end{bmatrix}.$$
+\[
+B=\begin{bmatrix}1&1\\ 0&1\end{bmatrix}.
+\]
 
 特征值只有 $\lambda=1$（代数重数 $2$），而 $\operatorname{Null}(B-I)=\operatorname{span}\{(1,0)^T\}$ 只有一维，几何重数 $1$。若 $B$ 可对角化，则 $B=XDX^{-1}$ 且 $D=I$（对角元只能是 $1$），于是 $B=XIX^{-1}=I$，矛盾。所以 $B$ 是亏损矩阵。
 

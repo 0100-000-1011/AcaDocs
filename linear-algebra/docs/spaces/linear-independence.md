@@ -9,7 +9,11 @@
 ## 定义
 
 设 $u_1,\ldots,u_n \in \mathbb{R}^m$。若齐次关系
-$$c_1u_1+\cdots+c_nu_n=0$$
+
+\[
+c_1u_1+\cdots+c_nu_n=0
+\]
+
 只有当系数全为零，即 $c_1=c_2=\cdots=c_n=0$ 时才成立，则称 $u_1,\ldots,u_n$ **线性无关**（LI）。若存在不全为零的系数使上式成立，则称它们**线性相关**（LD）。
 
 等价地，线性无关意味着零向量的表示方式唯一；线性相关意味着零向量能用一组非平凡的组合表示出来。
@@ -17,7 +21,11 @@ $$c_1u_1+\cdots+c_nu_n=0$$
 ## 要点与性质
 
 线性相关意味着组内必有一个向量可由其余向量表示：若 $u_1,\ldots,u_n$ 线性相关，则存在某个 $k \in \{1,\ldots,n\}$ 使
-$$u_k=\sum_{j\ne k}\alpha_j u_j,\qquad \alpha_j \in \mathbb{R}.$$
+
+\[
+u_k=\sum_{j\ne k}\alpha_j u_j,\qquad \alpha_j \in \mathbb{R}.
+\]
+
 （§ 7.3）这条结论把"存在非平凡零组合"翻译成"存在冗余向量"，正是生成集可以约简的依据。
 
 与方程组的联系最为实用：设 $A=\begin{bmatrix}a_1 & \cdots & a_n\end{bmatrix} \in \mathbb{R}^{m\times n}$，则列向量 $a_1,\ldots,a_n$ 线性无关当且仅当齐次方程 $Ax=0$ 只有唯一解 $x=0$（§ 7.4）。于是"是否线性无关"变成对方程解集的判定。

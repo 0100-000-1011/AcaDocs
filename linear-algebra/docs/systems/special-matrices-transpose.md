@@ -28,16 +28,16 @@
 
 取 $A=\begin{bmatrix}1&2&3\\0&4&5\end{bmatrix}$。其转置为
 
-$$
+\[
 A^T=\begin{bmatrix}1&0\\2&4\\3&5\end{bmatrix}.
-$$
+\]
 
 计算 $A^TA$：
 
-$$
+\[
 A^TA=\begin{bmatrix}1&0\\2&4\\3&5\end{bmatrix}\begin{bmatrix}1&2&3\\0&4&5\end{bmatrix}
 =\begin{bmatrix}1&2&3\\2&20&26\\3&26&34\end{bmatrix},
-$$
+\]
 
 对角元之外 $(1,2)$ 与 $(2,1)$、$(1,3)$ 与 $(3,1)$、$(2,3)$ 与 $(3,2)$ 的元两两相等，验证了 $A^TA$ 对称。
 

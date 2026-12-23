@@ -18,11 +18,15 @@
 
 **代数余子式的正交性。** 关键恒等式为
 
-$$\sum_{j=1}^{n}a_{ij}A_{kj}=\begin{cases}\det(A), & i=k,\\ 0, & i\ne k.\end{cases}$$
+\[
+\sum_{j=1}^{n}a_{ij}A_{kj}=\begin{cases}\det(A), & i=k,\\ 0, & i\ne k.\end{cases}
+\]
 
 当 $i\ne k$ 时，它等于把 $A$ 的第 $k$ 行替换成第 $i$ 行（于是出现两行相同）所得矩阵的行列式，故为零。把这一条写成矩阵形式即
 
-$$A\,(\operatorname{adj}A)=\det(A)\,I.$$
+\[
+A\,(\operatorname{adj}A)=\det(A)\,I.
+\]
 
 **求逆公式。** 若 $A$ 非奇异，则 $A^{-1}=\frac{1}{\det(A)}\operatorname{adj}A$。伴随矩阵法在小规模下便于手算，另一种方法是拼块消元 $[\,A\mid I\,]\sim[\,I\mid A^{-1}\,]$。由 $A\,(\operatorname{adj}A)=\det A\,I$ 还可推出 **Cramer 法则**：对 $Ax=b$，$x_i=\dfrac{\det(B_i)}{\det(A)}$，其中 $B_i$ 是把 $A$ 的第 $i$ 列换成 $b$ 所得矩阵。
 
@@ -30,7 +34,9 @@ $$A\,(\operatorname{adj}A)=\det(A)\,I.$$
 
 对 $A=\begin{bmatrix} 1 & 2 \\ 3 & 4 \end{bmatrix}$ 求伴随矩阵并求逆。四个代数余子式为
 
-$$A_{11}=4,\quad A_{12}=-3,\quad A_{21}=-2,\quad A_{22}=1.$$
+\[
+A_{11}=4,\quad A_{12}=-3,\quad A_{21}=-2,\quad A_{22}=1.
+\]
 
 于是 $\operatorname{adj}A=\begin{bmatrix} A_{11} & A_{21} \\ A_{12} & A_{22} \end{bmatrix}=\begin{bmatrix} 4 & -2 \\ -3 & 1 \end{bmatrix}$。验算 $A(\operatorname{adj}A)=\begin{bmatrix} 1 & 2 \\ 3 & 4 \end{bmatrix}\begin{bmatrix} 4 & -2 \\ -3 & 1 \end{bmatrix}=\begin{bmatrix} -2 & 0 \\ 0 & -2 \end{bmatrix}=\det(A)\,I$，其中 $\det(A)=1\cdot4-2\cdot3=-2$。因 $\det(A)=-2\ne0$，$A^{-1}=\frac{1}{-2}\begin{bmatrix} 4 & -2 \\ -3 & 1 \end{bmatrix}=\begin{bmatrix} -2 & 1 \\ \tfrac{3}{2} & -\tfrac{1}{2} \end{bmatrix}$。
 
